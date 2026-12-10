@@ -1,0 +1,47 @@
+file C:\Users\a\Documents\ORD-Interchange\dgn\SR917_CR45_Sheets.dgn active 2D Imperial Sheet named boundaries ['Sheet 04 - South Gores and CCTV', 'Sheet 05 - CR 45 and Ramp Terminals', 'Sheet 06 - North Gores', 'Sheet 10 - Fiber Conduit CR 45']
+levels 22 styles {'NYS Lighting Conduit': -1, 'NYS Fiber Conduit': -2} font Arial
+deleted old 01 Title Sheet 0
+01 Title Sheet elements 144 failed 0 uor per in. 833.3317 global origin 0.0 0.0
+  text width / (h x chars), height / h: [('SR 917 / CR 45 INTERCHANGE - H', 0.14, 54, 0.669, 1.0), ('NEW YORK STATE (FICTIONAL ROUT', 0.085, 109, 0.688, 1.0), ('DESIGN: NYSDOT HDM CH. 12 + ST', 0.085, 87, 0.636, 1.0), ('PREPARED BY: K. FAHRIER (EIT C', 0.085, 96, 0.633, 1.0), ('STATE OF NEW YORK - PORTFOLIO ', 0.2, 45, 0.701, 1.0), ('SR 917 / CR 45 DIAMOND INTERCH', 0.5, 34, 0.683, 1.0)]
+  ref Lighting Plan 1:3000.01 rot sign -1 probe error 0.0000 in. (others 0.000, 0.000, 4.739, 4.739, 0.000, 0.000) clip 0 write 0
+deleted old 02 General Notes and Legend 0
+02 General Notes and Legend elements 174 failed 0 uor per in. 833.3317 global origin 0.0 0.0
+  text width / (h x chars), height / h: [('SR 917 / CR 45 INTERCHANGE - H', 0.14, 54, 0.669, 1.0), ('NEW YORK STATE (FICTIONAL ROUT', 0.085, 109, 0.688, 1.0), ('GENERAL NOTES AND LEGEND', 0.2, 24, 0.752, 1.0), ('DESIGN: NYSDOT HDM CH. 12 + ST', 0.085, 87, 0.636, 1.0), ('PREPARED BY: K. FAHRIER (EIT C', 0.085, 96, 0.633, 1.0), ('GENERAL NOTES', 0.15, 13, 0.773, 1.0)]
+deleted old 03 Estimate of Quantities 0
+03 Estimate of Quantities elements 294 failed 0 uor per in. 833.3317 global origin 0.0 0.0
+  text width / (h x chars), height / h: [('SR 917 / CR 45 INTERCHANGE - H', 0.14, 54, 0.669, 1.0), ('NEW YORK STATE (FICTIONAL ROUT', 0.085, 109, 0.688, 1.0), ('ESTIMATE OF QUANTITIES', 0.2, 22, 0.695, 1.0), ('DESIGN: NYSDOT HDM CH. 12 + ST', 0.085, 87, 0.636, 1.0), ('PREPARED BY: K. FAHRIER (EIT C', 0.085, 96, 0.633, 1.0), ('ESTIMATE OF QUANTITIES AND ENG', 0.18, 46, 0.691, 1.0)]
+deleted old 04 Lighting and ITS Plan - South Gores and CCTV 0
+04 Lighting and ITS Plan - South Gores and CCTV elements 172 failed 0 uor per in. 833.3317 global origin 0.0 0.0
+  text width / (h x chars), height / h: [('SR 917 / CR 45 INTERCHANGE - H', 0.14, 54, 0.669, 1.0), ('NEW YORK STATE (FICTIONAL ROUT', 0.085, 109, 0.688, 1.0), ('LIGHTING AND ITS PLAN - SOUTH ', 0.16, 44, 0.685, 1.0), ('SCALE: 1" = 50\'', 0.1, 15, 0.569, 1.0), ('DESIGN: NYSDOT HDM CH. 12 + ST', 0.085, 87, 0.636, 1.0), ('PREPARED BY: K. FAHRIER (EIT C', 0.085, 96, 0.633, 1.0)]
+  ref Existing Contours 1:600.001 rot sign -1 probe error 0.0000 in. (others 0.000, 4.189, 23.695, 27.784, 0.000, 4.189) clip 0 write 0
+  ref Lighting Plan 1:600.001 rot sign -1 probe error 0.0000 in. (others 0.000, 4.189, 23.695, 27.784, 0.000, 4.189) clip 0 write 0
+deleted old 05 Lighting and ITS Plan - CR 45 and Ramp Terminals 0
+05 Lighting and ITS Plan - CR 45 and Ramp Terminals elements 235 failed 0 uor per in. 833.3317 global origin 0.0 0.0
+  text width / (h x chars), height / h: [('SR 917 / CR 45 INTERCHANGE - H', 0.14, 54, 0.669, 1.0), ('NEW YORK STATE (FICTIONAL ROUT', 0.085, 109, 0.688, 1.0), ('LIGHTING AND ITS PLAN - CR 45 ', 0.16, 48, 0.667, 1.0), ('SCALE: 1" = 50\'', 0.1, 15, 0.569, 1.0), ('DESIGN: NYSDOT HDM CH. 12 + ST', 0.085, 87, 0.636, 1.0), ('PREPARED BY: K. FAHRIER (EIT C', 0.085, 96, 0.633, 1.0)]
+  ref Existing Contours 1:600.001 rot sign -1 probe error 0.0000 in. (others 0.000, 2.858, 23.695, 25.680, 0.000, 2.858) clip 0 write 0
+  ref Lighting Plan 1:600.001 rot sign -1 probe error 0.0000 in. (others 0.000, 2.858, 23.695, 25.680, 0.000, 2.858) clip 0 write 0
+deleted old 06 Lighting and ITS Plan - North Gores 0
+06 Lighting and ITS Plan - North Gores elements 164 failed 0 uor per in. 833.3317 global origin 0.0 0.0
+  text width / (h x chars), height / h: [('SR 917 / CR 45 INTERCHANGE - H', 0.14, 54, 0.669, 1.0), ('NEW YORK STATE (FICTIONAL ROUT', 0.085, 109, 0.688, 1.0), ('LIGHTING AND ITS PLAN - NORTH ', 0.2, 35, 0.682, 1.0), ('SCALE: 1" = 50\'', 0.1, 15, 0.569, 1.0), ('DESIGN: NYSDOT HDM CH. 12 + ST', 0.085, 87, 0.636, 1.0), ('PREPARED BY: K. FAHRIER (EIT C', 0.085, 96, 0.633, 1.0)]
+  ref Existing Contours 1:600.001 rot sign -1 probe error 0.0000 in. (others 0.000, 4.304, 23.695, 27.995, 0.000, 4.304) clip 0 write 0
+  ref Lighting Plan 1:600.001 rot sign -1 probe error 0.0000 in. (others 0.000, 4.304, 23.695, 27.995, 0.000, 4.304) clip 0 write 0
+deleted old 07 Circuit Diagrams and Schedules 0
+07 Circuit Diagrams and Schedules elements 676 failed 0 uor per in. 833.3317 global origin 0.0 0.0
+  text width / (h x chars), height / h: [('SR 917 / CR 45 INTERCHANGE - H', 0.14, 54, 0.669, 1.0), ('NEW YORK STATE (FICTIONAL ROUT', 0.085, 109, 0.688, 1.0), ('CIRCUIT DIAGRAMS AND SCHEDULES', 0.2, 30, 0.727, 1.0), ('DESIGN: NYSDOT HDM CH. 12 + ST', 0.085, 87, 0.636, 1.0), ('PREPARED BY: K. FAHRIER (EIT C', 0.085, 96, 0.633, 1.0), ('LIGHT STANDARD AND LUMINAIRE S', 0.16, 37, 0.719, 1.0)]
+deleted old 08 Service and Control Details 0
+08 Service and Control Details elements 581 failed 0 uor per in. 833.3317 global origin 0.0 0.0
+  text width / (h x chars), height / h: [('SR 917 / CR 45 INTERCHANGE - H', 0.14, 54, 0.669, 1.0), ('NEW YORK STATE (FICTIONAL ROUT', 0.085, 109, 0.688, 1.0), ('SERVICE AND CONTROL DETAILS', 0.2, 27, 0.713, 1.0), ('SCALE: AS NOTED', 0.1, 15, 0.708, 1.0), ('DESIGN: NYSDOT HDM CH. 12 + ST', 0.085, 87, 0.636, 1.0), ('PREPARED BY: K. FAHRIER (EIT C', 0.085, 96, 0.633, 1.0)]
+deleted old 09 Pole Placement Sections 0
+09 Pole Placement Sections elements 428 failed 0 uor per in. 833.3317 global origin 0.0 0.0
+  text width / (h x chars), height / h: [('SR 917 / CR 45 INTERCHANGE - H', 0.14, 54, 0.669, 1.0), ('NEW YORK STATE (FICTIONAL ROUT', 0.085, 109, 0.688, 1.0), ('POLE PLACEMENT SECTIONS', 0.2, 23, 0.745, 1.0), ('SCALE: 1" = 10\'', 0.1, 15, 0.569, 1.0), ('DESIGN: NYSDOT HDM CH. 12 + ST', 0.085, 87, 0.636, 1.0), ('PREPARED BY: K. FAHRIER (EIT C', 0.085, 96, 0.633, 1.0)]
+deleted old 10 Conduit Pull Box and Camera Details 0
+10 Conduit Pull Box and Camera Details elements 133 failed 0 uor per in. 833.3317 global origin 0.0 0.0
+  text width / (h x chars), height / h: [('SR 917 / CR 45 INTERCHANGE - H', 0.14, 54, 0.669, 1.0), ('NEW YORK STATE (FICTIONAL ROUT', 0.085, 109, 0.688, 1.0), ('CONDUIT, PULL BOX AND CAMERA D', 0.2, 36, 0.698, 1.0), ('SCALE: AS NOTED', 0.1, 15, 0.708, 1.0), ('DESIGN: NYSDOT HDM CH. 12 + ST', 0.085, 87, 0.636, 1.0), ('PREPARED BY: K. FAHRIER (EIT C', 0.085, 96, 0.633, 1.0)]
+  ref Existing Contours 1:600.001 rot sign -1 probe error 0.0000 in. (others 0.000, 3.942, 23.695, 27.347, 0.000, 3.942) clip 0 write 0
+  ref Lighting Plan 1:600.001 rot sign -1 probe error 0.0000 in. (others 0.000, 3.942, 23.695, 27.347, 0.000, 3.942) clip 0 write 0
+deleted old 11 Standard Sheet References 0
+11 Standard Sheet References elements 115 failed 0 uor per in. 833.3317 global origin 0.0 0.0
+  text width / (h x chars), height / h: [('SR 917 / CR 45 INTERCHANGE - H', 0.14, 54, 0.669, 1.0), ('NEW YORK STATE (FICTIONAL ROUT', 0.085, 109, 0.688, 1.0), ('STANDARD SHEET REFERENCES', 0.2, 25, 0.767, 1.0), ('DESIGN: NYSDOT HDM CH. 12 + ST', 0.085, 87, 0.636, 1.0), ('PREPARED BY: K. FAHRIER (EIT C', 0.085, 96, 0.633, 1.0), ('NYSDOT STANDARD SHEETS REFEREN', 0.16, 33, 0.767, 1.0)]
+worst reference probe error, in. 0.0
+saved
+END 3.6 s

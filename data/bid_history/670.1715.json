@@ -1,0 +1,111 @@
+[
+ {
+  "key": "08",
+  "totalAwardAMT": "$1,737.40",
+  "totalEXTAMT": "$6,949.60",
+  "totalQty": 4.0,
+  "weightedAverage": "$1,737.40",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,909.13",
+  "totalsumofbyregion": "$7,636.53",
+  "overallAverageRegionsBidRankPrice": "$2,069.36",
+  "records": [
+   {
+    "item": "670.1715",
+    "contid": "D265402",
+    "cnpcn": "800224",
+    "cndtlet": "2/20/2025",
+    "cndescr": "REHAB/IMPROVEMENTS & CULVERT REPLACEMENTS- NYS Rts 94 & 17A",
+    "btuprice": "$1,737.40",
+    "btxtamt": "$6,949.60",
+    "btoqty": 4.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$7,636.53",
+    "contractAverageBidRankPrice": "$1,909.13"
+   }
+  ]
+ },
+ {
+  "key": "01",
+  "totalAwardAMT": "$2,300.00",
+  "totalEXTAMT": "$2,300.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$2,300.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,245.00",
+  "totalsumofbyregion": "$2,245.00",
+  "overallAverageRegionsBidRankPrice": "$2,069.36",
+  "records": [
+   {
+    "item": "670.1715",
+    "contid": "D265261",
+    "cnpcn": "123629",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY IMPROVEMENT - NY Rte 29",
+    "btuprice": "$2,300.00",
+    "btxtamt": "$2,300.00",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$2,245.00",
+    "contractAverageBidRankPrice": "$2,245.00"
+   }
+  ]
+ },
+ {
+  "key": "03",
+  "totalAwardAMT": "$6,010.00",
+  "totalEXTAMT": "$164,580.00",
+  "totalQty": 83.0,
+  "weightedAverage": "$1,982.89",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,302.00",
+  "totalsumofbyregion": "$4,604.00",
+  "overallAverageRegionsBidRankPrice": "$2,069.36",
+  "records": [
+   {
+    "item": "670.1715",
+    "contid": "D265136",
+    "cnpcn": "350193",
+    "cndtlet": "5/16/2024",
+    "cndescr": "I-81 VIADUCT (COMMUNITY GRID) - CONTRACT 4",
+    "btuprice": "$2,000.00",
+    "btxtamt": "$86,000.00",
+    "btoqty": 43.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.1715",
+    "contid": "D265218",
+    "cnpcn": "350192",
+    "cndtlet": "3/28/2024",
+    "cndescr": "I-81 VIADUCT (COMMUNITY GRID) - CONTRACT 3",
+    "btuprice": "$1,960.00",
+    "btxtamt": "$74,480.00",
+    "btoqty": 38.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.1715",
+    "contid": "D265171",
+    "cnpcn": "380689",
+    "cndtlet": "1/11/2024",
+    "cndescr": "REGIONAL TRAFFIC SIGNAL PROJECT",
+    "btuprice": "$2,050.00",
+    "btxtamt": "$4,100.00",
+    "btoqty": 2.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$4,604.00",
+    "contractAverageBidRankPrice": "$2,302.00"
+   }
+  ]
+ }
+]

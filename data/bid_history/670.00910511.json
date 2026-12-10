@@ -1,0 +1,29 @@
+[
+ {
+  "key": "11",
+  "totalAwardAMT": "$3,000.00",
+  "totalEXTAMT": "$105,000.00",
+  "totalQty": 35.0,
+  "weightedAverage": "$3,000.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "670.00910511",
+    "contid": "D265310",
+    "cnpcn": "X73170",
+    "cndtlet": "10/23/2024",
+    "cndescr": "Bridge Rehabilitation of Fort Hamilton Pkwy",
+    "btuprice": "$3,000.00",
+    "btxtamt": "$105,000.00",
+    "btoqty": 35.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

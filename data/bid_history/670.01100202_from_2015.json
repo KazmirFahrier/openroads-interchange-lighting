@@ -1,0 +1,124 @@
+[
+ {
+  "key": "09",
+  "totalAwardAMT": "$1,100.00",
+  "totalEXTAMT": "$5,500.00",
+  "totalQty": 5.0,
+  "weightedAverage": "$1,100.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,126.67",
+  "totalsumofbyregion": "$5,633.33",
+  "overallAverageRegionsBidRankPrice": "$709.33",
+  "records": [
+   {
+    "item": "670.01100202",
+    "contid": "D265276",
+    "cnpcn": "904354",
+    "cndtlet": "9/26/2024",
+    "cndescr": "Route 11 Retaining Wall, City of Binghamton",
+    "btuprice": "$1,100.00",
+    "btxtamt": "$5,500.00",
+    "btoqty": 5.0,
+    "cndistr": "09",
+    "bidRank": 1,
+    "averageBidRankPrice": "$5,633.33",
+    "contractAverageBidRankPrice": "$1,126.67"
+   }
+  ]
+ },
+ {
+  "key": "01",
+  "totalAwardAMT": "$1,100.00",
+  "totalEXTAMT": "$4,400.00",
+  "totalQty": 4.0,
+  "weightedAverage": "$1,100.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,075.00",
+  "totalsumofbyregion": "$4,300.00",
+  "overallAverageRegionsBidRankPrice": "$709.33",
+  "records": [
+   {
+    "item": "670.01100202",
+    "contid": "D265261",
+    "cnpcn": "123629",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY IMPROVEMENT - NY Rte 29",
+    "btuprice": "$1,100.00",
+    "btxtamt": "$4,400.00",
+    "btoqty": 4.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$4,300.00",
+    "contractAverageBidRankPrice": "$1,075.00"
+   }
+  ]
+ },
+ {
+  "key": "07",
+  "totalAwardAMT": "$1,777.56",
+  "totalEXTAMT": "$34,255.08",
+  "totalQty": 49.0,
+  "weightedAverage": "$699.08",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$741.60",
+  "totalsumofbyregion": "$36,338.36",
+  "overallAverageRegionsBidRankPrice": "$709.33",
+  "records": [
+   {
+    "item": "670.01100202",
+    "contid": "D264842",
+    "cnpcn": "711121",
+    "cndtlet": "8/18/2022",
+    "cndescr": "REPLACEMENT OF BIN 1010120, N.Y. ROUTE 12E OVER CHAUMONT",
+    "btuprice": "$1,140.00",
+    "btxtamt": "$6,840.00",
+    "btoqty": 6.0,
+    "cndistr": "07",
+    "bidRank": 1,
+    "averageBidRankPrice": "$9,140.00",
+    "contractAverageBidRankPrice": "$1,523.33"
+   },
+   {
+    "item": "670.01100202",
+    "contid": "D263345",
+    "cnpcn": "704243",
+    "cndtlet": "2/9/2017",
+    "cndescr": "ROUTE 26, FORT DRUM OVERPASS",
+    "btuprice": "$637.56",
+    "btxtamt": "$27,415.08",
+    "btoqty": 43.0,
+    "cndistr": "07",
+    "bidRank": 1,
+    "averageBidRankPrice": "$27,198.36",
+    "contractAverageBidRankPrice": "$632.52"
+   }
+  ]
+ },
+ {
+  "key": "03",
+  "totalAwardAMT": "$595.00",
+  "totalEXTAMT": "$12,495.00",
+  "totalQty": 21.0,
+  "weightedAverage": "$595.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$465.00",
+  "totalsumofbyregion": "$9,765.00",
+  "overallAverageRegionsBidRankPrice": "$709.33",
+  "records": [
+   {
+    "item": "670.01100202",
+    "contid": "D263702",
+    "cnpcn": "307621",
+    "cndtlet": "9/13/2018",
+    "cndescr": "Two-Way Left Turn Lane (TWLTL) Installation.",
+    "btuprice": "$595.00",
+    "btxtamt": "$12,495.00",
+    "btoqty": 21.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$9,765.00",
+    "contractAverageBidRankPrice": "$465.00"
+   }
+  ]
+ }
+]

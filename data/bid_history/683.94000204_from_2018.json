@@ -1,0 +1,56 @@
+[
+ {
+  "key": "11",
+  "totalAwardAMT": "$78.00",
+  "totalEXTAMT": "$20,202.00",
+  "totalQty": 259.0,
+  "weightedAverage": "$78.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$169.24",
+  "totalsumofbyregion": "$43,834.02",
+  "overallAverageRegionsBidRankPrice": "$169.24",
+  "records": [
+   {
+    "item": "683.94000204",
+    "contid": "D264918",
+    "cnpcn": "X80659",
+    "cndtlet": "2/16/2023",
+    "cndescr": "Long Island Expressway Active Traffic and Demand Management",
+    "btuprice": "$78.00",
+    "btxtamt": "$20,202.00",
+    "btoqty": 259.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$43,834.02",
+    "contractAverageBidRankPrice": "$169.24"
+   }
+  ]
+ },
+ {
+  "key": "04",
+  "totalAwardAMT": "$4.94",
+  "totalEXTAMT": "$11,856.00",
+  "totalQty": 2400.0,
+  "weightedAverage": "$4.94",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$169.24",
+  "records": [
+   {
+    "item": "683.94000204",
+    "contid": "D264550",
+    "cnpcn": "4T3601",
+    "cndtlet": "8/19/2021",
+    "cndescr": "REGION 4 GENERATOR TRANSFER SWITCH IMPROVEMENT PROJECT",
+    "btuprice": "$4.94",
+    "btxtamt": "$11,856.00",
+    "btoqty": 2400.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

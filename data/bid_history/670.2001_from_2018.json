@@ -1,0 +1,29 @@
+[
+ {
+  "key": "11",
+  "totalAwardAMT": "$69.00",
+  "totalEXTAMT": "$6,969.00",
+  "totalQty": 101.0,
+  "weightedAverage": "$69.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "670.2001",
+    "contid": "D265361",
+    "cnpcn": "X73152",
+    "cndtlet": "3/26/2025",
+    "cndescr": "Bridge Rehab of BQE Over Laurel Hill Blvd Between 47 & 58 St",
+    "btuprice": "$69.00",
+    "btxtamt": "$6,969.00",
+    "btoqty": 101.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

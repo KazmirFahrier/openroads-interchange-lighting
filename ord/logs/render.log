@@ -1,0 +1,5 @@
+window aspect 2.6008
+underdeck_U1 frustum 0 synch BentleyStatus.eSUCCESS delta ft 36.41 14.0 1886.11 image 2601 1000 save 0 70915 hidden 2
+underdeck_U2 frustum 0 synch BentleyStatus.eSUCCESS delta ft 36.41 14.0 2446.7 image 2601 1000 save 0 85254 hidden 2
+bridges_from_below frustum 0 synch BentleyStatus.eSUCCESS delta ft 234.07 90.0 2624.95 image 2601 1000 save 0 991821 hidden 1
+END 3.0 s

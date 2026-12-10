@@ -1,0 +1,29 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$1,136.22",
+  "totalEXTAMT": "$19,315.67",
+  "totalQty": 17.0,
+  "weightedAverage": "$1,136.22",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,124.74",
+  "totalsumofbyregion": "$19,120.56",
+  "overallAverageRegionsBidRankPrice": "$1,124.74",
+  "records": [
+   {
+    "item": "670.01111602",
+    "contid": "D264629",
+    "cnpcn": "022948",
+    "cndtlet": "3/10/2022",
+    "cndescr": "OPERATIONAL IMPROVEMENTS  LIE I-495 AND CROOKED HILL ROAD",
+    "btuprice": "$1,136.22",
+    "btxtamt": "$19,315.67",
+    "btoqty": 17.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$19,120.56",
+    "contractAverageBidRankPrice": "$1,124.74"
+   }
+  ]
+ }
+]

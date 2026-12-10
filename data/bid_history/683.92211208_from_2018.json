@@ -1,0 +1,111 @@
+[
+ {
+  "key": "04",
+  "totalAwardAMT": "$4.75",
+  "totalEXTAMT": "$44,730.75",
+  "totalQty": 9417.0,
+  "weightedAverage": "$4.75",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$4.87",
+  "totalsumofbyregion": "$45,829.40",
+  "overallAverageRegionsBidRankPrice": "$5.53",
+  "records": [
+   {
+    "item": "683.92211208",
+    "contid": "D265104",
+    "cnpcn": "410490",
+    "cndtlet": "11/9/2023",
+    "cndescr": "Hwy Improvements-Route 104 from Ridgeway Ave to Culver Road",
+    "btuprice": "$4.75",
+    "btxtamt": "$44,730.75",
+    "btoqty": 9417.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "$45,829.40",
+    "contractAverageBidRankPrice": "$4.87"
+   }
+  ]
+ },
+ {
+  "key": "11",
+  "totalAwardAMT": "$36.50",
+  "totalEXTAMT": "$152,177.00",
+  "totalQty": 19207.0,
+  "weightedAverage": "$7.92",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$5.94",
+  "totalsumofbyregion": "$91,563.52",
+  "overallAverageRegionsBidRankPrice": "$5.53",
+  "records": [
+   {
+    "item": "683.92211208",
+    "contid": "D264918",
+    "cnpcn": "X80659",
+    "cndtlet": "2/16/2023",
+    "cndescr": "Long Island Expressway Active Traffic and Demand Management",
+    "btuprice": "$6.00",
+    "btxtamt": "$83,982.00",
+    "btoqty": 13997.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$76,890.19",
+    "contractAverageBidRankPrice": "$5.49"
+   },
+   {
+    "item": "683.92211208",
+    "contid": "D264511",
+    "cnpcn": "X22872",
+    "cndtlet": "6/3/2021",
+    "cndescr": "LIE Safety Improvements between 48th St & Little Neck Pkwy,",
+    "btuprice": "$20.00",
+    "btxtamt": "$28,400.00",
+    "btoqty": 1420.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$14,673.33",
+    "contractAverageBidRankPrice": "$10.33"
+   },
+   {
+    "item": "683.92211208",
+    "contid": "D263821",
+    "cnpcn": "X72039",
+    "cndtlet": "2/15/2019",
+    "cndescr": " Major Deegan Expy- West 161ST St and Highbridge Interchange",
+    "btuprice": "$10.50",
+    "btxtamt": "$39,795.00",
+    "btoqty": 3790.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "08",
+  "totalAwardAMT": "$3.00",
+  "totalEXTAMT": "$6,570.00",
+  "totalQty": 2190.0,
+  "weightedAverage": "$3.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$5.53",
+  "records": [
+   {
+    "item": "683.92211208",
+    "contid": "D263838",
+    "cnpcn": "810151",
+    "cndtlet": "10/25/2018",
+    "cndescr": "HUCHINSON RIVER PARKWAY LOW BRIDGE WARNING SYSTEM",
+    "btuprice": "$3.00",
+    "btxtamt": "$6,570.00",
+    "btoqty": 2190.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

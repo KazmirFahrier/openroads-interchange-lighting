@@ -1,0 +1,29 @@
+[
+ {
+  "key": "08",
+  "totalAwardAMT": "$15,530.90",
+  "totalEXTAMT": "$295,087.10",
+  "totalQty": 19.0,
+  "weightedAverage": "$15,530.90",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "683.67300025",
+    "contid": "D264942",
+    "cnpcn": "882373",
+    "cndtlet": "4/20/2023",
+    "cndescr": "LHTL  Traffic Signals, Cameras, VMS",
+    "btuprice": "$15,530.90",
+    "btxtamt": "$295,087.10",
+    "btoqty": 19.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

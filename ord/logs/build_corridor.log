@@ -1,0 +1,14 @@
+active file C:\Users\a\Documents\ORD-Interchange\dgn\SR917_CR45_Corridor.dgn
+attachments before ['C:\\Users\\a\\Documents\\ORD-Interchange\\dgn\\SR917_CR45_Geometry.dgn', 'SR917_CR45_Corridor.dgn']
+referenced geometric models 1
+alignments with active profiles ['CR45', 'RAMP-A', 'RAMP-B', 'RAMP-C', 'RAMP-D', 'SR917-NB', 'SR917-SB']
+removed old corridors 7
+CR45 corridor CR45 in Default drop CR 45 - Normal Crown 2% ok 0.00 to 4460.10 ft
+RAMP-A corridor RAMP-A in Default drop Ramp - One-Way 2% ok 0.00 to 929.19 ft
+RAMP-B corridor RAMP-B in Default drop Ramp - One-Way 2% ok 0.00 to 1943.53 ft
+RAMP-C corridor RAMP-C in Default drop Ramp - One-Way 2% ok 0.00 to 1072.74 ft
+RAMP-D corridor RAMP-D in Default drop Ramp - One-Way 2% ok 0.00 to 1532.33 ft
+SR917-NB corridor SR917-NB in Default drop SR 917 Barrel - One-Way 2% ok 0.00 to 3744.40 ft
+SR917-SB corridor SR917-SB in Default drop SR 917 Barrel - One-Way 2% ok 0.00 to 3743.80 ft
+corridors now ['CR45', 'RAMP-A', 'RAMP-B', 'RAMP-C', 'RAMP-D', 'SR917-NB', 'SR917-SB']
+END 14.7 s

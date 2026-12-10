@@ -1,0 +1,83 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$3,054.00",
+  "totalEXTAMT": "$54,972.00",
+  "totalQty": 18.0,
+  "weightedAverage": "$3,054.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$1,105.78",
+  "records": [
+   {
+    "item": "670.41091511",
+    "contid": "D265809",
+    "cnpcn": "005030",
+    "cndtlet": "9/17/2026",
+    "cndescr": "PIN 0050.30 NY 135 Bridge Replace over I-495",
+    "btuprice": "$3,054.00",
+    "btxtamt": "$54,972.00",
+    "btoqty": 18.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "08",
+  "totalAwardAMT": "$656.00",
+  "totalEXTAMT": "$26,240.00",
+  "totalQty": 40.0,
+  "weightedAverage": "$656.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,052.33",
+  "totalsumofbyregion": "$42,093.33",
+  "overallAverageRegionsBidRankPrice": "$1,105.78",
+  "records": [
+   {
+    "item": "670.41091511",
+    "contid": "D264308",
+    "cnpcn": "882372",
+    "cndtlet": "9/10/2020",
+    "cndescr": "LOWER HUDSON TRANSIT LINK, TRAFFIC SIGNALS AND DETECTORS",
+    "btuprice": "$656.00",
+    "btxtamt": "$26,240.00",
+    "btoqty": 40.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$42,093.33",
+    "contractAverageBidRankPrice": "$1,052.33"
+   }
+  ]
+ },
+ {
+  "key": "02",
+  "totalAwardAMT": "$1,410.00",
+  "totalEXTAMT": "$4,230.00",
+  "totalQty": 3.0,
+  "weightedAverage": "$1,410.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,818.33",
+  "totalsumofbyregion": "$5,455.00",
+  "overallAverageRegionsBidRankPrice": "$1,105.78",
+  "records": [
+   {
+    "item": "670.41091511",
+    "contid": "D263987",
+    "cnpcn": "280601",
+    "cndtlet": "7/25/2019",
+    "cndescr": "SR 30A OVER ERIE CANAL BRIDGE REHABILITATION PROJECT",
+    "btuprice": "$1,410.00",
+    "btxtamt": "$4,230.00",
+    "btoqty": 3.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$5,455.00",
+    "contractAverageBidRankPrice": "$1,818.33"
+   }
+  ]
+ }
+]

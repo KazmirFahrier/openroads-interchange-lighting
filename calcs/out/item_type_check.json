@@ -1,0 +1,216 @@
+{
+ "elements_in_model": 290,
+ "pay_item_instances": 620,
+ "items": [
+  {
+   "item": "206.03",
+   "unit": "LF",
+   "model_sum": 9372.7,
+   "model_quantity": 9375,
+   "quantities_csv": 9375,
+   "match": true
+  },
+  {
+   "item": "670.00910011",
+   "unit": "EACH",
+   "model_sum": 2.0,
+   "model_quantity": 2,
+   "quantities_csv": 2,
+   "match": true
+  },
+  {
+   "item": "670.0108",
+   "unit": "EACH",
+   "model_sum": 33.0,
+   "model_quantity": 33,
+   "quantities_csv": 33,
+   "match": true
+  },
+  {
+   "item": "670.01101302",
+   "unit": "EACH",
+   "model_sum": 24.0,
+   "model_quantity": 24,
+   "quantities_csv": 24,
+   "match": true
+  },
+  {
+   "item": "670.01111302",
+   "unit": "EACH",
+   "model_sum": 9.0,
+   "model_quantity": 9,
+   "quantities_csv": 9,
+   "match": true
+  },
+  {
+   "item": "670.15114510",
+   "unit": "EACH",
+   "model_sum": 33.0,
+   "model_quantity": 33,
+   "quantities_csv": 33,
+   "match": true
+  },
+  {
+   "item": "670.19",
+   "unit": "EACH",
+   "model_sum": 33.0,
+   "model_quantity": 33,
+   "quantities_csv": 33,
+   "match": true
+  },
+  {
+   "item": "670.2002",
+   "unit": "LF",
+   "model_sum": 199.7,
+   "model_quantity": 200,
+   "quantities_csv": 200,
+   "match": true
+  },
+  {
+   "item": "670.2602",
+   "unit": "LF",
+   "model_sum": 9562.7,
+   "model_quantity": 9565,
+   "quantities_csv": 9565,
+   "match": true
+  },
+  {
+   "item": "670.3006",
+   "unit": "EACH",
+   "model_sum": 52.0,
+   "model_quantity": 52,
+   "quantities_csv": 52,
+   "match": true
+  },
+  {
+   "item": "670.3020",
+   "unit": "EACH",
+   "model_sum": 2.0,
+   "model_quantity": 2,
+   "quantities_csv": 2,
+   "match": true
+  },
+  {
+   "item": "670.40230008",
+   "unit": "EACH",
+   "model_sum": 2.0,
+   "model_quantity": 2,
+   "quantities_csv": 2,
+   "match": true
+  },
+  {
+   "item": "670.40240008",
+   "unit": "EACH",
+   "model_sum": 2.0,
+   "model_quantity": 2,
+   "quantities_csv": 2,
+   "match": true
+  },
+  {
+   "item": "670.41090611",
+   "unit": "EACH",
+   "model_sum": 2.0,
+   "model_quantity": 2,
+   "quantities_csv": 2,
+   "match": true
+  },
+  {
+   "item": "670.60",
+   "unit": "EACH",
+   "model_sum": 2.0,
+   "model_quantity": 2,
+   "quantities_csv": 2,
+   "match": true
+  },
+  {
+   "item": "670.7003",
+   "unit": "LF",
+   "model_sum": 5548.8,
+   "model_quantity": 5550,
+   "quantities_csv": 5550,
+   "match": true
+  },
+  {
+   "item": "670.7004",
+   "unit": "LF",
+   "model_sum": 1344.4,
+   "model_quantity": 1345,
+   "quantities_csv": 1345,
+   "match": true
+  },
+  {
+   "item": "670.7005",
+   "unit": "LF",
+   "model_sum": 12618.0,
+   "model_quantity": 12620,
+   "quantities_csv": 12620,
+   "match": true
+  },
+  {
+   "item": "670.7006",
+   "unit": "LF",
+   "model_sum": 4033.4,
+   "model_quantity": 4035,
+   "quantities_csv": 4035,
+   "match": true
+  },
+  {
+   "item": "670.7501",
+   "unit": "LF",
+   "model_sum": 8751.1,
+   "model_quantity": 8755,
+   "quantities_csv": 8755,
+   "match": true
+  },
+  {
+   "item": "680.96050304",
+   "unit": "EACH",
+   "model_sum": 1.0,
+   "model_quantity": 1,
+   "quantities_csv": 1,
+   "match": true
+  },
+  {
+   "item": "683.03010010",
+   "unit": "SITE",
+   "model_sum": 1.0,
+   "model_quantity": 1,
+   "quantities_csv": 1,
+   "match": true
+  },
+  {
+   "item": "683.03090010",
+   "unit": "EACH",
+   "model_sum": 1.0,
+   "model_quantity": 1,
+   "quantities_csv": 1,
+   "match": true
+  },
+  {
+   "item": "683.04104011",
+   "unit": "EACH",
+   "model_sum": 1.0,
+   "model_quantity": 1,
+   "quantities_csv": 1,
+   "match": true
+  },
+  {
+   "item": "683.92201208",
+   "unit": "LF",
+   "model_sum": 1813.5,
+   "model_quantity": 1815,
+   "quantities_csv": 1815,
+   "match": true
+  },
+  {
+   "item": "683.94000304",
+   "unit": "LF",
+   "model_sum": 378.3,
+   "model_quantity": 380,
+   "quantities_csv": 380,
+   "match": true
+  }
+ ],
+ "all_match": true,
+ "problems": []
+}

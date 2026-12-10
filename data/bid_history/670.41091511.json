@@ -1,0 +1,29 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$3,054.00",
+  "totalEXTAMT": "$54,972.00",
+  "totalQty": 18.0,
+  "weightedAverage": "$3,054.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "670.41091511",
+    "contid": "D265809",
+    "cnpcn": "005030",
+    "cndtlet": "9/17/2026",
+    "cndescr": "PIN 0050.30 NY 135 Bridge Replace over I-495",
+    "btuprice": "$3,054.00",
+    "btxtamt": "$54,972.00",
+    "btoqty": 18.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "key": "08",
+  "totalAwardAMT": "$10.25",
+  "totalEXTAMT": "$1,435.00",
+  "totalQty": 140.0,
+  "weightedAverage": "$10.25",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$10.83",
+  "records": [
+   {
+    "item": "670.7003",
+    "contid": "D265624",
+    "cnpcn": "881476",
+    "cndtlet": "3/26/2026",
+    "cndescr": "Parkway Guide Sign and Sign Structure Replacement",
+    "btuprice": "$10.25",
+    "btxtamt": "$1,435.00",
+    "btoqty": 140.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "05",
+  "totalAwardAMT": "$15.20",
+  "totalEXTAMT": "$12,149.00",
+  "totalQty": 2277.0,
+  "weightedAverage": "$5.34",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$5.95",
+  "totalsumofbyregion": "$5,186.00",
+  "overallAverageRegionsBidRankPrice": "$10.83",
+  "records": [
+   {
+    "item": "670.7003",
+    "contid": "D265598",
+    "cnpcn": "581503",
+    "cndtlet": "11/6/2025",
+    "cndescr": "ITS REHABILITATION - I-290, I-990, & NY 198",
+    "btuprice": "$6.00",
+    "btxtamt": "$4,872.00",
+    "btoqty": 812.0,
+    "cndistr": "05",
+    "bidRank": 1,
+    "averageBidRankPrice": "$4,872.00",
+    "contractAverageBidRankPrice": "$6.00"
+   },
+   {
+    "item": "670.7003",
+    "contid": "D265504",
+    "cnpcn": "581546",
+    "cndtlet": "6/26/2025",
+    "cndescr": "INTERSECTION IMPROVEMENTS; NY 952J at Murphy Rd and Duerr Rd",
+    "btuprice": "$4.20",
+    "btxtamt": "$252.00",
+    "btoqty": 60.0,
+    "cndistr": "05",
+    "bidRank": 1,
+    "averageBidRankPrice": "$314.00",
+    "contractAverageBidRankPrice": "$5.23"
+   },
+   {
+    "item": "670.7003",
+    "contid": "D265206",
+    "cnpcn": "581557",
+    "cndtlet": "2/29/2024",
+    "cndescr": "ITS INFRASTRUCTURE REHABILITATION & SAFETY NY-33",
+    "btuprice": "$5.00",
+    "btxtamt": "$7,025.00",
+    "btoqty": 1405.0,
+    "cndistr": "05",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "10",
+  "totalAwardAMT": "$5.40",
+  "totalEXTAMT": "$53,622.00",
+  "totalQty": 9930.0,
+  "weightedAverage": "$5.40",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$11.60",
+  "totalsumofbyregion": "$115,188.00",
+  "overallAverageRegionsBidRankPrice": "$10.83",
+  "records": [
+   {
+    "item": "670.7003",
+    "contid": "D265542",
+    "cnpcn": "081051",
+    "cndtlet": "9/11/2025",
+    "cndescr": "Bridge Repairs at Various Locations, Town of Hempstead",
+    "btuprice": "$5.40",
+    "btxtamt": "$53,622.00",
+    "btoqty": 9930.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$115,188.00",
+    "contractAverageBidRankPrice": "$11.60"
+   }
+  ]
+ },
+ {
+  "key": "02",
+  "totalAwardAMT": "$3.00",
+  "totalEXTAMT": "$1,350.00",
+  "totalQty": 450.0,
+  "weightedAverage": "$3.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$3.33",
+  "totalsumofbyregion": "$1,500.00",
+  "overallAverageRegionsBidRankPrice": "$10.83",
+  "records": [
+   {
+    "item": "670.7003",
+    "contid": "D265553",
+    "cnpcn": "2LC131",
+    "cndtlet": "9/11/2025",
+    "cndescr": "LARGE CULVERT REPLACEMENTS",
+    "btuprice": "$3.00",
+    "btxtamt": "$1,350.00",
+    "btoqty": 450.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$1,500.00",
+    "contractAverageBidRankPrice": "$3.33"
+   }
+  ]
+ },
+ {
+  "key": "01",
+  "totalAwardAMT": "$11.50",
+  "totalEXTAMT": "$6,946.00",
+  "totalQty": 604.0,
+  "weightedAverage": "$11.50",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$10.83",
+  "records": [
+   {
+    "item": "670.7003",
+    "contid": "D265225",
+    "cnpcn": "181134",
+    "cndtlet": "5/9/2024",
+    "cndescr": "INTERSTATE OVERHEAD SIGN STRUCTURE REPLACEMENT, SFY 24",
+    "btuprice": "$11.50",
+    "btxtamt": "$6,946.00",
+    "btoqty": 604.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "11",
+  "totalAwardAMT": "$7.00",
+  "totalEXTAMT": "$34,160.00",
+  "totalQty": 4880.0,
+  "weightedAverage": "$7.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$10.83",
+  "records": [
+   {
+    "item": "670.7003",
+    "contid": "D265172",
+    "cnpcn": "XM2142",
+    "cndtlet": "3/14/2024",
+    "cndescr": "Sign Structures Replacement On State Roadways In NYC.",
+    "btuprice": "$7.00",
+    "btxtamt": "$34,160.00",
+    "btoqty": 4880.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

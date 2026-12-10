@@ -1,0 +1,331 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$1,750.00",
+  "totalEXTAMT": "$1,750.00",
+  "totalQty": 3.0,
+  "weightedAverage": "$583.33",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$242.00",
+  "totalsumofbyregion": "$242.00",
+  "overallAverageRegionsBidRankPrice": "$394.43",
+  "records": [
+   {
+    "item": "670.60",
+    "contid": "D265812",
+    "cnpcn": "0SLR26",
+    "cndtlet": "7/30/2026",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT 44",
+    "btuprice": "$750.00",
+    "btxtamt": "$750.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.60",
+    "contid": "D265556",
+    "cnpcn": "0SLR25",
+    "cndtlet": "9/11/2025",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT",
+    "btuprice": "$500.00",
+    "btxtamt": "$500.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.60",
+    "contid": "D265255",
+    "cnpcn": "0SLR24",
+    "cndtlet": "6/6/2024",
+    "cndescr": "HIGHWAY - TRAFFIC SIGNAL AND LIGHTING - Various Locations",
+    "btuprice": "$500.00",
+    "btxtamt": "$500.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$242.00",
+    "contractAverageBidRankPrice": "$242.00"
+   }
+  ]
+ },
+ {
+  "key": "02",
+  "totalAwardAMT": "$1,169.68",
+  "totalEXTAMT": "$17,675.21",
+  "totalQty": 66.0,
+  "weightedAverage": "$267.81",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$442.88",
+  "totalsumofbyregion": "$25,687.15",
+  "overallAverageRegionsBidRankPrice": "$394.43",
+  "records": [
+   {
+    "item": "670.60",
+    "contid": "D265768",
+    "cnpcn": "204707",
+    "cndtlet": "6/25/2026",
+    "cndescr": "BRIDGE PROJECT - North Genesee Street Gateway, City of Utica",
+    "btuprice": "$616.97",
+    "btxtamt": "$14,807.28",
+    "btoqty": 24.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$23,319.76",
+    "contractAverageBidRankPrice": "$971.66"
+   },
+   {
+    "item": "670.60",
+    "contid": "D265416",
+    "cnpcn": "280655",
+    "cndtlet": "2/27/2025",
+    "cndescr": "TRAFFIC SYSTEMS IMPROVEMENT - Various Locations.",
+    "btuprice": "$45.36",
+    "btxtamt": "$362.88",
+    "btoqty": 8.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.60",
+    "contid": "D265347",
+    "cnpcn": "280638",
+    "cndtlet": "11/21/2024",
+    "cndescr": "Intersection improvement - RTE 67 AT CLIZBE AVENUE",
+    "btuprice": "$42.00",
+    "btxtamt": "$504.00",
+    "btoqty": 12.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$538.56",
+    "contractAverageBidRankPrice": "$44.88"
+   },
+   {
+    "item": "670.60",
+    "contid": "D265257",
+    "cnpcn": "206538",
+    "cndtlet": "10/10/2024",
+    "cndescr": "ROUTE 12B & 412 PAVEMENT REHABILATION: VILLAGE OF CLINTON",
+    "btuprice": "$70.00",
+    "btxtamt": "$1,190.00",
+    "btoqty": 17.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$984.58",
+    "contractAverageBidRankPrice": "$57.92"
+   },
+   {
+    "item": "670.60",
+    "contid": "D265237",
+    "cnpcn": "208806",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY PROJECT - ROUTE 921W BURRSTONE RD.",
+    "btuprice": "$375.00",
+    "btxtamt": "$750.00",
+    "btoqty": 2.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$715.90",
+    "contractAverageBidRankPrice": "$357.95"
+   },
+   {
+    "item": "670.60",
+    "contid": "D265179",
+    "cnpcn": "204712",
+    "cndtlet": "1/25/2024",
+    "cndescr": "SAFETY PROJECT - North Genesee Street in the City of Utica.",
+    "btuprice": "$20.35",
+    "btxtamt": "$61.05",
+    "btoqty": 3.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$128.35",
+    "contractAverageBidRankPrice": "$42.78"
+   }
+  ]
+ },
+ {
+  "key": "08",
+  "totalAwardAMT": "$803.21",
+  "totalEXTAMT": "$4,438.97",
+  "totalQty": 14.0,
+  "weightedAverage": "$317.07",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$444.98",
+  "totalsumofbyregion": "$6,229.66",
+  "overallAverageRegionsBidRankPrice": "$394.43",
+  "records": [
+   {
+    "item": "670.60",
+    "contid": "D265781",
+    "cnpcn": "809947",
+    "cndtlet": "5/21/2026",
+    "cndescr": " INTERCHANGE IMPROVEMENTS - CROSS COUNTY PARKWAY EXIT 3",
+    "btuprice": "$302.98",
+    "btxtamt": "$3,938.74",
+    "btoqty": 13.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$3,696.25",
+    "contractAverageBidRankPrice": "$284.33"
+   },
+   {
+    "item": "670.60",
+    "contid": "D265217",
+    "cnpcn": "839209",
+    "cndtlet": "3/28/2024",
+    "cndescr": "Highway Reconstruction US Rt 6 at Annsville Circle",
+    "btuprice": "$500.23",
+    "btxtamt": "$500.23",
+    "btoqty": 1.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$2,533.41",
+    "contractAverageBidRankPrice": "$2,533.41"
+   }
+  ]
+ },
+ {
+  "key": "09",
+  "totalAwardAMT": "$557.00",
+  "totalEXTAMT": "$1,114.00",
+  "totalQty": 2.0,
+  "weightedAverage": "$557.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$394.43",
+  "records": [
+   {
+    "item": "670.60",
+    "contid": "D265753",
+    "cnpcn": "90380A",
+    "cndtlet": "5/7/2026",
+    "cndescr": "HIGHWAY/BRIDGE BINGHAMTON GATEWAY PROJECT -NY 363",
+    "btuprice": "$557.00",
+    "btxtamt": "$1,114.00",
+    "btoqty": 2.0,
+    "cndistr": "09",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "05",
+  "totalAwardAMT": "$79.00",
+  "totalEXTAMT": "$79.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$79.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$90.67",
+  "totalsumofbyregion": "$90.67",
+  "overallAverageRegionsBidRankPrice": "$394.43",
+  "records": [
+   {
+    "item": "670.60",
+    "contid": "D265504",
+    "cnpcn": "581546",
+    "cndtlet": "6/26/2025",
+    "cndescr": "INTERSECTION IMPROVEMENTS; NY 952J at Murphy Rd and Duerr Rd",
+    "btuprice": "$79.00",
+    "btxtamt": "$79.00",
+    "btoqty": 1.0,
+    "cndistr": "05",
+    "bidRank": 1,
+    "averageBidRankPrice": "$90.67",
+    "contractAverageBidRankPrice": "$90.67"
+   }
+  ]
+ },
+ {
+  "key": "03",
+  "totalAwardAMT": "$215.00",
+  "totalEXTAMT": "$790.00",
+  "totalQty": 10.0,
+  "weightedAverage": "$79.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$118.33",
+  "totalsumofbyregion": "$1,183.33",
+  "overallAverageRegionsBidRankPrice": "$394.43",
+  "records": [
+   {
+    "item": "670.60",
+    "contid": "D265337",
+    "cnpcn": "331434",
+    "cndtlet": "1/9/2025",
+    "cndescr": "RT 34 BRIDGE REPLACEMENT OVER SENECA RIVER",
+    "btuprice": "$90.00",
+    "btxtamt": "$180.00",
+    "btoqty": 2.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$390.00",
+    "contractAverageBidRankPrice": "$195.00"
+   },
+   {
+    "item": "670.60",
+    "contid": "D265375",
+    "cnpcn": "380715",
+    "cndtlet": "12/19/2024",
+    "cndescr": "REPAIR/REPLACE NYS CANAL NAVIGATION LIGHTS",
+    "btuprice": "$90.00",
+    "btxtamt": "$540.00",
+    "btoqty": 6.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$720.00",
+    "contractAverageBidRankPrice": "$120.00"
+   },
+   {
+    "item": "670.60",
+    "contid": "D265190",
+    "cnpcn": "304365",
+    "cndtlet": "3/14/2024",
+    "cndescr": "US ROUTE 11 OVER ONEIDA RIVER - BRIDGE REPLACEMENT PROJECT",
+    "btuprice": "$35.00",
+    "btxtamt": "$70.00",
+    "btoqty": 2.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$73.33",
+    "contractAverageBidRankPrice": "$36.67"
+   }
+  ]
+ },
+ {
+  "key": "01",
+  "totalAwardAMT": "$95.50",
+  "totalEXTAMT": "$95.50",
+  "totalQty": 1.0,
+  "weightedAverage": "$95.50",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$93.50",
+  "totalsumofbyregion": "$93.50",
+  "overallAverageRegionsBidRankPrice": "$394.43",
+  "records": [
+   {
+    "item": "670.60",
+    "contid": "D265261",
+    "cnpcn": "123629",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY IMPROVEMENT - NY Rte 29",
+    "btuprice": "$95.50",
+    "btxtamt": "$95.50",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$93.50",
+    "contractAverageBidRankPrice": "$93.50"
+   }
+  ]
+ }
+]

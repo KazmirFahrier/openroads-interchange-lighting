@@ -1,0 +1,29 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$7,065.00",
+  "totalEXTAMT": "$21,195.00",
+  "totalQty": 3.0,
+  "weightedAverage": "$7,065.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$7,596.67",
+  "totalsumofbyregion": "$22,790.00",
+  "overallAverageRegionsBidRankPrice": "$7,596.67",
+  "records": [
+   {
+    "item": "670.15134510",
+    "contid": "D265460",
+    "cnpcn": "051735",
+    "cndtlet": "4/10/2025",
+    "cndescr": "WANTAGH STATE PARKWAY SB RAMPS IMPROVEMENT AT OLD COUNTRY RD",
+    "btuprice": "$7,065.00",
+    "btxtamt": "$21,195.00",
+    "btoqty": 3.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$22,790.00",
+    "contractAverageBidRankPrice": "$7,596.67"
+   }
+  ]
+ }
+]

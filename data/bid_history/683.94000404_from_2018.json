@@ -1,0 +1,56 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$34.00",
+  "totalEXTAMT": "$17,340.00",
+  "totalQty": 510.0,
+  "weightedAverage": "$34.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "683.94000404",
+    "contid": "D265809",
+    "cnpcn": "005030",
+    "cndtlet": "9/17/2026",
+    "cndescr": "PIN 0050.30 NY 135 Bridge Replace over I-495",
+    "btuprice": "$34.00",
+    "btxtamt": "$17,340.00",
+    "btoqty": 510.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "03",
+  "totalAwardAMT": "$62.10",
+  "totalEXTAMT": "$48,438.00",
+  "totalQty": 780.0,
+  "weightedAverage": "$62.10",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "683.94000404",
+    "contid": "D265478",
+    "cnpcn": "350194",
+    "cndtlet": "3/20/2025",
+    "cndescr": "I-81 VIADUCT PROJECT - CONTRACT 5  - PHASE 1",
+    "btuprice": "$62.10",
+    "btxtamt": "$48,438.00",
+    "btoqty": 780.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

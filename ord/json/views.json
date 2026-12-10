@@ -1,0 +1,49 @@
+[
+ {
+  "name": "underdeck_U1",
+  "center": [
+   1093848.16,
+   981945.47,
+   836.98
+  ],
+  "height": 14,
+  "az": 50.86,
+  "el": -18,
+  "px": 1000,
+  "hide": [
+   "Terrain",
+   "Corridor"
+  ]
+ },
+ {
+  "name": "underdeck_U2",
+  "center": [
+   1093926.5,
+   981890.62,
+   838.32
+  ],
+  "height": 14,
+  "az": 229.55,
+  "el": -18,
+  "px": 1000,
+  "hide": [
+   "Terrain",
+   "Corridor"
+  ]
+ },
+ {
+  "name": "bridges_from_below",
+  "center": [
+   1093887.0,
+   981918.0,
+   830.0
+  ],
+  "height": 90,
+  "az": 250.0,
+  "el": -12,
+  "px": 1000,
+  "hide": [
+   "Terrain"
+  ]
+ }
+]

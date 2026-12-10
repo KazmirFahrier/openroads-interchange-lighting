@@ -1,0 +1,8 @@
+# Mac/Linux side of the pipeline (calculations, JSON export, previews, PDF merge). Versions as tested.
+numpy==2.5.5
+scipy==1.18.1
+shapely==2.2.0
+matplotlib==3.11.2
+pyproj==3.8.0
+tifffile==2026.11.26
+pymupdf==2.2

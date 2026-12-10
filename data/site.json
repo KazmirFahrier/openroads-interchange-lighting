@@ -1,0 +1,18 @@
+{
+ "name_fictional": "State Route 917 (expressway) at County Road 45, Town of Calder (fictional names)",
+ "real_terrain_source": "US 219 / NY 391 diamond interchange, Town of Boston, Erie County, NY (terrain and traced geometry only)",
+ "epsg": 2262,
+ "dem_cell_ft": 3.0,
+ "dem_bbox_ft": [
+  1091510.0,
+  979190.0,
+  1096110.0,
+  984790.0
+ ],
+ "osm_bbox_lonlat": [
+  -78.8,
+  42.684,
+  -78.772,
+  42.706
+ ]
+}

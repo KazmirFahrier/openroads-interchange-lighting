@@ -1,0 +1,29 @@
+[
+ {
+  "key": "09",
+  "totalAwardAMT": "$3,220.00",
+  "totalEXTAMT": "$161,000.00",
+  "totalQty": 50.0,
+  "weightedAverage": "$3,220.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "670.3020",
+    "contid": "D265753",
+    "cnpcn": "90380A",
+    "cndtlet": "5/7/2026",
+    "cndescr": "HIGHWAY/BRIDGE BINGHAMTON GATEWAY PROJECT -NY 363",
+    "btuprice": "$3,220.00",
+    "btxtamt": "$161,000.00",
+    "btoqty": 50.0,
+    "cndistr": "09",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

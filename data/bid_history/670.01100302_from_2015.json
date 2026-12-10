@@ -1,0 +1,124 @@
+[
+ {
+  "key": "03",
+  "totalAwardAMT": "$2,720.00",
+  "totalEXTAMT": "$17,590.00",
+  "totalQty": 13.0,
+  "weightedAverage": "$1,353.08",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,743.67",
+  "totalsumofbyregion": "$3,487.33",
+  "overallAverageRegionsBidRankPrice": "$2,843.04",
+  "records": [
+   {
+    "item": "670.01100302",
+    "contid": "D265136",
+    "cnpcn": "350193",
+    "cndtlet": "5/16/2024",
+    "cndescr": "I-81 VIADUCT (COMMUNITY GRID) - CONTRACT 4",
+    "btuprice": "$1,350.00",
+    "btxtamt": "$14,850.00",
+    "btoqty": 11.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.01100302",
+    "contid": "D265171",
+    "cnpcn": "380689",
+    "cndtlet": "1/11/2024",
+    "cndescr": "REGIONAL TRAFFIC SIGNAL PROJECT",
+    "btuprice": "$1,370.00",
+    "btxtamt": "$2,740.00",
+    "btoqty": 2.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$3,487.33",
+    "contractAverageBidRankPrice": "$1,743.67"
+   }
+  ]
+ },
+ {
+  "key": "11",
+  "totalAwardAMT": "$7,000.00",
+  "totalEXTAMT": "$14,000.00",
+  "totalQty": 2.0,
+  "weightedAverage": "$7,000.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$7,566.67",
+  "totalsumofbyregion": "$15,133.33",
+  "overallAverageRegionsBidRankPrice": "$2,843.04",
+  "records": [
+   {
+    "item": "670.01100302",
+    "contid": "D264024",
+    "cnpcn": "XM1851",
+    "cndtlet": "8/8/2019",
+    "cndescr": "BRIDGE MAINTENANCE REPAIRS - ALL COUNTIES IN NEW YORK CITY",
+    "btuprice": "$7,000.00",
+    "btxtamt": "$14,000.00",
+    "btoqty": 2.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$15,133.33",
+    "contractAverageBidRankPrice": "$7,566.67"
+   }
+  ]
+ },
+ {
+  "key": "09",
+  "totalAwardAMT": "$1,280.00",
+  "totalEXTAMT": "$6,400.00",
+  "totalQty": 5.0,
+  "weightedAverage": "$1,280.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,393.33",
+  "totalsumofbyregion": "$6,966.67",
+  "overallAverageRegionsBidRankPrice": "$2,843.04",
+  "records": [
+   {
+    "item": "670.01100302",
+    "contid": "D263951",
+    "cnpcn": "906773",
+    "cndtlet": "4/25/2019",
+    "cndescr": "RTE 960J TIOGA COUNTY - BRIDGE DECK REPLACEMENTS",
+    "btuprice": "$1,280.00",
+    "btxtamt": "$6,400.00",
+    "btoqty": 5.0,
+    "cndistr": "09",
+    "bidRank": 1,
+    "averageBidRankPrice": "$6,966.67",
+    "contractAverageBidRankPrice": "$1,393.33"
+   }
+  ]
+ },
+ {
+  "key": "02",
+  "totalAwardAMT": "$695.00",
+  "totalEXTAMT": "$5,560.00",
+  "totalQty": 8.0,
+  "weightedAverage": "$695.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$2,843.04",
+  "records": [
+   {
+    "item": "670.01100302",
+    "contid": "D263942",
+    "cnpcn": "280586",
+    "cndtlet": "4/11/2019",
+    "cndescr": "RTE. 30 & 30A INTERSECTION SAFETY IMPROVEMENT PROJECT",
+    "btuprice": "$695.00",
+    "btxtamt": "$5,560.00",
+    "btoqty": 8.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

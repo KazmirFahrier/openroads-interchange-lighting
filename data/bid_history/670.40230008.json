@@ -1,0 +1,70 @@
+[
+ {
+  "key": "08",
+  "totalAwardAMT": "$31,699.58",
+  "totalEXTAMT": "$45,598.74",
+  "totalQty": 4.0,
+  "weightedAverage": "$11,399.69",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$17,829.06",
+  "totalsumofbyregion": "$71,316.25",
+  "overallAverageRegionsBidRankPrice": "$15,374.92",
+  "records": [
+   {
+    "item": "670.40230008",
+    "contid": "D265402",
+    "cnpcn": "800224",
+    "cndtlet": "2/20/2025",
+    "cndescr": "REHAB/IMPROVEMENTS & CULVERT REPLACEMENTS- NYS Rts 94 & 17A",
+    "btuprice": "$6,949.58",
+    "btxtamt": "$20,848.74",
+    "btoqty": 3.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$50,399.58",
+    "contractAverageBidRankPrice": "$16,799.86"
+   },
+   {
+    "item": "670.40230008",
+    "contid": "D265217",
+    "cnpcn": "839209",
+    "cndtlet": "3/28/2024",
+    "cndescr": "Highway Reconstruction US Rt 6 at Annsville Circle",
+    "btuprice": "$24,750.00",
+    "btxtamt": "$24,750.00",
+    "btoqty": 1.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$20,916.67",
+    "contractAverageBidRankPrice": "$20,916.67"
+   }
+  ]
+ },
+ {
+  "key": "01",
+  "totalAwardAMT": "$5,650.00",
+  "totalEXTAMT": "$5,650.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$5,650.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$5,558.33",
+  "totalsumofbyregion": "$5,558.33",
+  "overallAverageRegionsBidRankPrice": "$15,374.92",
+  "records": [
+   {
+    "item": "670.40230008",
+    "contid": "D265261",
+    "cnpcn": "123629",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY IMPROVEMENT - NY Rte 29",
+    "btuprice": "$5,650.00",
+    "btxtamt": "$5,650.00",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$5,558.33",
+    "contractAverageBidRankPrice": "$5,558.33"
+   }
+  ]
+ }
+]

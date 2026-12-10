@@ -1,0 +1,57 @@
+[
+ {
+  "key": "04",
+  "totalAwardAMT": "$13,073.00",
+  "totalEXTAMT": "$69,792.00",
+  "totalQty": 15.0,
+  "weightedAverage": "$4,652.80",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$6,918.18",
+  "totalsumofbyregion": "$76,100.00",
+  "overallAverageRegionsBidRankPrice": "$6,918.18",
+  "records": [
+   {
+    "item": "680.96050304",
+    "contid": "D265490",
+    "cnpcn": "4T3622",
+    "cndtlet": "6/5/2025",
+    "cndescr": "Signal Contract for 2026 and 2027",
+    "btuprice": "$3,073.00",
+    "btxtamt": "$12,292.00",
+    "btoqty": 4.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "680.96050304",
+    "contid": "D265336",
+    "cnpcn": "459004",
+    "cndtlet": "12/19/2024",
+    "cndescr": "BRIDGE & ROAD DECK REPLACEMENTS",
+    "btuprice": "$5,500.00",
+    "btxtamt": "$44,000.00",
+    "btoqty": 8.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "$65,600.00",
+    "contractAverageBidRankPrice": "$8,200.00"
+   },
+   {
+    "item": "680.96050304",
+    "contid": "D265196",
+    "cnpcn": "401545",
+    "cndtlet": "2/29/2024",
+    "cndescr": "Route 15A from NYS Thruway to I-390",
+    "btuprice": "$4,500.00",
+    "btxtamt": "$13,500.00",
+    "btoqty": 3.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "$10,500.00",
+    "contractAverageBidRankPrice": "$3,500.00"
+   }
+  ]
+ }
+]

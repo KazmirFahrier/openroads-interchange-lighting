@@ -1,0 +1,124 @@
+[
+ {
+  "key": "02",
+  "totalAwardAMT": "$3,000.00",
+  "totalEXTAMT": "$3,000.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$3,000.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$3,300.00",
+  "totalsumofbyregion": "$3,300.00",
+  "overallAverageRegionsBidRankPrice": "$3,502.10",
+  "records": [
+   {
+    "item": "670.40240008",
+    "contid": "D265553",
+    "cnpcn": "2LC131",
+    "cndtlet": "9/11/2025",
+    "cndescr": "LARGE CULVERT REPLACEMENTS",
+    "btuprice": "$3,000.00",
+    "btxtamt": "$3,000.00",
+    "btoqty": 1.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$3,300.00",
+    "contractAverageBidRankPrice": "$3,300.00"
+   }
+  ]
+ },
+ {
+  "key": "08",
+  "totalAwardAMT": "$6,003.92",
+  "totalEXTAMT": "$10,057.84",
+  "totalQty": 3.0,
+  "weightedAverage": "$3,352.61",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$3,888.65",
+  "totalsumofbyregion": "$11,665.94",
+  "overallAverageRegionsBidRankPrice": "$3,502.10",
+  "records": [
+   {
+    "item": "670.40240008",
+    "contid": "D265402",
+    "cnpcn": "800224",
+    "cndtlet": "2/20/2025",
+    "cndescr": "REHAB/IMPROVEMENTS & CULVERT REPLACEMENTS- NYS Rts 94 & 17A",
+    "btuprice": "$4,053.92",
+    "btxtamt": "$8,107.84",
+    "btoqty": 2.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$7,682.61",
+    "contractAverageBidRankPrice": "$3,841.31"
+   },
+   {
+    "item": "670.40240008",
+    "contid": "D265217",
+    "cnpcn": "839209",
+    "cndtlet": "3/28/2024",
+    "cndescr": "Highway Reconstruction US Rt 6 at Annsville Circle",
+    "btuprice": "$1,950.00",
+    "btxtamt": "$1,950.00",
+    "btoqty": 1.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$3,983.33",
+    "contractAverageBidRankPrice": "$3,983.33"
+   }
+  ]
+ },
+ {
+  "key": "01",
+  "totalAwardAMT": "$2,050.00",
+  "totalEXTAMT": "$2,050.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$2,050.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,013.33",
+  "totalsumofbyregion": "$2,013.33",
+  "overallAverageRegionsBidRankPrice": "$3,502.10",
+  "records": [
+   {
+    "item": "670.40240008",
+    "contid": "D265261",
+    "cnpcn": "123629",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY IMPROVEMENT - NY Rte 29",
+    "btuprice": "$2,050.00",
+    "btxtamt": "$2,050.00",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$2,013.33",
+    "contractAverageBidRankPrice": "$2,013.33"
+   }
+  ]
+ },
+ {
+  "key": "03",
+  "totalAwardAMT": "$3,500.00",
+  "totalEXTAMT": "$3,500.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$3,500.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$4,033.33",
+  "totalsumofbyregion": "$4,033.33",
+  "overallAverageRegionsBidRankPrice": "$3,502.10",
+  "records": [
+   {
+    "item": "670.40240008",
+    "contid": "D265190",
+    "cnpcn": "304365",
+    "cndtlet": "3/14/2024",
+    "cndescr": "US ROUTE 11 OVER ONEIDA RIVER - BRIDGE REPLACEMENT PROJECT",
+    "btuprice": "$3,500.00",
+    "btxtamt": "$3,500.00",
+    "btoqty": 1.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$4,033.33",
+    "contractAverageBidRankPrice": "$4,033.33"
+   }
+  ]
+ }
+]

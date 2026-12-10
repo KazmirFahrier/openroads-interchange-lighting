@@ -1,0 +1,111 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$20,820.23",
+  "totalEXTAMT": "$20,820.23",
+  "totalQty": 3.0,
+  "weightedAverage": "$6,940.08",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$4,267.33",
+  "totalsumofbyregion": "$4,267.33",
+  "overallAverageRegionsBidRankPrice": "$3,142.89",
+  "records": [
+   {
+    "item": "670.1536",
+    "contid": "D265812",
+    "cnpcn": "0SLR26",
+    "cndtlet": "7/30/2026",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT 44",
+    "btuprice": "$8,300.00",
+    "btxtamt": "$8,300.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.1536",
+    "contid": "D265556",
+    "cnpcn": "0SLR25",
+    "cndtlet": "9/11/2025",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT",
+    "btuprice": "$6,920.23",
+    "btxtamt": "$6,920.23",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.1536",
+    "contid": "D265255",
+    "cnpcn": "0SLR24",
+    "cndtlet": "6/6/2024",
+    "cndescr": "HIGHWAY - TRAFFIC SIGNAL AND LIGHTING - Various Locations",
+    "btuprice": "$5,600.00",
+    "btxtamt": "$5,600.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$4,267.33",
+    "contractAverageBidRankPrice": "$4,267.33"
+   }
+  ]
+ },
+ {
+  "key": "09",
+  "totalAwardAMT": "$3,737.50",
+  "totalEXTAMT": "$33,637.50",
+  "totalQty": 9.0,
+  "weightedAverage": "$3,737.50",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$3,187.65",
+  "totalsumofbyregion": "$28,688.85",
+  "overallAverageRegionsBidRankPrice": "$3,142.89",
+  "records": [
+   {
+    "item": "670.1536",
+    "contid": "D265369",
+    "cnpcn": "930725",
+    "cndtlet": "1/23/2025",
+    "cndescr": "INTERSECTION RECONSTRUCTION - Routes 7 & 23",
+    "btuprice": "$3,737.50",
+    "btxtamt": "$33,637.50",
+    "btoqty": 9.0,
+    "cndistr": "09",
+    "bidRank": 1,
+    "averageBidRankPrice": "$28,688.85",
+    "contractAverageBidRankPrice": "$3,187.65"
+   }
+  ]
+ },
+ {
+  "key": "01",
+  "totalAwardAMT": "$2,950.00",
+  "totalEXTAMT": "$17,700.00",
+  "totalQty": 6.0,
+  "weightedAverage": "$2,950.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,888.33",
+  "totalsumofbyregion": "$17,330.00",
+  "overallAverageRegionsBidRankPrice": "$3,142.89",
+  "records": [
+   {
+    "item": "670.1536",
+    "contid": "D265261",
+    "cnpcn": "123629",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY IMPROVEMENT - NY Rte 29",
+    "btuprice": "$2,950.00",
+    "btxtamt": "$17,700.00",
+    "btoqty": 6.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$17,330.00",
+    "contractAverageBidRankPrice": "$2,888.33"
+   }
+  ]
+ }
+]

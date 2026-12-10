@@ -1,0 +1,99 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$51,853.20",
+  "totalEXTAMT": "$51,853.20",
+  "totalQty": 6.0,
+  "weightedAverage": "$8,642.20",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$9,124.49",
+  "totalsumofbyregion": "$27,373.46",
+  "overallAverageRegionsBidRankPrice": "$9,124.49",
+  "records": [
+   {
+    "item": "683.03090010",
+    "contid": "D265809",
+    "cnpcn": "005030",
+    "cndtlet": "9/17/2026",
+    "cndescr": "PIN 0050.30 NY 135 Bridge Replace over I-495",
+    "btuprice": "$9,231.00",
+    "btxtamt": "$9,231.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "683.03090010",
+    "contid": "D265812",
+    "cnpcn": "0SLR26",
+    "cndtlet": "7/30/2026",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT 44",
+    "btuprice": "$9,932.00",
+    "btxtamt": "$9,932.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "683.03090010",
+    "contid": "D265556",
+    "cnpcn": "0SLR25",
+    "cndtlet": "9/11/2025",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT",
+    "btuprice": "$8,131.20",
+    "btxtamt": "$8,131.20",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "683.03090010",
+    "contid": "D265393",
+    "cnpcn": "005409",
+    "cndtlet": "3/27/2025",
+    "cndescr": "Highway Safety and Mobility Improvements - NY 347",
+    "btuprice": "$9,525.00",
+    "btxtamt": "$9,525.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$9,300.00",
+    "contractAverageBidRankPrice": "$9,300.00"
+   },
+   {
+    "item": "683.03090010",
+    "contid": "D265311",
+    "cnpcn": "081002",
+    "cndtlet": "9/26/2024",
+    "cndescr": "Highway Reconstruction Safety Enhancements Various Locations",
+    "btuprice": "$8,034.00",
+    "btxtamt": "$8,034.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$10,457.13",
+    "contractAverageBidRankPrice": "$10,457.13"
+   },
+   {
+    "item": "683.03090010",
+    "contid": "D265255",
+    "cnpcn": "0SLR24",
+    "cndtlet": "6/6/2024",
+    "cndescr": "HIGHWAY - TRAFFIC SIGNAL AND LIGHTING - Various Locations",
+    "btuprice": "$7,000.00",
+    "btxtamt": "$7,000.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$7,616.33",
+    "contractAverageBidRankPrice": "$7,616.33"
+   }
+  ]
+ }
+]

@@ -1,0 +1,153 @@
+[
+ {
+  "key": "03",
+  "totalAwardAMT": "$15,160.00",
+  "totalEXTAMT": "$721,620.00",
+  "totalQty": 165.0,
+  "weightedAverage": "$4,373.45",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$4,693.33",
+  "totalsumofbyregion": "$150,186.67",
+  "overallAverageRegionsBidRankPrice": "$4,641.48",
+  "records": [
+   {
+    "item": "670.0108",
+    "contid": "D265702",
+    "cnpcn": "350204",
+    "cndtlet": "7/30/2026",
+    "cndescr": "I-81 VIADUCT (COMMUNITY GRID) - CONTRACT 6A",
+    "btuprice": "$4,210.00",
+    "btxtamt": "$134,720.00",
+    "btoqty": 32.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$150,186.67",
+    "contractAverageBidRankPrice": "$4,693.33"
+   },
+   {
+    "item": "670.0108",
+    "contid": "D265478",
+    "cnpcn": "350194",
+    "cndtlet": "3/20/2025",
+    "cndescr": "I-81 VIADUCT PROJECT - CONTRACT 5  - PHASE 1",
+    "btuprice": "$4,980.00",
+    "btxtamt": "$413,340.00",
+    "btoqty": 83.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.0108",
+    "contid": "D265136",
+    "cnpcn": "350193",
+    "cndtlet": "5/16/2024",
+    "cndescr": "I-81 VIADUCT (COMMUNITY GRID) - CONTRACT 4",
+    "btuprice": "$2,050.00",
+    "btxtamt": "$24,600.00",
+    "btoqty": 12.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.0108",
+    "contid": "D265218",
+    "cnpcn": "350192",
+    "cndtlet": "3/28/2024",
+    "cndescr": "I-81 VIADUCT (COMMUNITY GRID) - CONTRACT 3",
+    "btuprice": "$3,920.00",
+    "btxtamt": "$148,960.00",
+    "btoqty": 38.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "04",
+  "totalAwardAMT": "$21,000.00",
+  "totalEXTAMT": "$77,500.00",
+  "totalQty": 13.0,
+  "weightedAverage": "$5,961.54",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$4,566.67",
+  "totalsumofbyregion": "$18,266.67",
+  "overallAverageRegionsBidRankPrice": "$4,641.48",
+  "records": [
+   {
+    "item": "670.0108",
+    "contid": "D265636",
+    "cnpcn": "439095",
+    "cndtlet": "1/8/2026",
+    "cndescr": "RESURFACING - I-390, Towns of Brighton",
+    "btuprice": "$8,500.00",
+    "btxtamt": "$17,000.00",
+    "btoqty": 2.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.0108",
+    "contid": "D265586",
+    "cnpcn": "401445",
+    "cndtlet": "11/20/2025",
+    "cndescr": "BRIDGE DECK REPLACEMENT - Route 14 over CSX",
+    "btuprice": "$3,500.00",
+    "btxtamt": "$24,500.00",
+    "btoqty": 7.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.0108",
+    "contid": "D265425",
+    "cnpcn": "449050",
+    "cndtlet": "2/27/2025",
+    "cndescr": "Pavement Resurfacing and Drainage Rehabilitation I-490",
+    "btuprice": "$9,000.00",
+    "btxtamt": "$36,000.00",
+    "btoqty": 4.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "$18,266.67",
+    "contractAverageBidRankPrice": "$4,566.67"
+   }
+  ]
+ },
+ {
+  "key": "09",
+  "totalAwardAMT": "$3,900.00",
+  "totalEXTAMT": "$7,800.00",
+  "totalQty": 2.0,
+  "weightedAverage": "$3,900.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$3,961.50",
+  "totalsumofbyregion": "$7,923.00",
+  "overallAverageRegionsBidRankPrice": "$4,641.48",
+  "records": [
+   {
+    "item": "670.0108",
+    "contid": "D265289",
+    "cnpcn": "935851",
+    "cndtlet": "8/8/2024",
+    "cndescr": "I88 - REST AREA TRUCK PARKING EXPANSION",
+    "btuprice": "$3,900.00",
+    "btxtamt": "$7,800.00",
+    "btoqty": 2.0,
+    "cndistr": "09",
+    "bidRank": 1,
+    "averageBidRankPrice": "$7,923.00",
+    "contractAverageBidRankPrice": "$3,961.50"
+   }
+  ]
+ }
+]

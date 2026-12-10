@@ -1,0 +1,126 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$72,794.80",
+  "totalEXTAMT": "$72,794.80",
+  "totalQty": 6.0,
+  "weightedAverage": "$12,132.47",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$10,549.92",
+  "totalsumofbyregion": "$42,199.66",
+  "overallAverageRegionsBidRankPrice": "$10,952.60",
+  "records": [
+   {
+    "item": "680.84430210",
+    "contid": "D265812",
+    "cnpcn": "0SLR26",
+    "cndtlet": "7/30/2026",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT 44",
+    "btuprice": "$18,564.00",
+    "btxtamt": "$18,564.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "680.84430210",
+    "contid": "D265556",
+    "cnpcn": "0SLR25",
+    "cndtlet": "9/11/2025",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT",
+    "btuprice": "$14,616.80",
+    "btxtamt": "$14,616.80",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "680.84430210",
+    "contid": "D265255",
+    "cnpcn": "0SLR24",
+    "cndtlet": "6/6/2024",
+    "cndescr": "HIGHWAY - TRAFFIC SIGNAL AND LIGHTING - Various Locations",
+    "btuprice": "$11,250.00",
+    "btxtamt": "$11,250.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$11,492.33",
+    "contractAverageBidRankPrice": "$11,492.33"
+   },
+   {
+    "item": "680.84430210",
+    "contid": "D264995",
+    "cnpcn": "0SLR23",
+    "cndtlet": "6/15/2023",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT",
+    "btuprice": "$10,164.00",
+    "btxtamt": "$10,164.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$10,736.33",
+    "contractAverageBidRankPrice": "$10,736.33"
+   },
+   {
+    "item": "680.84430210",
+    "contid": "D264763",
+    "cnpcn": "0SLR22",
+    "cndtlet": "6/16/2022",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT 40 NYSDOT Region-10",
+    "btuprice": "$9,161.00",
+    "btxtamt": "$9,161.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$10,276.00",
+    "contractAverageBidRankPrice": "$10,276.00"
+   },
+   {
+    "item": "680.84430210",
+    "contid": "D264488",
+    "cnpcn": "081029",
+    "cndtlet": "6/17/2021",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT 38, NYSDOT Region 10",
+    "btuprice": "$9,039.00",
+    "btxtamt": "$9,039.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$9,695.00",
+    "contractAverageBidRankPrice": "$9,695.00"
+   }
+  ]
+ },
+ {
+  "key": "08",
+  "totalAwardAMT": "$12,470.00",
+  "totalEXTAMT": "$12,470.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$12,470.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$12,563.33",
+  "totalsumofbyregion": "$12,563.33",
+  "overallAverageRegionsBidRankPrice": "$10,952.60",
+  "records": [
+   {
+    "item": "680.84430210",
+    "contid": "D264324",
+    "cnpcn": "881368",
+    "cndtlet": "1/21/2021",
+    "cndescr": "Bridge Replacement and Rehabilitation, Westchester County",
+    "btuprice": "$12,470.00",
+    "btxtamt": "$12,470.00",
+    "btoqty": 1.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$12,563.33",
+    "contractAverageBidRankPrice": "$12,563.33"
+   }
+  ]
+ }
+]

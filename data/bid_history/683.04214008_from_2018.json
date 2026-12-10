@@ -1,0 +1,29 @@
+[
+ {
+  "key": "08",
+  "totalAwardAMT": "$15,362.50",
+  "totalEXTAMT": "$199,712.50",
+  "totalQty": 13.0,
+  "weightedAverage": "$15,362.50",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$17,560.17",
+  "totalsumofbyregion": "$228,282.17",
+  "overallAverageRegionsBidRankPrice": "$17,560.17",
+  "records": [
+   {
+    "item": "683.04214008",
+    "contid": "D263729",
+    "cnpcn": "806245",
+    "cndtlet": "7/12/2018",
+    "cndescr": "ITS Project for I84, I684, and the Spring Brook Parkway",
+    "btuprice": "$15,362.50",
+    "btxtamt": "$199,712.50",
+    "btoqty": 13.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$228,282.17",
+    "contractAverageBidRankPrice": "$17,560.17"
+   }
+  ]
+ }
+]

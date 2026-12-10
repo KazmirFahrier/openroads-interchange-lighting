@@ -1,0 +1,43 @@
+[
+ {
+  "key": "03",
+  "totalAwardAMT": "$2,720.00",
+  "totalEXTAMT": "$17,590.00",
+  "totalQty": 13.0,
+  "weightedAverage": "$1,353.08",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,743.67",
+  "totalsumofbyregion": "$3,487.33",
+  "overallAverageRegionsBidRankPrice": "$1,743.67",
+  "records": [
+   {
+    "item": "670.01100302",
+    "contid": "D265136",
+    "cnpcn": "350193",
+    "cndtlet": "5/16/2024",
+    "cndescr": "I-81 VIADUCT (COMMUNITY GRID) - CONTRACT 4",
+    "btuprice": "$1,350.00",
+    "btxtamt": "$14,850.00",
+    "btoqty": 11.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.01100302",
+    "contid": "D265171",
+    "cnpcn": "380689",
+    "cndtlet": "1/11/2024",
+    "cndescr": "REGIONAL TRAFFIC SIGNAL PROJECT",
+    "btuprice": "$1,370.00",
+    "btxtamt": "$2,740.00",
+    "btoqty": 2.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$3,487.33",
+    "contractAverageBidRankPrice": "$1,743.67"
+   }
+  ]
+ }
+]

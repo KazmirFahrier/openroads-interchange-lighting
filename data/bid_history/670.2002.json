@@ -1,0 +1,166 @@
+[
+ {
+  "key": "09",
+  "totalAwardAMT": "$49.50",
+  "totalEXTAMT": "$1,237.50",
+  "totalQty": 25.0,
+  "weightedAverage": "$49.50",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$32.47",
+  "records": [
+   {
+    "item": "670.2002",
+    "contid": "D265753",
+    "cnpcn": "90380A",
+    "cndtlet": "5/7/2026",
+    "cndescr": "HIGHWAY/BRIDGE BINGHAMTON GATEWAY PROJECT -NY 363",
+    "btuprice": "$49.50",
+    "btxtamt": "$1,237.50",
+    "btoqty": 25.0,
+    "cndistr": "09",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "08",
+  "totalAwardAMT": "$50.00",
+  "totalEXTAMT": "$6,500.00",
+  "totalQty": 130.0,
+  "weightedAverage": "$50.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$32.47",
+  "records": [
+   {
+    "item": "670.2002",
+    "contid": "D265624",
+    "cnpcn": "881476",
+    "cndtlet": "3/26/2026",
+    "cndescr": "Parkway Guide Sign and Sign Structure Replacement",
+    "btuprice": "$50.00",
+    "btxtamt": "$6,500.00",
+    "btoqty": 130.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "10",
+  "totalAwardAMT": "$121.00",
+  "totalEXTAMT": "$14,715.00",
+  "totalQty": 610.0,
+  "weightedAverage": "$24.12",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$30.26",
+  "totalsumofbyregion": "$7,868.33",
+  "overallAverageRegionsBidRankPrice": "$32.47",
+  "records": [
+   {
+    "item": "670.2002",
+    "contid": "D265733",
+    "cnpcn": "055322",
+    "cndtlet": "3/26/2026",
+    "cndescr": "Pavement Resurfacing NY24 from MSP to NY110",
+    "btuprice": "$24.00",
+    "btxtamt": "$5,400.00",
+    "btoqty": 225.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D265740",
+    "cnpcn": "081082",
+    "cndtlet": "3/26/2026",
+    "cndescr": "Asphalt Pavement Resurfacing  NY 27 Nassau/Suffolk Line.",
+    "btuprice": "$25.00",
+    "btxtamt": "$1,875.00",
+    "btoqty": 75.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$3,375.00",
+    "contractAverageBidRankPrice": "$45.00"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D265732",
+    "cnpcn": "005935",
+    "cndtlet": "3/12/2026",
+    "cndescr": "Asphalt Pavement Resurfacing  NY 27.",
+    "btuprice": "$24.00",
+    "btxtamt": "$3,000.00",
+    "btoqty": 125.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D265722",
+    "cnpcn": "004245",
+    "cndtlet": "3/5/2026",
+    "cndescr": "Asphalt Resurfacing NY25 from Kings Park Rd to NY111",
+    "btuprice": "$24.00",
+    "btxtamt": "$1,920.00",
+    "btoqty": 80.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$1,973.33",
+    "contractAverageBidRankPrice": "$24.67"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D265725",
+    "cnpcn": "005934",
+    "cndtlet": "3/5/2026",
+    "cndescr": "Asphalt Pavement Resurfacing  NY 27",
+    "btuprice": "$24.00",
+    "btxtamt": "$2,520.00",
+    "btoqty": 105.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$2,520.00",
+    "contractAverageBidRankPrice": "$24.00"
+   }
+  ]
+ },
+ {
+  "key": "02",
+  "totalAwardAMT": "$30.00",
+  "totalEXTAMT": "$5,400.00",
+  "totalQty": 180.0,
+  "weightedAverage": "$30.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$35.67",
+  "totalsumofbyregion": "$6,420.00",
+  "overallAverageRegionsBidRankPrice": "$32.47",
+  "records": [
+   {
+    "item": "670.2002",
+    "contid": "D265553",
+    "cnpcn": "2LC131",
+    "cndtlet": "9/11/2025",
+    "cndescr": "LARGE CULVERT REPLACEMENTS",
+    "btuprice": "$30.00",
+    "btxtamt": "$5,400.00",
+    "btoqty": 180.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$6,420.00",
+    "contractAverageBidRankPrice": "$35.67"
+   }
+  ]
+ }
+]

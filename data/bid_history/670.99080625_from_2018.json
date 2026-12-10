@@ -1,0 +1,29 @@
+[
+ {
+  "key": "11",
+  "totalAwardAMT": "$39.50",
+  "totalEXTAMT": "$4,740.00",
+  "totalQty": 120.0,
+  "weightedAverage": "$39.50",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "670.99080625",
+    "contid": "D263747",
+    "cnpcn": "X73149",
+    "cndtlet": "7/13/2018",
+    "cndescr": "Signal at I-895 &  Urban Bvd Const Ped Brdg Ovr Brx Rvr",
+    "btuprice": "$39.50",
+    "btxtamt": "$4,740.00",
+    "btoqty": 120.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

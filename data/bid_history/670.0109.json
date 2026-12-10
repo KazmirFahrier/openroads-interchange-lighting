@@ -1,0 +1,83 @@
+[
+ {
+  "key": "02",
+  "totalAwardAMT": "$3,622.59",
+  "totalEXTAMT": "$21,735.54",
+  "totalQty": 6.0,
+  "weightedAverage": "$3,622.59",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$4,574.20",
+  "totalsumofbyregion": "$27,445.18",
+  "overallAverageRegionsBidRankPrice": "$3,238.64",
+  "records": [
+   {
+    "item": "670.0109",
+    "contid": "D265768",
+    "cnpcn": "204707",
+    "cndtlet": "6/25/2026",
+    "cndescr": "BRIDGE PROJECT - North Genesee Street Gateway, City of Utica",
+    "btuprice": "$3,622.59",
+    "btxtamt": "$21,735.54",
+    "btoqty": 6.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$27,445.18",
+    "contractAverageBidRankPrice": "$4,574.20"
+   }
+  ]
+ },
+ {
+  "key": "05",
+  "totalAwardAMT": "$3,100.00",
+  "totalEXTAMT": "$27,900.00",
+  "totalQty": 9.0,
+  "weightedAverage": "$3,100.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,933.33",
+  "totalsumofbyregion": "$26,400.00",
+  "overallAverageRegionsBidRankPrice": "$3,238.64",
+  "records": [
+   {
+    "item": "670.0109",
+    "contid": "D265504",
+    "cnpcn": "581546",
+    "cndtlet": "6/26/2025",
+    "cndescr": "INTERSECTION IMPROVEMENTS; NY 952J at Murphy Rd and Duerr Rd",
+    "btuprice": "$3,100.00",
+    "btxtamt": "$27,900.00",
+    "btoqty": 9.0,
+    "cndistr": "05",
+    "bidRank": 1,
+    "averageBidRankPrice": "$26,400.00",
+    "contractAverageBidRankPrice": "$2,933.33"
+   }
+  ]
+ },
+ {
+  "key": "04",
+  "totalAwardAMT": "$2,000.00",
+  "totalEXTAMT": "$100,000.00",
+  "totalQty": 50.0,
+  "weightedAverage": "$2,000.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$3,133.33",
+  "totalsumofbyregion": "$156,666.67",
+  "overallAverageRegionsBidRankPrice": "$3,238.64",
+  "records": [
+   {
+    "item": "670.0109",
+    "contid": "D265336",
+    "cnpcn": "459004",
+    "cndtlet": "12/19/2024",
+    "cndescr": "BRIDGE & ROAD DECK REPLACEMENTS",
+    "btuprice": "$2,000.00",
+    "btxtamt": "$100,000.00",
+    "btoqty": 50.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "$156,666.67",
+    "contractAverageBidRankPrice": "$3,133.33"
+   }
+  ]
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "key": "09",
+  "totalAwardAMT": "$1,240.00",
+  "totalEXTAMT": "$1,240.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$1,240.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$933.34",
+  "records": [
+   {
+    "item": "670.41090611",
+    "contid": "D265753",
+    "cnpcn": "90380A",
+    "cndtlet": "5/7/2026",
+    "cndescr": "HIGHWAY/BRIDGE BINGHAMTON GATEWAY PROJECT -NY 363",
+    "btuprice": "$1,240.00",
+    "btxtamt": "$1,240.00",
+    "btoqty": 1.0,
+    "cndistr": "09",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "02",
+  "totalAwardAMT": "$500.00",
+  "totalEXTAMT": "$1,000.00",
+  "totalQty": 2.0,
+  "weightedAverage": "$500.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$933.34",
+  "totalsumofbyregion": "$1,866.67",
+  "overallAverageRegionsBidRankPrice": "$933.34",
+  "records": [
+   {
+    "item": "670.41090611",
+    "contid": "D265553",
+    "cnpcn": "2LC131",
+    "cndtlet": "9/11/2025",
+    "cndescr": "LARGE CULVERT REPLACEMENTS",
+    "btuprice": "$500.00",
+    "btxtamt": "$1,000.00",
+    "btoqty": 2.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$1,866.67",
+    "contractAverageBidRankPrice": "$933.33"
+   }
+  ]
+ }
+]

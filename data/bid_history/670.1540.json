@@ -1,0 +1,29 @@
+[
+ {
+  "key": "03",
+  "totalAwardAMT": "$5,660.00",
+  "totalEXTAMT": "$5,660.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$5,660.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "670.1540",
+    "contid": "D265478",
+    "cnpcn": "350194",
+    "cndtlet": "3/20/2025",
+    "cndescr": "I-81 VIADUCT PROJECT - CONTRACT 5  - PHASE 1",
+    "btuprice": "$5,660.00",
+    "btxtamt": "$5,660.00",
+    "btoqty": 1.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

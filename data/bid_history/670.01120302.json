@@ -1,0 +1,112 @@
+[
+ {
+  "key": "08",
+  "totalAwardAMT": "$680.84",
+  "totalEXTAMT": "$8,850.92",
+  "totalQty": 13.0,
+  "weightedAverage": "$680.84",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$960.28",
+  "totalsumofbyregion": "$12,483.64",
+  "overallAverageRegionsBidRankPrice": "$1,083.41",
+  "records": [
+   {
+    "item": "670.01120302",
+    "contid": "D265781",
+    "cnpcn": "809947",
+    "cndtlet": "5/21/2026",
+    "cndescr": " INTERCHANGE IMPROVEMENTS - CROSS COUNTY PARKWAY EXIT 3",
+    "btuprice": "$680.84",
+    "btxtamt": "$8,850.92",
+    "btoqty": 13.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$12,483.64",
+    "contractAverageBidRankPrice": "$960.28"
+   }
+  ]
+ },
+ {
+  "key": "02",
+  "totalAwardAMT": "$6,406.75",
+  "totalEXTAMT": "$46,148.25",
+  "totalQty": 42.0,
+  "weightedAverage": "$1,098.77",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,130.49",
+  "totalsumofbyregion": "$38,436.57",
+  "overallAverageRegionsBidRankPrice": "$1,083.41",
+  "records": [
+   {
+    "item": "670.01120302",
+    "contid": "D265416",
+    "cnpcn": "280655",
+    "cndtlet": "2/27/2025",
+    "cndescr": "TRAFFIC SYSTEMS IMPROVEMENT - Various Locations.",
+    "btuprice": "$1,339.00",
+    "btxtamt": "$10,712.00",
+    "btoqty": 8.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.01120302",
+    "contid": "D265347",
+    "cnpcn": "280638",
+    "cndtlet": "11/21/2024",
+    "cndescr": "Intersection improvement - RTE 67 AT CLIZBE AVENUE",
+    "btuprice": "$627.00",
+    "btxtamt": "$7,524.00",
+    "btoqty": 12.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$8,241.60",
+    "contractAverageBidRankPrice": "$686.80"
+   },
+   {
+    "item": "670.01120302",
+    "contid": "D265257",
+    "cnpcn": "206538",
+    "cndtlet": "10/10/2024",
+    "cndescr": "ROUTE 12B & 412 PAVEMENT REHABILATION: VILLAGE OF CLINTON",
+    "btuprice": "$1,135.00",
+    "btxtamt": "$19,295.00",
+    "btoqty": 17.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$21,983.55",
+    "contractAverageBidRankPrice": "$1,293.15"
+   },
+   {
+    "item": "670.01120302",
+    "contid": "D265237",
+    "cnpcn": "208806",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY PROJECT - ROUTE 921W BURRSTONE RD.",
+    "btuprice": "$1,300.00",
+    "btxtamt": "$2,600.00",
+    "btoqty": 2.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$2,805.67",
+    "contractAverageBidRankPrice": "$1,402.83"
+   },
+   {
+    "item": "670.01120302",
+    "contid": "D265179",
+    "cnpcn": "204712",
+    "cndtlet": "1/25/2024",
+    "cndescr": "SAFETY PROJECT - North Genesee Street in the City of Utica.",
+    "btuprice": "$2,005.75",
+    "btxtamt": "$6,017.25",
+    "btoqty": 3.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$5,405.75",
+    "contractAverageBidRankPrice": "$1,801.92"
+   }
+  ]
+ }
+]

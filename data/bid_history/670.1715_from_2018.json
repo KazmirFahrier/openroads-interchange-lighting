@@ -1,0 +1,262 @@
+[
+ {
+  "key": "08",
+  "totalAwardAMT": "$1,737.40",
+  "totalEXTAMT": "$6,949.60",
+  "totalQty": 4.0,
+  "weightedAverage": "$1,737.40",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,909.13",
+  "totalsumofbyregion": "$7,636.53",
+  "overallAverageRegionsBidRankPrice": "$907.65",
+  "records": [
+   {
+    "item": "670.1715",
+    "contid": "D265402",
+    "cnpcn": "800224",
+    "cndtlet": "2/20/2025",
+    "cndescr": "REHAB/IMPROVEMENTS & CULVERT REPLACEMENTS- NYS Rts 94 & 17A",
+    "btuprice": "$1,737.40",
+    "btxtamt": "$6,949.60",
+    "btoqty": 4.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$7,636.53",
+    "contractAverageBidRankPrice": "$1,909.13"
+   }
+  ]
+ },
+ {
+  "key": "01",
+  "totalAwardAMT": "$4,275.00",
+  "totalEXTAMT": "$9,075.00",
+  "totalQty": 9.0,
+  "weightedAverage": "$1,008.33",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,760.00",
+  "totalsumofbyregion": "$3,520.00",
+  "overallAverageRegionsBidRankPrice": "$907.65",
+  "records": [
+   {
+    "item": "670.1715",
+    "contid": "D265261",
+    "cnpcn": "123629",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY IMPROVEMENT - NY Rte 29",
+    "btuprice": "$2,300.00",
+    "btxtamt": "$2,300.00",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$2,245.00",
+    "contractAverageBidRankPrice": "$2,245.00"
+   },
+   {
+    "item": "670.1715",
+    "contid": "D264594",
+    "cnpcn": "108540",
+    "cndtlet": "10/21/2021",
+    "cndescr": "Carman Road Safety Enhancements, Intersection Reconstruction",
+    "btuprice": "$1,175.00",
+    "btxtamt": "$1,175.00",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$1,275.00",
+    "contractAverageBidRankPrice": "$1,275.00"
+   },
+   {
+    "item": "670.1715",
+    "contid": "D264478",
+    "cnpcn": "108979",
+    "cndtlet": "4/22/2021",
+    "cndescr": "Route 4 at I90 Roundabout & Other Safety Improvements",
+    "btuprice": "$800.00",
+    "btxtamt": "$5,600.00",
+    "btoqty": 7.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "03",
+  "totalAwardAMT": "$9,059.00",
+  "totalEXTAMT": "$291,478.00",
+  "totalQty": 259.0,
+  "weightedAverage": "$1,125.40",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$785.42",
+  "totalsumofbyregion": "$139,804.84",
+  "overallAverageRegionsBidRankPrice": "$907.65",
+  "records": [
+   {
+    "item": "670.1715",
+    "contid": "D265136",
+    "cnpcn": "350193",
+    "cndtlet": "5/16/2024",
+    "cndescr": "I-81 VIADUCT (COMMUNITY GRID) - CONTRACT 4",
+    "btuprice": "$2,000.00",
+    "btxtamt": "$86,000.00",
+    "btoqty": 43.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.1715",
+    "contid": "D265218",
+    "cnpcn": "350192",
+    "cndtlet": "3/28/2024",
+    "cndescr": "I-81 VIADUCT (COMMUNITY GRID) - CONTRACT 3",
+    "btuprice": "$1,960.00",
+    "btxtamt": "$74,480.00",
+    "btoqty": 38.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.1715",
+    "contid": "D265171",
+    "cnpcn": "380689",
+    "cndtlet": "1/11/2024",
+    "cndescr": "REGIONAL TRAFFIC SIGNAL PROJECT",
+    "btuprice": "$2,050.00",
+    "btxtamt": "$4,100.00",
+    "btoqty": 2.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$4,604.00",
+    "contractAverageBidRankPrice": "$2,302.00"
+   },
+   {
+    "item": "670.1715",
+    "contid": "D265023",
+    "cnpcn": "303771",
+    "cndtlet": "6/29/2023",
+    "cndescr": "INTERSECTION IMPROVEMENTS, Route 31, Town Of Cicero.",
+    "btuprice": "$1,049.00",
+    "btxtamt": "$2,098.00",
+    "btoqty": 2.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$2,264.17",
+    "contractAverageBidRankPrice": "$1,132.08"
+   },
+   {
+    "item": "670.1715",
+    "contid": "D265030",
+    "cnpcn": "350179",
+    "cndtlet": "4/20/2023",
+    "cndescr": "AIRPORT ROAD OVER I-81 BRIDGES REHABILITATION",
+    "btuprice": "$1,300.00",
+    "btxtamt": "$6,500.00",
+    "btoqty": 5.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$6,750.00",
+    "contractAverageBidRankPrice": "$1,350.00"
+   },
+   {
+    "item": "670.1715",
+    "contid": "D264293",
+    "cnpcn": "310421",
+    "cndtlet": "9/24/2020",
+    "cndescr": "DECK REPLACEMENTS OF NYS RT 635 BRIDGES",
+    "btuprice": "$700.00",
+    "btxtamt": "$118,300.00",
+    "btoqty": 169.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$126,186.67",
+    "contractAverageBidRankPrice": "$746.67"
+   }
+  ]
+ },
+ {
+  "key": "10",
+  "totalAwardAMT": "$2,556.49",
+  "totalEXTAMT": "$25,564.85",
+  "totalQty": 10.0,
+  "weightedAverage": "$2,556.49",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,530.83",
+  "totalsumofbyregion": "$25,308.28",
+  "overallAverageRegionsBidRankPrice": "$907.65",
+  "records": [
+   {
+    "item": "670.1715",
+    "contid": "D264629",
+    "cnpcn": "022948",
+    "cndtlet": "3/10/2022",
+    "cndescr": "OPERATIONAL IMPROVEMENTS  LIE I-495 AND CROOKED HILL ROAD",
+    "btuprice": "$2,556.49",
+    "btxtamt": "$25,564.85",
+    "btoqty": 10.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$25,308.28",
+    "contractAverageBidRankPrice": "$2,530.83"
+   }
+  ]
+ },
+ {
+  "key": "02",
+  "totalAwardAMT": "$840.00",
+  "totalEXTAMT": "$10,920.00",
+  "totalQty": 13.0,
+  "weightedAverage": "$840.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$893.33",
+  "totalsumofbyregion": "$11,613.33",
+  "overallAverageRegionsBidRankPrice": "$907.65",
+  "records": [
+   {
+    "item": "670.1715",
+    "contid": "D264031",
+    "cnpcn": "280564",
+    "cndtlet": "7/25/2019",
+    "cndescr": "REHABILITATION OF 7 BINS IN THE CITY OF AMSTERDAM",
+    "btuprice": "$840.00",
+    "btxtamt": "$10,920.00",
+    "btoqty": 13.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$11,613.33",
+    "contractAverageBidRankPrice": "$893.33"
+   }
+  ]
+ },
+ {
+  "key": "05",
+  "totalAwardAMT": "$750.00",
+  "totalEXTAMT": "$6,000.00",
+  "totalQty": 8.0,
+  "weightedAverage": "$750.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$907.65",
+  "records": [
+   {
+    "item": "670.1715",
+    "contid": "D263585",
+    "cnpcn": "551254",
+    "cndtlet": "1/11/2018",
+    "cndescr": "RAILING REHABILITATION - NY ROUTE 33 EXPRESSWAY AND HUMBOLDT",
+    "btuprice": "$750.00",
+    "btxtamt": "$6,000.00",
+    "btoqty": 8.0,
+    "cndistr": "05",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

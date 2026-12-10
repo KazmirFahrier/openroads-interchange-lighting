@@ -1,0 +1,56 @@
+[
+ {
+  "key": "08",
+  "totalAwardAMT": "$694.96",
+  "totalEXTAMT": "$2,779.84",
+  "totalQty": 4.0,
+  "weightedAverage": "$694.96",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$737.65",
+  "totalsumofbyregion": "$2,950.61",
+  "overallAverageRegionsBidRankPrice": "$906.33",
+  "records": [
+   {
+    "item": "670.01101202",
+    "contid": "D265402",
+    "cnpcn": "800224",
+    "cndtlet": "2/20/2025",
+    "cndescr": "REHAB/IMPROVEMENTS & CULVERT REPLACEMENTS- NYS Rts 94 & 17A",
+    "btuprice": "$694.96",
+    "btxtamt": "$2,779.84",
+    "btoqty": 4.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$2,950.61",
+    "contractAverageBidRankPrice": "$737.65"
+   }
+  ]
+ },
+ {
+  "key": "01",
+  "totalAwardAMT": "$1,100.00",
+  "totalEXTAMT": "$4,400.00",
+  "totalQty": 4.0,
+  "weightedAverage": "$1,100.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,075.00",
+  "totalsumofbyregion": "$4,300.00",
+  "overallAverageRegionsBidRankPrice": "$906.33",
+  "records": [
+   {
+    "item": "670.01101202",
+    "contid": "D265261",
+    "cnpcn": "123629",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY IMPROVEMENT - NY Rte 29",
+    "btuprice": "$1,100.00",
+    "btxtamt": "$4,400.00",
+    "btoqty": 4.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$4,300.00",
+    "contractAverageBidRankPrice": "$1,075.00"
+   }
+  ]
+ }
+]

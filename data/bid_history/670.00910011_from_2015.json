@@ -1,0 +1,57 @@
+[
+ {
+  "key": "11",
+  "totalAwardAMT": "$6,759.00",
+  "totalEXTAMT": "$191,613.00",
+  "totalQty": 116.0,
+  "weightedAverage": "$1,651.84",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,975.00",
+  "totalsumofbyregion": "$23,800.00",
+  "overallAverageRegionsBidRankPrice": "$2,975.00",
+  "records": [
+   {
+    "item": "670.00910011",
+    "contid": "D265361",
+    "cnpcn": "X73152",
+    "cndtlet": "3/26/2025",
+    "cndescr": "Bridge Rehab of BQE Over Laurel Hill Blvd Between 47 & 58 St",
+    "btuprice": "$1,500.00",
+    "btxtamt": "$151,500.00",
+    "btoqty": 101.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.00910011",
+    "contid": "D263452",
+    "cnpcn": "X72977",
+    "cndtlet": "5/24/2017",
+    "cndescr": "THE REPLACEMENT OF THE KOSCIUSZKO BRIDGE OVER NEWTOWN CREEK",
+    "btuprice": "$1,959.00",
+    "btxtamt": "$13,713.00",
+    "btoqty": 7.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.00910011",
+    "contid": "D262985",
+    "cnpcn": "X05163",
+    "cndtlet": "10/22/2015",
+    "cndescr": "REHABILITATION OF 188TH STREET BRIDGE OVER THE GRAND CENTRAL",
+    "btuprice": "$3,300.00",
+    "btxtamt": "$26,400.00",
+    "btoqty": 8.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$23,800.00",
+    "contractAverageBidRankPrice": "$2,975.00"
+   }
+  ]
+ }
+]

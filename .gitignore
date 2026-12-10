@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+!ord/logs/*.log
+# fetched again by src/dem.py
+data/dem/raw/
+# third-party reference documents (sources listed in README.md)
+data/refs/
+data/nysdot_pay_item_catalog_us.xlsx
+# VM setup and API exploration scripts
+ord/dev/

@@ -1,0 +1,56 @@
+[
+ {
+  "key": "03",
+  "totalAwardAMT": "$733.00",
+  "totalEXTAMT": "$8,063.00",
+  "totalQty": 11.0,
+  "weightedAverage": "$733.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$883.25",
+  "totalsumofbyregion": "$9,715.75",
+  "overallAverageRegionsBidRankPrice": "$1,098.88",
+  "records": [
+   {
+    "item": "670.01111302",
+    "contid": "D265023",
+    "cnpcn": "303771",
+    "cndtlet": "6/29/2023",
+    "cndescr": "INTERSECTION IMPROVEMENTS, Route 31, Town Of Cicero.",
+    "btuprice": "$733.00",
+    "btxtamt": "$8,063.00",
+    "btoqty": 11.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$9,715.75",
+    "contractAverageBidRankPrice": "$883.25"
+   }
+  ]
+ },
+ {
+  "key": "02",
+  "totalAwardAMT": "$1,070.00",
+  "totalEXTAMT": "$98,440.00",
+  "totalQty": 92.0,
+  "weightedAverage": "$1,070.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,124.67",
+  "totalsumofbyregion": "$103,469.33",
+  "overallAverageRegionsBidRankPrice": "$1,098.88",
+  "records": [
+   {
+    "item": "670.01111302",
+    "contid": "D263572",
+    "cnpcn": "280532",
+    "cndtlet": "1/11/2018",
+    "cndescr": "NY ROUTE 5S & JOHN STREET SAFETY IMPROVEMENT PROJECT:",
+    "btuprice": "$1,070.00",
+    "btxtamt": "$98,440.00",
+    "btoqty": 92.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$103,469.33",
+    "contractAverageBidRankPrice": "$1,124.67"
+   }
+  ]
+ }
+]

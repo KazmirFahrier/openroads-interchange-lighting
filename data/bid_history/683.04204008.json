@@ -1,0 +1,57 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$98,610.00",
+  "totalEXTAMT": "$98,610.00",
+  "totalQty": 3.0,
+  "weightedAverage": "$32,870.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$22,998.33",
+  "totalsumofbyregion": "$22,998.33",
+  "overallAverageRegionsBidRankPrice": "$22,998.33",
+  "records": [
+   {
+    "item": "683.04204008",
+    "contid": "D265812",
+    "cnpcn": "0SLR26",
+    "cndtlet": "7/30/2026",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT 44",
+    "btuprice": "$54,000.00",
+    "btxtamt": "$54,000.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "683.04204008",
+    "contid": "D265556",
+    "cnpcn": "0SLR25",
+    "cndtlet": "9/11/2025",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT",
+    "btuprice": "$22,285.00",
+    "btxtamt": "$22,285.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "683.04204008",
+    "contid": "D265255",
+    "cnpcn": "0SLR24",
+    "cndtlet": "6/6/2024",
+    "cndescr": "HIGHWAY - TRAFFIC SIGNAL AND LIGHTING - Various Locations",
+    "btuprice": "$22,325.00",
+    "btxtamt": "$22,325.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$22,998.33",
+    "contractAverageBidRankPrice": "$22,998.33"
+   }
+  ]
+ }
+]

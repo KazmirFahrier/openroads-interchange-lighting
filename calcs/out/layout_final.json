@@ -1,0 +1,2073 @@
+{
+ "poles": [
+  {
+   "id": "L1",
+   "align": "SR917_NB",
+   "sta": 50.0,
+   "off": 27.0,
+   "lum": "L172",
+   "x": 1093673.41,
+   "y": 980642.491,
+   "ground": 822.201,
+   "pole_len": 35.5,
+   "foundation_top": 822.534,
+   "shaft_base": 823.951,
+   "lum_x": 1093659.798,
+   "lum_y": 980645.765,
+   "lum_z": 863.451,
+   "mh": 40.003,
+   "arm_deg": 166.473,
+   "kind": "pole"
+  },
+  {
+   "id": "L2",
+   "align": "SR917_NB",
+   "sta": 250.0,
+   "off": 27.0,
+   "lum": "L172",
+   "x": 1093720.19,
+   "y": 980836.943,
+   "ground": 826.83,
+   "pole_len": 34.5,
+   "foundation_top": 827.163,
+   "shaft_base": 828.58,
+   "lum_x": 1093706.579,
+   "lum_y": 980840.217,
+   "lum_z": 867.08,
+   "mh": 40.047,
+   "arm_deg": 166.473,
+   "kind": "pole"
+  },
+  {
+   "id": "L3",
+   "align": "SR917_NB",
+   "sta": 2970.0,
+   "off": 34.0,
+   "lum": "L100",
+   "x": 1094036.395,
+   "y": 983530.723,
+   "ground": 826.962,
+   "pole_len": 34.0,
+   "foundation_top": 827.295,
+   "shaft_base": 828.712,
+   "lum_x": 1094022.431,
+   "lum_y": 983529.71,
+   "lum_z": 866.712,
+   "mh": 39.821,
+   "arm_deg": -175.852,
+   "kind": "pole"
+  },
+  {
+   "id": "L4",
+   "align": "SR917_NB",
+   "sta": 3130.0,
+   "off": 30.0,
+   "lum": "L100",
+   "x": 1094019.902,
+   "y": 983690.312,
+   "ground": 824.841,
+   "pole_len": 34.5,
+   "foundation_top": 825.175,
+   "shaft_base": 826.591,
+   "lum_x": 1094005.952,
+   "lum_y": 983689.128,
+   "lum_z": 865.091,
+   "mh": 40.026,
+   "arm_deg": -175.149,
+   "kind": "pole"
+  },
+  {
+   "id": "L5",
+   "align": "RAMP_A",
+   "sta": 170.0,
+   "off": 18.0,
+   "lum": "L172",
+   "x": 1093783.71,
+   "y": 981012.033,
+   "ground": 828.99,
+   "pole_len": 35.0,
+   "foundation_top": 829.324,
+   "shaft_base": 830.74,
+   "lum_x": 1093770.464,
+   "lum_y": 981016.566,
+   "lum_z": 869.74,
+   "mh": 39.877,
+   "arm_deg": 161.109,
+   "kind": "pole"
+  },
+  {
+   "id": "L6",
+   "align": "RAMP_A",
+   "sta": 270.0,
+   "off": 20.0,
+   "lum": "L100",
+   "x": 1093818.4,
+   "y": 981104.969,
+   "ground": 829.769,
+   "pole_len": 35.0,
+   "foundation_top": 830.103,
+   "shaft_base": 831.519,
+   "lum_x": 1093805.354,
+   "lum_y": 981110.046,
+   "lum_z": 870.519,
+   "mh": 39.68,
+   "arm_deg": 158.737,
+   "kind": "pole"
+  },
+  {
+   "id": "L7",
+   "align": "RAMP_A",
+   "sta": 370.0,
+   "off": 18.0,
+   "lum": "L172",
+   "x": 1093857.195,
+   "y": 981194.756,
+   "ground": 829.609,
+   "pole_len": 35.0,
+   "foundation_top": 829.943,
+   "shaft_base": 831.359,
+   "lum_x": 1093844.807,
+   "lum_y": 981201.278,
+   "lum_z": 870.359,
+   "mh": 39.924,
+   "arm_deg": 152.23,
+   "kind": "pole"
+  },
+  {
+   "id": "L8",
+   "align": "RAMP_A",
+   "sta": 510.0,
+   "off": -16.0,
+   "lum": "L100",
+   "x": 1093893.761,
+   "y": 981334.768,
+   "ground": 828.59,
+   "pole_len": 34.5,
+   "foundation_top": 828.924,
+   "shaft_base": 830.34,
+   "lum_x": 1093905.741,
+   "lum_y": 981327.525,
+   "lum_z": 868.84,
+   "mh": 40.351,
+   "arm_deg": -31.158,
+   "kind": "pole"
+  },
+  {
+   "id": "L9",
+   "align": "RAMP_A",
+   "sta": 810.0,
+   "off": -16.0,
+   "lum": "L100",
+   "x": 1094088.618,
+   "y": 981567.54,
+   "ground": 821.189,
+   "pole_len": 35.0,
+   "foundation_top": 821.523,
+   "shaft_base": 822.939,
+   "lum_x": 1094098.216,
+   "lum_y": 981557.348,
+   "lum_z": 861.939,
+   "mh": 40.4,
+   "arm_deg": -46.722,
+   "kind": "pole"
+  },
+  {
+   "id": "L10",
+   "align": "RAMP_B",
+   "sta": 130.0,
+   "off": 27.0,
+   "lum": "L100",
+   "x": 1094302.157,
+   "y": 981706.052,
+   "ground": 830.942,
+   "pole_len": 34.5,
+   "foundation_top": 831.275,
+   "shaft_base": 832.692,
+   "lum_x": 1094292.09,
+   "lum_y": 981715.781,
+   "lum_z": 871.192,
+   "mh": 40.039,
+   "arm_deg": 135.976,
+   "kind": "pole"
+  },
+  {
+   "id": "L11",
+   "align": "RAMP_B",
+   "sta": 1430.0,
+   "off": -23.0,
+   "lum": "L100",
+   "x": 1094087.195,
+   "y": 982945.957,
+   "ground": 833.229,
+   "pole_len": 34.5,
+   "foundation_top": 833.562,
+   "shaft_base": 834.979,
+   "lum_x": 1094100.699,
+   "lum_y": 982949.653,
+   "lum_z": 873.479,
+   "mh": 39.919,
+   "arm_deg": 15.306,
+   "kind": "pole"
+  },
+  {
+   "id": "L12",
+   "align": "RAMP_B",
+   "sta": 1590.0,
+   "off": 27.0,
+   "lum": "L100",
+   "x": 1094099.73,
+   "y": 983112.36,
+   "ground": 829.956,
+   "pole_len": 36.0,
+   "foundation_top": 830.29,
+   "shaft_base": 831.706,
+   "lum_x": 1094085.931,
+   "lum_y": 983109.997,
+   "lum_z": 871.706,
+   "mh": 40.043,
+   "arm_deg": -170.281,
+   "kind": "pole"
+  },
+  {
+   "id": "L13",
+   "align": "RAMP_B",
+   "sta": 1730.0,
+   "off": 23.0,
+   "lum": "L172",
+   "x": 1094077.579,
+   "y": 983249.402,
+   "ground": 829.104,
+   "pole_len": 35.5,
+   "foundation_top": 829.438,
+   "shaft_base": 830.854,
+   "lum_x": 1094063.685,
+   "lum_y": 983247.684,
+   "lum_z": 870.354,
+   "mh": 39.885,
+   "arm_deg": -172.95,
+   "kind": "pole"
+  },
+  {
+   "id": "L14",
+   "align": "RAMP_B",
+   "sta": 1870.0,
+   "off": 20.0,
+   "lum": "L100",
+   "x": 1094056.515,
+   "y": 983389.537,
+   "ground": 828.332,
+   "pole_len": 35.0,
+   "foundation_top": 828.665,
+   "shaft_base": 830.082,
+   "lum_x": 1094042.814,
+   "lum_y": 983386.659,
+   "lum_z": 869.082,
+   "mh": 39.826,
+   "arm_deg": -168.134,
+   "kind": "pole"
+  },
+  {
+   "id": "L15",
+   "align": "SR917_SB",
+   "sta": 1010.0,
+   "off": 25.0,
+   "lum": "L100",
+   "x": 1093888.169,
+   "y": 983290.414,
+   "ground": 828.669,
+   "pole_len": 35.5,
+   "foundation_top": 829.002,
+   "shaft_base": 830.419,
+   "lum_x": 1093902.127,
+   "lum_y": 983291.493,
+   "lum_z": 869.919,
+   "mh": 39.993,
+   "arm_deg": 4.419,
+   "kind": "pole"
+  },
+  {
+   "id": "L16",
+   "align": "SR917_SB",
+   "sta": 3730.0,
+   "off": 34.0,
+   "lum": "L100",
+   "x": 1093497.04,
+   "y": 980622.636,
+   "ground": 818.42,
+   "pole_len": 35.0,
+   "foundation_top": 818.753,
+   "shaft_base": 820.17,
+   "lum_x": 1093510.584,
+   "lum_y": 980619.092,
+   "lum_z": 859.17,
+   "mh": 39.873,
+   "arm_deg": -14.667,
+   "kind": "pole"
+  },
+  {
+   "id": "L17",
+   "align": "RAMP_C",
+   "sta": 10.0,
+   "off": 27.0,
+   "lum": "L100",
+   "x": 1093896.107,
+   "y": 983166.357,
+   "ground": 831.044,
+   "pole_len": 34.5,
+   "foundation_top": 831.377,
+   "shaft_base": 832.794,
+   "lum_x": 1093909.953,
+   "lum_y": 983164.285,
+   "lum_z": 871.294,
+   "mh": 39.755,
+   "arm_deg": -8.514,
+   "kind": "pole"
+  },
+  {
+   "id": "L18",
+   "align": "RAMP_C",
+   "sta": 170.0,
+   "off": 20.0,
+   "lum": "L100",
+   "x": 1093884.808,
+   "y": 983004.555,
+   "ground": 832.095,
+   "pole_len": 35.0,
+   "foundation_top": 832.428,
+   "shaft_base": 833.845,
+   "lum_x": 1093898.787,
+   "lum_y": 983003.786,
+   "lum_z": 872.845,
+   "mh": 39.719,
+   "arm_deg": -3.15,
+   "kind": "pole"
+  },
+  {
+   "id": "L19",
+   "align": "RAMP_C",
+   "sta": 310.0,
+   "off": 23.0,
+   "lum": "L100",
+   "x": 1093873.197,
+   "y": 982866.178,
+   "ground": 833.352,
+   "pole_len": 35.0,
+   "foundation_top": 833.686,
+   "shaft_base": 835.102,
+   "lum_x": 1093887.119,
+   "lum_y": 982864.7,
+   "lum_z": 874.102,
+   "mh": 39.771,
+   "arm_deg": -6.06,
+   "kind": "pole"
+  },
+  {
+   "id": "L20",
+   "align": "RAMP_C",
+   "sta": 410.0,
+   "off": 18.0,
+   "lum": "L100",
+   "x": 1093864.196,
+   "y": 982767.554,
+   "ground": 833.541,
+   "pole_len": 35.0,
+   "foundation_top": 833.875,
+   "shaft_base": 835.291,
+   "lum_x": 1093878.026,
+   "lum_y": 982765.382,
+   "lum_z": 874.291,
+   "mh": 39.757,
+   "arm_deg": -8.925,
+   "kind": "pole"
+  },
+  {
+   "id": "L21",
+   "align": "RAMP_C",
+   "sta": 570.0,
+   "off": -19.0,
+   "lum": "L100",
+   "x": 1093856.347,
+   "y": 982604.512,
+   "ground": 829.888,
+   "pole_len": 35.5,
+   "foundation_top": 830.221,
+   "shaft_base": 831.638,
+   "lum_x": 1093843.29,
+   "lum_y": 982609.563,
+   "lum_z": 871.138,
+   "mh": 40.317,
+   "arm_deg": 158.851,
+   "kind": "pole"
+  },
+  {
+   "id": "L22",
+   "align": "RAMP_C",
+   "sta": 950.0,
+   "off": 18.0,
+   "lum": "L100",
+   "x": 1093637.143,
+   "y": 982293.536,
+   "ground": 814.144,
+   "pole_len": 34.5,
+   "foundation_top": 814.478,
+   "shaft_base": 815.894,
+   "lum_x": 1093648.385,
+   "lum_y": 982285.193,
+   "lum_z": 854.394,
+   "mh": 39.745,
+   "arm_deg": -36.581,
+   "kind": "pole"
+  },
+  {
+   "id": "L23",
+   "align": "RAMP_D",
+   "sta": 70.0,
+   "off": 27.0,
+   "lum": "L172",
+   "x": 1093512.566,
+   "y": 982148.357,
+   "ground": 813.988,
+   "pole_len": 34.5,
+   "foundation_top": 814.321,
+   "shaft_base": 815.738,
+   "lum_x": 1093523.239,
+   "lum_y": 982139.297,
+   "lum_z": 854.238,
+   "mh": 39.915,
+   "arm_deg": -40.326,
+   "kind": "pole"
+  },
+  {
+   "id": "L24",
+   "align": "RAMP_D",
+   "sta": 990.0,
+   "off": 18.0,
+   "lum": "L100",
+   "x": 1093569.794,
+   "y": 981247.808,
+   "ground": 825.752,
+   "pole_len": 35.0,
+   "foundation_top": 826.085,
+   "shaft_base": 827.502,
+   "lum_x": 1093583.551,
+   "lum_y": 981250.406,
+   "lum_z": 866.502,
+   "mh": 39.609,
+   "arm_deg": 10.694,
+   "kind": "pole"
+  },
+  {
+   "id": "L25",
+   "align": "RAMP_D",
+   "sta": 1130.0,
+   "off": 18.0,
+   "lum": "L172",
+   "x": 1093580.163,
+   "y": 981112.627,
+   "ground": 825.57,
+   "pole_len": 35.0,
+   "foundation_top": 825.904,
+   "shaft_base": 827.32,
+   "lum_x": 1093594.152,
+   "lum_y": 981112.076,
+   "lum_z": 866.32,
+   "mh": 39.631,
+   "arm_deg": -2.255,
+   "kind": "pole"
+  },
+  {
+   "id": "L26",
+   "align": "RAMP_D",
+   "sta": 1290.0,
+   "off": 18.0,
+   "lum": "L172",
+   "x": 1093564.741,
+   "y": 980955.301,
+   "ground": 823.762,
+   "pole_len": 35.0,
+   "foundation_top": 824.095,
+   "shaft_base": 825.512,
+   "lum_x": 1093578.597,
+   "lum_y": 980953.3,
+   "lum_z": 864.512,
+   "mh": 39.794,
+   "arm_deg": -8.217,
+   "kind": "pole"
+  },
+  {
+   "id": "L27",
+   "align": "RAMP_D",
+   "sta": 1490.0,
+   "off": 18.0,
+   "lum": "L100",
+   "x": 1093533.366,
+   "y": 980755.304,
+   "ground": 821.405,
+   "pole_len": 34.5,
+   "foundation_top": 821.739,
+   "shaft_base": 823.155,
+   "lum_x": 1093547.366,
+   "lum_y": 980755.359,
+   "lum_z": 861.655,
+   "mh": 39.701,
+   "arm_deg": 0.225,
+   "kind": "pole"
+  },
+  {
+   "id": "L28",
+   "align": "CR45",
+   "sta": 1390.0,
+   "off": 28.0,
+   "lum": "L100",
+   "x": 1093479.557,
+   "y": 982233.702,
+   "ground": 813.986,
+   "pole_len": 34.0,
+   "foundation_top": 814.32,
+   "shaft_base": 815.736,
+   "lum_x": 1093488.853,
+   "lum_y": 982244.17,
+   "lum_z": 853.736,
+   "mh": 40.198,
+   "arm_deg": 48.393,
+   "kind": "pole"
+  },
+  {
+   "id": "L29",
+   "align": "CR45",
+   "sta": 1610.0,
+   "off": 24.0,
+   "lum": "L100",
+   "x": 1093648.96,
+   "y": 982092.608,
+   "ground": 815.713,
+   "pole_len": 34.5,
+   "foundation_top": 816.046,
+   "shaft_base": 817.463,
+   "lum_x": 1093658.091,
+   "lum_y": 982103.221,
+   "lum_z": 855.963,
+   "mh": 40.024,
+   "arm_deg": 49.293,
+   "kind": "pole"
+  },
+  {
+   "id": "L30",
+   "align": "CR45",
+   "sta": 1730.0,
+   "off": 28.0,
+   "lum": "L100",
+   "x": 1093737.318,
+   "y": 982011.312,
+   "ground": 816.964,
+   "pole_len": 34.5,
+   "foundation_top": 817.297,
+   "shaft_base": 818.714,
+   "lum_x": 1093746.448,
+   "lum_y": 982021.925,
+   "lum_z": 857.214,
+   "mh": 39.848,
+   "arm_deg": 49.293,
+   "kind": "pole"
+  },
+  {
+   "id": "L31",
+   "align": "CR45",
+   "sta": 2050.0,
+   "off": -28.0,
+   "lum": "L100",
+   "x": 1094014.066,
+   "y": 981840.609,
+   "ground": 822.199,
+   "pole_len": 33.5,
+   "foundation_top": 822.533,
+   "shaft_base": 823.949,
+   "lum_x": 1094004.492,
+   "lum_y": 981830.394,
+   "lum_z": 861.449,
+   "mh": 40.062,
+   "arm_deg": -133.144,
+   "kind": "pole"
+  },
+  {
+   "id": "L32",
+   "align": "CR45",
+   "sta": 2190.0,
+   "off": -28.0,
+   "lum": "L100",
+   "x": 1094115.656,
+   "y": 981743.887,
+   "ground": 824.251,
+   "pole_len": 33.0,
+   "foundation_top": 824.584,
+   "shaft_base": 826.001,
+   "lum_x": 1094105.984,
+   "lum_y": 981733.765,
+   "lum_z": 863.001,
+   "mh": 39.855,
+   "arm_deg": -133.697,
+   "kind": "pole"
+  },
+  {
+   "id": "L33",
+   "align": "CR45",
+   "sta": 2430.0,
+   "off": 21.0,
+   "lum": "L172",
+   "x": 1094239.785,
+   "y": 981532.825,
+   "ground": 825.233,
+   "pole_len": 35.0,
+   "foundation_top": 825.567,
+   "shaft_base": 826.983,
+   "lum_x": 1094250.922,
+   "lum_y": 981541.31,
+   "lum_z": 865.983,
+   "mh": 39.682,
+   "arm_deg": 37.303,
+   "kind": "pole"
+  },
+  {
+   "id": "U1",
+   "align": "CR45",
+   "sta": 1857.0,
+   "off": 5.5,
+   "lum": "U45",
+   "kind": "underdeck",
+   "deck": "SR 917 SB bridge",
+   "deck_index": 1,
+   "x": 1093848.155,
+   "y": 981945.47,
+   "ground": 819.132,
+   "pole_len": 0.0,
+   "lum_x": 1093848.155,
+   "lum_y": 981945.47,
+   "lum_z": 835.48,
+   "mh": 16.348,
+   "soffit": 835.73,
+   "clearance": 16.098,
+   "arm_deg": 48.904
+  },
+  {
+   "id": "U2",
+   "align": "CR45",
+   "sta": 1952.0,
+   "off": -5.5,
+   "lum": "U45",
+   "kind": "underdeck",
+   "deck": "SR 917 NB bridge",
+   "deck_index": 0,
+   "x": 1093926.498,
+   "y": 981890.623,
+   "ground": 820.326,
+   "pole_len": 0.0,
+   "lum_x": 1093926.498,
+   "lum_y": 981890.623,
+   "lum_z": 836.824,
+   "mh": 16.498,
+   "soffit": 837.074,
+   "clearance": 16.248,
+   "arm_deg": -132.104
+  }
+ ],
+ "zones": {
+  "Terminal W": {
+   "type": "terminal",
+   "area_sf": 16575,
+   "points": 660,
+   "avg_lux": 13.7,
+   "min_lux": 5.48,
+   "max_lux": 38.53,
+   "avg_fc": 1.27,
+   "avg_min": 2.5,
+   "max_min": 7.02,
+   "target_lux": 12.0,
+   "target_ratio": 4.0,
+   "pass": true
+  },
+  "Terminal E": {
+   "type": "terminal",
+   "area_sf": 16573,
+   "points": 659,
+   "avg_lux": 12.2,
+   "min_lux": 3.89,
+   "max_lux": 38.93,
+   "avg_fc": 1.13,
+   "avg_min": 3.14,
+   "max_min": 10.01,
+   "target_lux": 12.0,
+   "target_ratio": 4.0,
+   "pass": true
+  },
+  "Underpass NB": {
+   "type": "underpass",
+   "area_sf": 1542,
+   "points": 62,
+   "avg_lux": 14.14,
+   "min_lux": 6.44,
+   "max_lux": 31.85,
+   "avg_fc": 1.31,
+   "avg_min": 2.2,
+   "max_min": 4.94,
+   "target_lux": 6.0,
+   "target_ratio": 4.0,
+   "pass": true
+  },
+  "Underpass SB": {
+   "type": "underpass",
+   "area_sf": 1547,
+   "points": 62,
+   "avg_lux": 14.69,
+   "min_lux": 4.75,
+   "max_lux": 31.7,
+   "avg_fc": 1.36,
+   "avg_min": 3.09,
+   "max_min": 6.67,
+   "target_lux": 6.0,
+   "target_ratio": 4.0,
+   "pass": true
+  },
+  "CR 45 between terminals": {
+   "type": "cr",
+   "area_sf": 13475,
+   "points": 540,
+   "avg_lux": 10.87,
+   "min_lux": 3.4,
+   "max_lux": 25.52,
+   "avg_fc": 1.01,
+   "avg_min": 3.2,
+   "max_min": 7.51,
+   "target_lux": 6.0,
+   "target_ratio": 4.0,
+   "pass": true
+  },
+  "Gore A": {
+   "type": "gore",
+   "area_sf": 32904,
+   "points": 1321,
+   "avg_lux": 17.85,
+   "min_lux": 6.64,
+   "max_lux": 40.52,
+   "avg_fc": 1.66,
+   "avg_min": 2.69,
+   "max_min": 6.1,
+   "target_lux": 9.0,
+   "target_ratio": 3.0,
+   "pass": true
+  },
+  "Gore B": {
+   "type": "gore",
+   "area_sf": 34933,
+   "points": 1396,
+   "avg_lux": 12.93,
+   "min_lux": 4.4,
+   "max_lux": 39.93,
+   "avg_fc": 1.2,
+   "avg_min": 2.94,
+   "max_min": 9.08,
+   "target_lux": 9.0,
+   "target_ratio": 3.0,
+   "pass": true
+  },
+  "Gore C": {
+   "type": "gore",
+   "area_sf": 34731,
+   "points": 1391,
+   "avg_lux": 11.1,
+   "min_lux": 4.35,
+   "max_lux": 21.8,
+   "avg_fc": 1.03,
+   "avg_min": 2.55,
+   "max_min": 5.01,
+   "target_lux": 9.0,
+   "target_ratio": 3.0,
+   "pass": true
+  },
+  "Gore D": {
+   "type": "gore",
+   "area_sf": 28283,
+   "points": 1135,
+   "avg_lux": 13.74,
+   "min_lux": 4.76,
+   "max_lux": 39.84,
+   "avg_fc": 1.28,
+   "avg_min": 2.89,
+   "max_min": 8.38,
+   "target_lux": 9.0,
+   "target_ratio": 3.0,
+   "pass": true
+  }
+ },
+ "zones_1ft": {
+  "Terminal W": {
+   "type": "terminal",
+   "area_sf": 16575,
+   "points": 16574,
+   "avg_lux": 13.71,
+   "min_lux": 5.29,
+   "max_lux": 38.87,
+   "avg_fc": 1.27,
+   "avg_min": 2.59,
+   "max_min": 7.34,
+   "target_lux": 12.0,
+   "target_ratio": 4.0,
+   "pass": true
+  },
+  "Terminal E": {
+   "type": "terminal",
+   "area_sf": 16573,
+   "points": 16576,
+   "avg_lux": 12.18,
+   "min_lux": 3.87,
+   "max_lux": 39.23,
+   "avg_fc": 1.13,
+   "avg_min": 3.15,
+   "max_min": 10.15,
+   "target_lux": 12.0,
+   "target_ratio": 4.0,
+   "pass": true
+  },
+  "Underpass NB": {
+   "type": "underpass",
+   "area_sf": 1542,
+   "points": 1542,
+   "avg_lux": 14.05,
+   "min_lux": 4.5,
+   "max_lux": 32.07,
+   "avg_fc": 1.31,
+   "avg_min": 3.12,
+   "max_min": 7.12,
+   "target_lux": 6.0,
+   "target_ratio": 4.0,
+   "pass": true
+  },
+  "Underpass SB": {
+   "type": "underpass",
+   "area_sf": 1547,
+   "points": 1545,
+   "avg_lux": 14.34,
+   "min_lux": 4.31,
+   "max_lux": 31.83,
+   "avg_fc": 1.33,
+   "avg_min": 3.33,
+   "max_min": 7.39,
+   "target_lux": 6.0,
+   "target_ratio": 4.0,
+   "pass": true
+  },
+  "CR 45 between terminals": {
+   "type": "cr",
+   "area_sf": 13475,
+   "points": 13473,
+   "avg_lux": 10.91,
+   "min_lux": 2.99,
+   "max_lux": 26.33,
+   "avg_fc": 1.01,
+   "avg_min": 3.65,
+   "max_min": 8.82,
+   "target_lux": 6.0,
+   "target_ratio": 4.0,
+   "pass": true
+  },
+  "Gore A": {
+   "type": "gore",
+   "area_sf": 32904,
+   "points": 32904,
+   "avg_lux": 17.84,
+   "min_lux": 6.16,
+   "max_lux": 40.68,
+   "avg_fc": 1.66,
+   "avg_min": 2.9,
+   "max_min": 6.6,
+   "target_lux": 9.0,
+   "target_ratio": 3.0,
+   "pass": true
+  },
+  "Gore B": {
+   "type": "gore",
+   "area_sf": 34933,
+   "points": 34928,
+   "avg_lux": 12.93,
+   "min_lux": 4.35,
+   "max_lux": 40.02,
+   "avg_fc": 1.2,
+   "avg_min": 2.97,
+   "max_min": 9.21,
+   "target_lux": 9.0,
+   "target_ratio": 3.0,
+   "pass": true
+  },
+  "Gore C": {
+   "type": "gore",
+   "area_sf": 34731,
+   "points": 34717,
+   "avg_lux": 11.12,
+   "min_lux": 4.07,
+   "max_lux": 21.85,
+   "avg_fc": 1.03,
+   "avg_min": 2.74,
+   "max_min": 5.37,
+   "target_lux": 9.0,
+   "target_ratio": 3.0,
+   "pass": true
+  },
+  "Gore D": {
+   "type": "gore",
+   "area_sf": 28283,
+   "points": 28288,
+   "avg_lux": 13.73,
+   "min_lux": 4.61,
+   "max_lux": 40.06,
+   "avg_fc": 1.28,
+   "avg_min": 2.98,
+   "max_min": 8.69,
+   "target_lux": 9.0,
+   "target_ratio": 3.0,
+   "pass": true
+  }
+ },
+ "checks": {
+  "L1": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:7.3"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    3.1
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    5.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    921.7
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "1146.7"
+   ],
+   "clear zone": [
+    true,
+    "15.0 ft from SR 917 NB lane edge; CZ 23 ft; inside (breakaway)"
+   ]
+  },
+  "L2": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:14.3"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    1.6
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    5.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    796.6
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "946.8"
+   ],
+   "clear zone": [
+    true,
+    "15.0 ft from SR 917 NB lane edge; CZ 23 ft; inside (breakaway)"
+   ]
+  },
+  "L3": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:8.7"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    2.7
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    12.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    1315.3
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "1461.2"
+   ],
+   "clear zone": [
+    true,
+    "22.0 ft from SR 917 NB lane edge; CZ 23 ft; inside (breakaway)"
+   ]
+  },
+  "L4": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:12.9"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    2.1
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    8.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    1397.5
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "1617.6"
+   ],
+   "clear zone": [
+    true,
+    "18.0 ft from SR 917 NB lane edge; CZ 23 ft; inside (breakaway)"
+   ]
+  },
+  "L5": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:6.2"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    3.7
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    3.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    656.9
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "762.4"
+   ],
+   "clear zone": [
+    true,
+    "11.0 ft from Ramp A lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L6": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:6.8"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    3.8
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    5.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    575.3
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "664.5"
+   ],
+   "clear zone": [
+    true,
+    "13.0 ft from Ramp A lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L7": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:8.7"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    3.3
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    3.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    490.2
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "569.7"
+   ],
+   "clear zone": [
+    true,
+    "11.0 ft from Ramp A lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L8": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:12.8"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    1.5
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    5.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    376.3
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "426.3"
+   ],
+   "clear zone": [
+    true,
+    "9.0 ft from Ramp A lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L9": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:14.0"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    1.4
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    5.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    76.9
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "244.4"
+   ],
+   "clear zone": [
+    true,
+    "9.0 ft from Ramp A lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L10": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:14.5"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    1.9
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    12.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    174.9
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "368.6"
+   ],
+   "clear zone": [
+    true,
+    "20.0 ft from Ramp B lane edge; CZ 13 ft; outside"
+   ]
+  },
+  "L11": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:11.8"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    2.2
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    12.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    948.0
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "893.7"
+   ],
+   "clear zone": [
+    true,
+    "16.0 ft from Ramp B lane edge; CZ 13 ft; outside"
+   ]
+  },
+  "L12": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:8.2"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    2.9
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    12.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    1078.2
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "1058.7"
+   ],
+   "clear zone": [
+    true,
+    "20.0 ft from Ramp B lane edge; CZ 13 ft; outside"
+   ]
+  },
+  "L13": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:6.4"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    3.9
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    8.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    1159.7
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "1189.2"
+   ],
+   "clear zone": [
+    true,
+    "16.0 ft from Ramp B lane edge; CZ 13 ft; outside"
+   ]
+  },
+  "L14": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:9.6"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    2.8
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    5.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    1241.3
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "1324.4"
+   ],
+   "clear zone": [
+    true,
+    "13.0 ft from Ramp B lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L15": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:6.2"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    3.9
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    3.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    1049.1
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "1208.4"
+   ],
+   "clear zone": [
+    true,
+    "13.0 ft from SR 917 SB lane edge; CZ 23 ft; inside (breakaway)"
+   ]
+  },
+  "L16": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:18.0"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    1.4
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    12.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    1090.7
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "1212.5"
+   ],
+   "clear zone": [
+    true,
+    "22.0 ft from SR 917 SB lane edge; CZ 23 ft; inside (breakaway)"
+   ]
+  },
+  "L17": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:14.6"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    1.9
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    3.1
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    972.1
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "1084.9"
+   ],
+   "clear zone": [
+    true,
+    "13.1 ft from SR 917 SB lane edge; CZ 23 ft; inside (breakaway)"
+   ]
+  },
+  "L18": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:8.7"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    3.2
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    5.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    850.3
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "922.7"
+   ],
+   "clear zone": [
+    true,
+    "13.0 ft from Ramp C lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L19": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:8.1"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    3.1
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    8.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    743.7
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "784.0"
+   ],
+   "clear zone": [
+    true,
+    "16.0 ft from Ramp C lane edge; CZ 13 ft; outside"
+   ]
+  },
+  "L20": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:9.6"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    2.5
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    3.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    665.9
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "685.0"
+   ],
+   "clear zone": [
+    true,
+    "11.0 ft from Ramp C lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L21": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:6.8"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    0.8
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    8.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    539.3
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "521.8"
+   ],
+   "clear zone": [
+    true,
+    "12.0 ft from Ramp C lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L22": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:28.5"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    0.8
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    3.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    160.6
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "291.1"
+   ],
+   "clear zone": [
+    true,
+    "11.0 ft from Ramp C lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L23": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:28.2"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    0.9
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    12.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    30.7
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "332.1"
+   ],
+   "clear zone": [
+    true,
+    "20.0 ft from Ramp D lane edge; CZ 13 ft; outside"
+   ]
+  },
+  "L24": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:10.4"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    2.5
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    3.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    667.8
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "613.8"
+   ],
+   "clear zone": [
+    true,
+    "11.0 ft from Ramp D lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L25": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:7.5"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    3.4
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    3.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    758.3
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "727.2"
+   ],
+   "clear zone": [
+    true,
+    "11.0 ft from Ramp D lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L26": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:12.8"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    1.9
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    3.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    868.0
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "877.3"
+   ],
+   "clear zone": [
+    true,
+    "11.0 ft from Ramp D lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L27": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:19.6"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    1.4
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    3.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    1000.4
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "1075.3"
+   ],
+   "clear zone": [
+    true,
+    "11.0 ft from Ramp D lane edge; CZ 13 ft; inside (breakaway)"
+   ]
+  },
+  "L28": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:69.9"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    0.2
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    12.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    12.0
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "389.0"
+   ],
+   "clear zone": [
+    true,
+    "17.0 ft from CR 45 lane edge; CZ 21 ft; inside (breakaway)"
+   ]
+  },
+  "L29": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:23.8"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    1.0
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    8.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    16.0
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "188.5"
+   ],
+   "clear zone": [
+    true,
+    "13.0 ft from CR 45 lane edge; CZ 21 ft; inside (breakaway)"
+   ]
+  },
+  "L30": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:16.0"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    1.4
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    12.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    12.0
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "89.2"
+   ],
+   "clear zone": [
+    true,
+    "17.0 ft from CR 45 lane edge; CZ 21 ft; inside (breakaway)"
+   ]
+  },
+  "L31": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:48.2"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    0.7
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    12.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    68.0
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "59.7"
+   ],
+   "clear zone": [
+    true,
+    "17.0 ft from CR 45 lane edge; CZ 21 ft; inside (breakaway)"
+   ]
+  },
+  "L32": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:36.4"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    0.4
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    12.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    68.0
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "178.3"
+   ],
+   "clear zone": [
+    true,
+    "17.0 ft from CR 45 lane edge; CZ 21 ft; inside (breakaway)"
+   ]
+  },
+  "L33": {
+   "R1 not in exit gore area within 164 ft": [
+    true,
+    ""
+   ],
+   "R2 approach slope 1:6 or flatter": [
+    true,
+    "1:15.3"
+   ],
+   "R3 reveal <= 4 in.": [
+    true,
+    1.4
+   ],
+   "R4 not in median": [
+    true,
+    ""
+   ],
+   "R5 clear of pavement": [
+    true,
+    5.0
+   ],
+   "R6 overhead line >= 10 ft": [
+    true,
+    19.0
+   ],
+   "R8 bridge: >= 10 ft from deck, luminaire reachable": [
+    true,
+    "378.2"
+   ],
+   "clear zone": [
+    true,
+    "10.0 ft from CR 45 lane edge; CZ 21 ft; inside (breakaway)"
+   ]
+  },
+  "U1": {
+   "U1 under the deck, 3 ft inside its edges": [
+    true,
+    10.6
+   ],
+   "U2 vertical clearance >= 14 ft 6 in.": [
+    true,
+    16.1
+   ]
+  },
+  "U2": {
+   "U1 under the deck, 3 ft inside its edges": [
+    true,
+    5.4
+   ],
+   "U2 vertical clearance >= 14 ft 6 in.": [
+    true,
+    16.25
+   ]
+  }
+ }
+}

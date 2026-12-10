@@ -1,0 +1,56 @@
+[
+ {
+  "key": "05",
+  "totalAwardAMT": "$6,000.00",
+  "totalEXTAMT": "$72,000.00",
+  "totalQty": 12.0,
+  "weightedAverage": "$6,000.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "670.0112",
+    "contid": "D265673",
+    "cnpcn": "581539",
+    "cndtlet": "1/8/2026",
+    "cndescr": "PAVEMENT RESURFACING - Mill & Overlay of NY 954D",
+    "btuprice": "$6,000.00",
+    "btxtamt": "$72,000.00",
+    "btoqty": 12.0,
+    "cndistr": "05",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "11",
+  "totalAwardAMT": "$3,500.00",
+  "totalEXTAMT": "$17,500.00",
+  "totalQty": 5.0,
+  "weightedAverage": "$3,500.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "670.0112",
+    "contid": "D263747",
+    "cnpcn": "X73149",
+    "cndtlet": "7/13/2018",
+    "cndescr": "Signal at I-895 &  Urban Bvd Const Ped Brdg Ovr Brx Rvr",
+    "btuprice": "$3,500.00",
+    "btxtamt": "$17,500.00",
+    "btoqty": 5.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$14,449.37",
+  "totalEXTAMT": "$14,449.37",
+  "totalQty": 3.0,
+  "weightedAverage": "$4,816.46",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,149.33",
+  "totalsumofbyregion": "$1,149.33",
+  "overallAverageRegionsBidRankPrice": "$1,941.56",
+  "records": [
+   {
+    "item": "670.1712",
+    "contid": "D265812",
+    "cnpcn": "0SLR26",
+    "cndtlet": "7/30/2026",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT 44",
+    "btuprice": "$7,500.00",
+    "btxtamt": "$7,500.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.1712",
+    "contid": "D265556",
+    "cnpcn": "0SLR25",
+    "cndtlet": "9/11/2025",
+    "cndescr": "TRAFFIC SIGNAL REQUIREMENTS CONTRACT",
+    "btuprice": "$6,099.37",
+    "btxtamt": "$6,099.37",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.1712",
+    "contid": "D265255",
+    "cnpcn": "0SLR24",
+    "cndtlet": "6/6/2024",
+    "cndescr": "HIGHWAY - TRAFFIC SIGNAL AND LIGHTING - Various Locations",
+    "btuprice": "$850.00",
+    "btxtamt": "$850.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$1,149.33",
+    "contractAverageBidRankPrice": "$1,149.33"
+   }
+  ]
+ },
+ {
+  "key": "01",
+  "totalAwardAMT": "$2,150.00",
+  "totalEXTAMT": "$10,750.00",
+  "totalQty": 5.0,
+  "weightedAverage": "$2,150.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,100.00",
+  "totalsumofbyregion": "$10,500.00",
+  "overallAverageRegionsBidRankPrice": "$1,941.56",
+  "records": [
+   {
+    "item": "670.1712",
+    "contid": "D265261",
+    "cnpcn": "123629",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY IMPROVEMENT - NY Rte 29",
+    "btuprice": "$2,150.00",
+    "btxtamt": "$10,750.00",
+    "btoqty": 5.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$10,500.00",
+    "contractAverageBidRankPrice": "$2,100.00"
+   }
+  ]
+ }
+]

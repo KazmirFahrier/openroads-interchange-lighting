@@ -1,0 +1,70 @@
+[
+ {
+  "key": "03",
+  "totalAwardAMT": "$7,375.00",
+  "totalEXTAMT": "$41,675.00",
+  "totalQty": 22.0,
+  "weightedAverage": "$1,894.32",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,685.00",
+  "totalsumofbyregion": "$35,385.00",
+  "overallAverageRegionsBidRankPrice": "$3,190.97",
+  "records": [
+   {
+    "item": "670.1540",
+    "contid": "D265478",
+    "cnpcn": "350194",
+    "cndtlet": "3/20/2025",
+    "cndescr": "I-81 VIADUCT PROJECT - CONTRACT 5  - PHASE 1",
+    "btuprice": "$5,660.00",
+    "btxtamt": "$5,660.00",
+    "btoqty": 1.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.1540",
+    "contid": "D263702",
+    "cnpcn": "307621",
+    "cndtlet": "9/13/2018",
+    "cndescr": "Two-Way Left Turn Lane (TWLTL) Installation.",
+    "btuprice": "$1,715.00",
+    "btxtamt": "$36,015.00",
+    "btoqty": 21.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "$35,385.00",
+    "contractAverageBidRankPrice": "$1,685.00"
+   }
+  ]
+ },
+ {
+  "key": "10",
+  "totalAwardAMT": "$5,681.08",
+  "totalEXTAMT": "$73,854.01",
+  "totalQty": 13.0,
+  "weightedAverage": "$5,681.08",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$5,623.69",
+  "totalsumofbyregion": "$73,108.00",
+  "overallAverageRegionsBidRankPrice": "$3,190.97",
+  "records": [
+   {
+    "item": "670.1540",
+    "contid": "D264629",
+    "cnpcn": "022948",
+    "cndtlet": "3/10/2022",
+    "cndescr": "OPERATIONAL IMPROVEMENTS  LIE I-495 AND CROOKED HILL ROAD",
+    "btuprice": "$5,681.08",
+    "btxtamt": "$73,854.01",
+    "btoqty": 13.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$73,108.00",
+    "contractAverageBidRankPrice": "$5,623.69"
+   }
+  ]
+ }
+]

@@ -1,0 +1,276 @@
+[
+ {
+  "key": "09",
+  "totalAwardAMT": "$49.50",
+  "totalEXTAMT": "$1,237.50",
+  "totalQty": 25.0,
+  "weightedAverage": "$49.50",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$38.10",
+  "records": [
+   {
+    "item": "670.2002",
+    "contid": "D265753",
+    "cnpcn": "90380A",
+    "cndtlet": "5/7/2026",
+    "cndescr": "HIGHWAY/BRIDGE BINGHAMTON GATEWAY PROJECT -NY 363",
+    "btuprice": "$49.50",
+    "btxtamt": "$1,237.50",
+    "btoqty": 25.0,
+    "cndistr": "09",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "08",
+  "totalAwardAMT": "$153.42",
+  "totalEXTAMT": "$146,610.00",
+  "totalQty": 3004.0,
+  "weightedAverage": "$48.80",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$39.48",
+  "totalsumofbyregion": "$113,451.31",
+  "overallAverageRegionsBidRankPrice": "$38.10",
+  "records": [
+   {
+    "item": "670.2002",
+    "contid": "D265624",
+    "cnpcn": "881476",
+    "cndtlet": "3/26/2026",
+    "cndescr": "Parkway Guide Sign and Sign Structure Replacement",
+    "btuprice": "$50.00",
+    "btxtamt": "$6,500.00",
+    "btoqty": 130.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D264810",
+    "cnpcn": "872972",
+    "cndtlet": "9/1/2022",
+    "cndescr": "I287 over Metro North I287 over Midland Avenue",
+    "btuprice": "$67.00",
+    "btxtamt": "$128,908.00",
+    "btoqty": 1924.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$101,542.31",
+    "contractAverageBidRankPrice": "$52.78"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D264324",
+    "cnpcn": "881368",
+    "cndtlet": "1/21/2021",
+    "cndescr": "Bridge Replacement and Rehabilitation, Westchester County",
+    "btuprice": "$15.00",
+    "btxtamt": "$1,500.00",
+    "btoqty": 100.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$1,541.67",
+    "contractAverageBidRankPrice": "$15.42"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D264036",
+    "cnpcn": "881126",
+    "cndtlet": "9/26/2019",
+    "cndescr": "I587 at Albany Avenue and Broadway",
+    "btuprice": "$12.42",
+    "btxtamt": "$7,452.00",
+    "btoqty": 600.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$7,284.00",
+    "contractAverageBidRankPrice": "$12.14"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D263864",
+    "cnpcn": "800911",
+    "cndtlet": "1/24/2019",
+    "cndescr": "RTE 115 BRIDGE AND CULVERT REPLACEMENT, DUTCHESS COUNTY",
+    "btuprice": "$9.00",
+    "btxtamt": "$2,250.00",
+    "btoqty": 250.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$3,083.33",
+    "contractAverageBidRankPrice": "$12.33"
+   }
+  ]
+ },
+ {
+  "key": "10",
+  "totalAwardAMT": "$121.00",
+  "totalEXTAMT": "$14,715.00",
+  "totalQty": 610.0,
+  "weightedAverage": "$24.12",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$30.26",
+  "totalsumofbyregion": "$7,868.33",
+  "overallAverageRegionsBidRankPrice": "$38.10",
+  "records": [
+   {
+    "item": "670.2002",
+    "contid": "D265733",
+    "cnpcn": "055322",
+    "cndtlet": "3/26/2026",
+    "cndescr": "Pavement Resurfacing NY24 from MSP to NY110",
+    "btuprice": "$24.00",
+    "btxtamt": "$5,400.00",
+    "btoqty": 225.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D265740",
+    "cnpcn": "081082",
+    "cndtlet": "3/26/2026",
+    "cndescr": "Asphalt Pavement Resurfacing  NY 27 Nassau/Suffolk Line.",
+    "btuprice": "$25.00",
+    "btxtamt": "$1,875.00",
+    "btoqty": 75.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$3,375.00",
+    "contractAverageBidRankPrice": "$45.00"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D265732",
+    "cnpcn": "005935",
+    "cndtlet": "3/12/2026",
+    "cndescr": "Asphalt Pavement Resurfacing  NY 27.",
+    "btuprice": "$24.00",
+    "btxtamt": "$3,000.00",
+    "btoqty": 125.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D265722",
+    "cnpcn": "004245",
+    "cndtlet": "3/5/2026",
+    "cndescr": "Asphalt Resurfacing NY25 from Kings Park Rd to NY111",
+    "btuprice": "$24.00",
+    "btxtamt": "$1,920.00",
+    "btoqty": 80.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$1,973.33",
+    "contractAverageBidRankPrice": "$24.67"
+   },
+   {
+    "item": "670.2002",
+    "contid": "D265725",
+    "cnpcn": "005934",
+    "cndtlet": "3/5/2026",
+    "cndescr": "Asphalt Pavement Resurfacing  NY 27",
+    "btuprice": "$24.00",
+    "btxtamt": "$2,520.00",
+    "btoqty": 105.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$2,520.00",
+    "contractAverageBidRankPrice": "$24.00"
+   }
+  ]
+ },
+ {
+  "key": "02",
+  "totalAwardAMT": "$30.00",
+  "totalEXTAMT": "$5,400.00",
+  "totalQty": 180.0,
+  "weightedAverage": "$30.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$35.67",
+  "totalsumofbyregion": "$6,420.00",
+  "overallAverageRegionsBidRankPrice": "$38.10",
+  "records": [
+   {
+    "item": "670.2002",
+    "contid": "D265553",
+    "cnpcn": "2LC131",
+    "cndtlet": "9/11/2025",
+    "cndescr": "LARGE CULVERT REPLACEMENTS",
+    "btuprice": "$30.00",
+    "btxtamt": "$5,400.00",
+    "btoqty": 180.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$6,420.00",
+    "contractAverageBidRankPrice": "$35.67"
+   }
+  ]
+ },
+ {
+  "key": "04",
+  "totalAwardAMT": "$22.00",
+  "totalEXTAMT": "$9,570.00",
+  "totalQty": 435.0,
+  "weightedAverage": "$22.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$20.33",
+  "totalsumofbyregion": "$8,845.00",
+  "overallAverageRegionsBidRankPrice": "$38.10",
+  "records": [
+   {
+    "item": "670.2002",
+    "contid": "D264306",
+    "cnpcn": "403199",
+    "cndtlet": "9/24/2020",
+    "cndescr": "Bridge rehabilitation of the NY-31 (State Street) bridge",
+    "btuprice": "$22.00",
+    "btxtamt": "$9,570.00",
+    "btoqty": 435.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "$8,845.00",
+    "contractAverageBidRankPrice": "$20.33"
+   }
+  ]
+ },
+ {
+  "key": "11",
+  "totalAwardAMT": "$30.00",
+  "totalEXTAMT": "$11,550.00",
+  "totalQty": 385.0,
+  "weightedAverage": "$30.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$54.33",
+  "totalsumofbyregion": "$20,918.33",
+  "overallAverageRegionsBidRankPrice": "$38.10",
+  "records": [
+   {
+    "item": "670.2002",
+    "contid": "D264197",
+    "cnpcn": "X73161",
+    "cndtlet": "3/19/2020",
+    "cndescr": "GOWANUS EXPRESSWAY EMERGENCY REPAIRS AND DECK REPLACEMENT",
+    "btuprice": "$30.00",
+    "btxtamt": "$11,550.00",
+    "btoqty": 385.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$20,918.33",
+    "contractAverageBidRankPrice": "$54.33"
+   }
+  ]
+ }
+]

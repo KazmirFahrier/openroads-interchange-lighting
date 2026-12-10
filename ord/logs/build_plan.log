@@ -1,0 +1,15 @@
+file C:\Users\a\Documents\ORD-Interchange\dgn\SR917_CR45_Lighting.dgn active Default
+levels 26 styles {'NYS Lighting Conduit': -1, 'NYS Fiber Conduit': -2}
+deleted old Existing Contours 0
+units Existing Contours BentleyStatus.eSUCCESS
+Existing Contours elements 557 failed 0 uor per ft 10000.0 global origin 0.0 0.0
+deleted old Lighting Plan 0
+units Lighting Plan BentleyStatus.eSUCCESS
+Lighting Plan elements 555 failed 0 uor per ft 10000.0 global origin 0.0 0.0
+named boundary Sheet 04 - South Gores and CCTV element 0 view 0 save 0
+named boundary Sheet 05 - CR 45 and Ramp Terminals element 0 view 0 save 0
+named boundary Sheet 06 - North Gores element 0 view 0 save 0
+named boundary Sheet 10 - Fiber Conduit CR 45 element 0 view 0 save 0
+named boundaries in the plan model ['Sheet 04 - South Gores and CCTV', 'Sheet 05 - CR 45 and Ramp Terminals', 'Sheet 06 - North Gores', 'Sheet 10 - Fiber Conduit CR 45']
+saved
+END 0.5 s

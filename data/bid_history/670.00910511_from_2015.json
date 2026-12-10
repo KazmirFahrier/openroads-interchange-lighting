@@ -1,0 +1,85 @@
+[
+ {
+  "key": "11",
+  "totalAwardAMT": "$11,258.38",
+  "totalEXTAMT": "$143,591.90",
+  "totalQty": 58.0,
+  "weightedAverage": "$2,475.72",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,419.55",
+  "totalsumofbyregion": "$7,258.66",
+  "overallAverageRegionsBidRankPrice": "$2,419.55",
+  "records": [
+   {
+    "item": "670.00910511",
+    "contid": "D265310",
+    "cnpcn": "X73170",
+    "cndtlet": "10/23/2024",
+    "cndescr": "Bridge Rehabilitation of Fort Hamilton Pkwy",
+    "btuprice": "$3,000.00",
+    "btxtamt": "$105,000.00",
+    "btoqty": 35.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.00910511",
+    "contid": "D264181",
+    "cnpcn": "X80658",
+    "cndtlet": "3/19/2020",
+    "cndescr": "Rehabilitation of Astoria Blvd Br. over Eastbound BQE Ramp",
+    "btuprice": "$2,000.00",
+    "btxtamt": "$4,000.00",
+    "btoqty": 2.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$3,825.33",
+    "contractAverageBidRankPrice": "$1,912.67"
+   },
+   {
+    "item": "670.00910511",
+    "contid": "D264197",
+    "cnpcn": "X73161",
+    "cndtlet": "3/19/2020",
+    "cndescr": "GOWANUS EXPRESSWAY EMERGENCY REPAIRS AND DECK REPLACEMENT",
+    "btuprice": "$2,800.00",
+    "btxtamt": "$2,800.00",
+    "btoqty": 1.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$3,433.33",
+    "contractAverageBidRankPrice": "$3,433.33"
+   },
+   {
+    "item": "670.00910511",
+    "contid": "D264148",
+    "cnpcn": "X73585",
+    "cndtlet": "12/4/2019",
+    "cndescr": "Replacement of bridge carrying the LIRR over VWE.",
+    "btuprice": "$2,008.38",
+    "btxtamt": "$10,041.90",
+    "btoqty": 5.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.00910511",
+    "contid": "D263747",
+    "cnpcn": "X73149",
+    "cndtlet": "7/13/2018",
+    "cndescr": "Signal at I-895 &  Urban Bvd Const Ped Brdg Ovr Brx Rvr",
+    "btuprice": "$1,450.00",
+    "btxtamt": "$21,750.00",
+    "btoqty": 15.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

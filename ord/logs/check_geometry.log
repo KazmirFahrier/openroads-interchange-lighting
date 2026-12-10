@@ -1,0 +1,9 @@
+SR917-NB: definition Alignment\Road\Geom_Baseline, length 3744.397 ft (design 3744.397), stationing {'GetStartStation': 0.0}, active profile True, max profile difference 6.821210263296962e-13 ft at 101 stations
+SR917-SB: definition Alignment\Road\Geom_Baseline, length 3743.799 ft (design 3743.7991), stationing {'GetStartStation': 0.0}, active profile True, max profile difference 4.547473508864641e-13 ft at 101 stations
+RAMP-A: definition Alignment\Road\Geom_Baseline_Ramp, length 929.188 ft (design 929.1881), stationing {'GetStartStation': 0.0}, active profile True, max profile difference 3.410605131648481e-13 ft at 101 stations
+RAMP-B: definition Alignment\Road\Geom_Baseline_Ramp, length 1943.528 ft (design 1943.5277), stationing {'GetStartStation': 0.0}, active profile True, max profile difference 2.2737367544323206e-13 ft at 101 stations
+RAMP-C: definition Alignment\Road\Geom_Baseline_Ramp, length 1072.737 ft (design 1072.7368), stationing {'GetStartStation': 0.0}, active profile True, max profile difference 2.2737367544323206e-13 ft at 101 stations
+RAMP-D: definition Alignment\Road\Geom_Baseline_Ramp, length 1532.329 ft (design 1532.3289), stationing {'GetStartStation': 0.0}, active profile True, max profile difference 3.410605131648481e-13 ft at 101 stations
+CR45: definition Alignment\Road\Geom_Baseline, length 4460.103 ft (design 4460.1031), stationing {'GetStartStation': 0.0}, active profile True, max profile difference 4.547473508864641e-13 ft at 101 stations
+7 alignments, worst profile difference 0.0000 ft
+END 0.2 s

@@ -1,0 +1,29 @@
+[
+ {
+  "key": "01",
+  "totalAwardAMT": "$2,750.00",
+  "totalEXTAMT": "$16,500.00",
+  "totalQty": 6.0,
+  "weightedAverage": "$2,750.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "670.41091111",
+    "contid": "D265662",
+    "cnpcn": "181085",
+    "cndtlet": "2/26/2026",
+    "cndescr": "Bridge Preservation SFY 25",
+    "btuprice": "$2,750.00",
+    "btxtamt": "$16,500.00",
+    "btoqty": 6.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

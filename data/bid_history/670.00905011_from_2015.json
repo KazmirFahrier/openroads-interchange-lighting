@@ -1,0 +1,43 @@
+[
+ {
+  "key": "11",
+  "totalAwardAMT": "$4,200.00",
+  "totalEXTAMT": "$44,500.00",
+  "totalQty": 17.0,
+  "weightedAverage": "$2,617.65",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,547.55",
+  "totalsumofbyregion": "$43,308.33",
+  "overallAverageRegionsBidRankPrice": "$2,547.55",
+  "records": [
+   {
+    "item": "670.00905011",
+    "contid": "D265155",
+    "cnpcn": "X80738",
+    "cndtlet": "2/29/2024",
+    "cndescr": "Safety and Operational Improvements on Jackie Robinson Pkwy",
+    "btuprice": "$2,900.00",
+    "btxtamt": "$40,600.00",
+    "btoqty": 14.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$38,733.33",
+    "contractAverageBidRankPrice": "$2,766.67"
+   },
+   {
+    "item": "670.00905011",
+    "contid": "D262804",
+    "cnpcn": "X10338",
+    "cndtlet": "2/5/2015",
+    "cndescr": "CONSTRUCTION OF NEW PEDESTRIAN BRIDGE AT 151ST STREET AND",
+    "btuprice": "$1,300.00",
+    "btxtamt": "$3,900.00",
+    "btoqty": 3.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$4,575.00",
+    "contractAverageBidRankPrice": "$1,525.00"
+   }
+  ]
+ }
+]

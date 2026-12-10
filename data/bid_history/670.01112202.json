@@ -1,0 +1,29 @@
+[
+ {
+  "key": "06",
+  "totalAwardAMT": "$643.00",
+  "totalEXTAMT": "$26,363.00",
+  "totalQty": 41.0,
+  "weightedAverage": "$643.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$941.00",
+  "totalsumofbyregion": "$38,581.00",
+  "overallAverageRegionsBidRankPrice": "$941.00",
+  "records": [
+   {
+    "item": "670.01112202",
+    "contid": "D265520",
+    "cnpcn": "609632",
+    "cndtlet": "8/21/2025",
+    "cndescr": "Route 36 from Cass St. to Webbs Crossing Rd. - Phase 1",
+    "btuprice": "$643.00",
+    "btxtamt": "$26,363.00",
+    "btoqty": 41.0,
+    "cndistr": "06",
+    "bidRank": 1,
+    "averageBidRankPrice": "$38,581.00",
+    "contractAverageBidRankPrice": "$941.00"
+   }
+  ]
+ }
+]

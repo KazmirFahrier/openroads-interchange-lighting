@@ -1,0 +1,29 @@
+[
+ {
+  "key": "11",
+  "totalAwardAMT": "$2,900.00",
+  "totalEXTAMT": "$40,600.00",
+  "totalQty": 14.0,
+  "weightedAverage": "$2,900.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,766.67",
+  "totalsumofbyregion": "$38,733.33",
+  "overallAverageRegionsBidRankPrice": "$2,766.67",
+  "records": [
+   {
+    "item": "670.00905011",
+    "contid": "D265155",
+    "cnpcn": "X80738",
+    "cndtlet": "2/29/2024",
+    "cndescr": "Safety and Operational Improvements on Jackie Robinson Pkwy",
+    "btuprice": "$2,900.00",
+    "btxtamt": "$40,600.00",
+    "btoqty": 14.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$38,733.33",
+    "contractAverageBidRankPrice": "$2,766.67"
+   }
+  ]
+ }
+]

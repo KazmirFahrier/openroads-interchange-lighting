@@ -1,0 +1,57 @@
+[
+ {
+  "key": "01",
+  "totalAwardAMT": "$40,969.25",
+  "totalEXTAMT": "$40,969.25",
+  "totalQty": 3.0,
+  "weightedAverage": "$13,656.42",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$14,537.50",
+  "totalsumofbyregion": "$29,075.00",
+  "overallAverageRegionsBidRankPrice": "$14,537.50",
+  "records": [
+   {
+    "item": "683.04104011",
+    "contid": "D264505",
+    "cnpcn": "104342",
+    "cndtlet": "5/20/2021",
+    "cndescr": "Bridge Replacement, Route 9 over I-87 (Exit 17). Saratoga CO",
+    "btuprice": "$14,000.00",
+    "btxtamt": "$14,000.00",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$13,466.67",
+    "contractAverageBidRankPrice": "$13,466.67"
+   },
+   {
+    "item": "683.04104011",
+    "contid": "D264509",
+    "cnpcn": "180963",
+    "cndtlet": "5/6/2021",
+    "cndescr": "Culvert Repair and Replacement  along I-88, Schenectady Co.",
+    "btuprice": "$16,275.00",
+    "btxtamt": "$16,275.00",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$15,608.33",
+    "contractAverageBidRankPrice": "$15,608.33"
+   },
+   {
+    "item": "683.04104011",
+    "contid": "D263693",
+    "cnpcn": "180968",
+    "cndtlet": "4/19/2018",
+    "cndescr": "RTE. 20, 914T, 385, 910A, 9N, SCHODACK TEXT STOP",
+    "btuprice": "$10,694.25",
+    "btxtamt": "$10,694.25",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

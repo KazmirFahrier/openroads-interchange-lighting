@@ -1,0 +1,56 @@
+[
+ {
+  "key": "01",
+  "totalAwardAMT": "$3.65",
+  "totalEXTAMT": "$7,650.40",
+  "totalQty": 2096.0,
+  "weightedAverage": "$3.65",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$4.40",
+  "totalsumofbyregion": "$9,215.41",
+  "overallAverageRegionsBidRankPrice": "$5.83",
+  "records": [
+   {
+    "item": "683.07201210",
+    "contid": "D264900",
+    "cnpcn": "181142",
+    "cndtlet": "11/3/2022",
+    "cndescr": "Glenridge Rd Height Detection Installation Town Glenville",
+    "btuprice": "$3.65",
+    "btxtamt": "$7,650.40",
+    "btoqty": 2096.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$9,215.41",
+    "contractAverageBidRankPrice": "$4.40"
+   }
+  ]
+ },
+ {
+  "key": "10",
+  "totalAwardAMT": "$6.00",
+  "totalEXTAMT": "$24,570.00",
+  "totalQty": 4095.0,
+  "weightedAverage": "$6.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$6.57",
+  "totalsumofbyregion": "$26,890.50",
+  "overallAverageRegionsBidRankPrice": "$5.83",
+  "records": [
+   {
+    "item": "683.07201210",
+    "contid": "D263713",
+    "cnpcn": "005927",
+    "cndtlet": "6/7/2018",
+    "cndescr": "NY27 OAKDALE MERGE SAFETY IMPROVEMENTS",
+    "btuprice": "$6.00",
+    "btxtamt": "$24,570.00",
+    "btoqty": 4095.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$26,890.50",
+    "contractAverageBidRankPrice": "$6.57"
+   }
+  ]
+ }
+]

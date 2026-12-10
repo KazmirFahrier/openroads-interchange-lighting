@@ -1,0 +1,56 @@
+[
+ {
+  "key": "06",
+  "totalAwardAMT": "$643.00",
+  "totalEXTAMT": "$26,363.00",
+  "totalQty": 41.0,
+  "weightedAverage": "$643.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$941.00",
+  "totalsumofbyregion": "$38,581.00",
+  "overallAverageRegionsBidRankPrice": "$908.46",
+  "records": [
+   {
+    "item": "670.01112202",
+    "contid": "D265520",
+    "cnpcn": "609632",
+    "cndtlet": "8/21/2025",
+    "cndescr": "Route 36 from Cass St. to Webbs Crossing Rd. - Phase 1",
+    "btuprice": "$643.00",
+    "btxtamt": "$26,363.00",
+    "btoqty": 41.0,
+    "cndistr": "06",
+    "bidRank": 1,
+    "averageBidRankPrice": "$38,581.00",
+    "contractAverageBidRankPrice": "$941.00"
+   }
+  ]
+ },
+ {
+  "key": "07",
+  "totalAwardAMT": "$670.00",
+  "totalEXTAMT": "$12,730.00",
+  "totalQty": 19.0,
+  "weightedAverage": "$670.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$838.25",
+  "totalsumofbyregion": "$15,926.81",
+  "overallAverageRegionsBidRankPrice": "$908.46",
+  "records": [
+   {
+    "item": "670.01112202",
+    "contid": "D264427",
+    "cnpcn": "714341",
+    "cndtlet": "2/4/2021",
+    "cndescr": "INTERSECTION RECONSTRUCTION, U.S. ROUTE 11, Jefferson CO.",
+    "btuprice": "$670.00",
+    "btxtamt": "$12,730.00",
+    "btoqty": 19.0,
+    "cndistr": "07",
+    "bidRank": 1,
+    "averageBidRankPrice": "$15,926.81",
+    "contractAverageBidRankPrice": "$838.25"
+   }
+  ]
+ }
+]

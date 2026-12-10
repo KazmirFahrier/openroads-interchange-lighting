@@ -1,0 +1,84 @@
+[
+ {
+  "key": "01",
+  "totalAwardAMT": "$82,400.00",
+  "totalEXTAMT": "$112,500.00",
+  "totalQty": 4.0,
+  "weightedAverage": "$28,125.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$41,948.50",
+  "totalsumofbyregion": "$167,793.99",
+  "overallAverageRegionsBidRankPrice": "$37,911.80",
+  "records": [
+   {
+    "item": "683.95400104",
+    "contid": "D264900",
+    "cnpcn": "181142",
+    "cndtlet": "11/3/2022",
+    "cndescr": "Glenridge Rd Height Detection Installation Town Glenville",
+    "btuprice": "$30,100.00",
+    "btxtamt": "$60,200.00",
+    "btoqty": 2.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$112,177.33",
+    "contractAverageBidRankPrice": "$56,088.67"
+   },
+   {
+    "item": "683.95400104",
+    "contid": "D264650",
+    "cnpcn": "152538",
+    "cndtlet": "2/17/2022",
+    "cndescr": "NY 890 & I-890 PAVEMENT RESURFACING & REHABILITATION",
+    "btuprice": "$29,300.00",
+    "btxtamt": "$29,300.00",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$30,133.33",
+    "contractAverageBidRankPrice": "$30,133.33"
+   },
+   {
+    "item": "683.95400104",
+    "contid": "D264588",
+    "cnpcn": "172274",
+    "cndtlet": "9/23/2021",
+    "cndescr": "BRIDGE REPLACEMENT - Sitterly Road over I-87",
+    "btuprice": "$23,000.00",
+    "btxtamt": "$23,000.00",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$25,483.33",
+    "contractAverageBidRankPrice": "$25,483.33"
+   }
+  ]
+ },
+ {
+  "key": "04",
+  "totalAwardAMT": "$25,125.00",
+  "totalEXTAMT": "$25,125.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$25,125.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$21,765.00",
+  "totalsumofbyregion": "$21,765.00",
+  "overallAverageRegionsBidRankPrice": "$37,911.80",
+  "records": [
+   {
+    "item": "683.95400104",
+    "contid": "D264188",
+    "cnpcn": "4T4818",
+    "cndtlet": "3/19/2020",
+    "cndescr": "Vehicle Detection & ITS Maintenance",
+    "btuprice": "$25,125.00",
+    "btxtamt": "$25,125.00",
+    "btoqty": 1.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "$21,765.00",
+    "contractAverageBidRankPrice": "$21,765.00"
+   }
+  ]
+ }
+]

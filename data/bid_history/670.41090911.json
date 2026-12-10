@@ -1,0 +1,70 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$5,111.00",
+  "totalEXTAMT": "$10,222.00",
+  "totalQty": 2.0,
+  "weightedAverage": "$5,111.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "670.41090911",
+    "contid": "D265809",
+    "cnpcn": "005030",
+    "cndtlet": "9/17/2026",
+    "cndescr": "PIN 0050.30 NY 135 Bridge Replace over I-495",
+    "btuprice": "$5,111.00",
+    "btxtamt": "$10,222.00",
+    "btoqty": 2.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "11",
+  "totalAwardAMT": "$2,000.00",
+  "totalEXTAMT": "$83,200.00",
+  "totalQty": 82.0,
+  "weightedAverage": "$1,014.63",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "NA",
+  "records": [
+   {
+    "item": "670.41090911",
+    "contid": "D265361",
+    "cnpcn": "X73152",
+    "cndtlet": "3/26/2025",
+    "cndescr": "Bridge Rehab of BQE Over Laurel Hill Blvd Between 47 & 58 St",
+    "btuprice": "$1,100.00",
+    "btxtamt": "$51,700.00",
+    "btoqty": 47.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.41090911",
+    "contid": "D265310",
+    "cnpcn": "X73170",
+    "cndtlet": "10/23/2024",
+    "cndescr": "Bridge Rehabilitation of Fort Hamilton Pkwy",
+    "btuprice": "$900.00",
+    "btxtamt": "$31,500.00",
+    "btoqty": 35.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

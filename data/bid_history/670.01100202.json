@@ -1,0 +1,56 @@
+[
+ {
+  "key": "09",
+  "totalAwardAMT": "$1,100.00",
+  "totalEXTAMT": "$5,500.00",
+  "totalQty": 5.0,
+  "weightedAverage": "$1,100.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,126.67",
+  "totalsumofbyregion": "$5,633.33",
+  "overallAverageRegionsBidRankPrice": "$1,103.70",
+  "records": [
+   {
+    "item": "670.01100202",
+    "contid": "D265276",
+    "cnpcn": "904354",
+    "cndtlet": "9/26/2024",
+    "cndescr": "Route 11 Retaining Wall, City of Binghamton",
+    "btuprice": "$1,100.00",
+    "btxtamt": "$5,500.00",
+    "btoqty": 5.0,
+    "cndistr": "09",
+    "bidRank": 1,
+    "averageBidRankPrice": "$5,633.33",
+    "contractAverageBidRankPrice": "$1,126.67"
+   }
+  ]
+ },
+ {
+  "key": "01",
+  "totalAwardAMT": "$1,100.00",
+  "totalEXTAMT": "$4,400.00",
+  "totalQty": 4.0,
+  "weightedAverage": "$1,100.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,075.00",
+  "totalsumofbyregion": "$4,300.00",
+  "overallAverageRegionsBidRankPrice": "$1,103.70",
+  "records": [
+   {
+    "item": "670.01100202",
+    "contid": "D265261",
+    "cnpcn": "123629",
+    "cndtlet": "7/11/2024",
+    "cndescr": "INTERSECTION SAFETY IMPROVEMENT - NY Rte 29",
+    "btuprice": "$1,100.00",
+    "btxtamt": "$4,400.00",
+    "btoqty": 4.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$4,300.00",
+    "contractAverageBidRankPrice": "$1,075.00"
+   }
+  ]
+ }
+]

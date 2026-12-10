@@ -1,0 +1,38 @@
+{
+ "criterion_ft": 1.0,
+ "before": [
+  {
+   "element": "conduit PB-X2-PB-L22",
+   "kind": "conduit",
+   "with": "EX-P-5",
+   "clearance_ft": -1.08,
+   "type": "hard"
+  },
+  {
+   "element": "conduit PB-L9-PB-X5",
+   "kind": "conduit",
+   "with": "EX-P-1",
+   "clearance_ft": 0.89,
+   "type": "soft"
+  }
+ ],
+ "after": [],
+ "conduit_dips": [
+  {
+   "run": "PB-X2-PB-L22",
+   "pipe": "EX-P-5",
+   "station_ft": 50.8,
+   "conduit_cl": 807.83,
+   "pipe_bottom": 809.02,
+   "cover_ft": 5.32
+  },
+  {
+   "run": "PB-L9-PB-X5",
+   "pipe": "EX-P-1",
+   "station_ft": 20.2,
+   "conduit_cl": 813.71,
+   "pipe_bottom": 814.91,
+   "cover_ft": 7.29
+  }
+ ]
+}

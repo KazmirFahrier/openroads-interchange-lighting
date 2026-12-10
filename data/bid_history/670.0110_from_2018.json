@@ -1,0 +1,29 @@
+[
+ {
+  "key": "01",
+  "totalAwardAMT": "$1,100.00",
+  "totalEXTAMT": "$4,400.00",
+  "totalQty": 4.0,
+  "weightedAverage": "$1,100.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,326.67",
+  "totalsumofbyregion": "$5,306.67",
+  "overallAverageRegionsBidRankPrice": "$1,326.67",
+  "records": [
+   {
+    "item": "670.0110",
+    "contid": "D263740",
+    "cnpcn": "105181",
+    "cndtlet": "6/21/2018",
+    "cndescr": "ROUTE 787 (COHOES BLVD.) CORRIDOR IMPROVEMENTS",
+    "btuprice": "$1,100.00",
+    "btxtamt": "$4,400.00",
+    "btoqty": 4.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$5,306.67",
+    "contractAverageBidRankPrice": "$1,326.67"
+   }
+  ]
+ }
+]

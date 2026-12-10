@@ -1,0 +1,56 @@
+[
+ {
+  "key": "01",
+  "totalAwardAMT": "$2,750.00",
+  "totalEXTAMT": "$16,500.00",
+  "totalQty": 6.0,
+  "weightedAverage": "$2,750.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$2,560.00",
+  "records": [
+   {
+    "item": "670.41091111",
+    "contid": "D265662",
+    "cnpcn": "181085",
+    "cndtlet": "2/26/2026",
+    "cndescr": "Bridge Preservation SFY 25",
+    "btuprice": "$2,750.00",
+    "btxtamt": "$16,500.00",
+    "btoqty": 6.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "11",
+  "totalAwardAMT": "$1,130.00",
+  "totalEXTAMT": "$1,130.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$1,130.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$2,560.00",
+  "totalsumofbyregion": "$2,560.00",
+  "overallAverageRegionsBidRankPrice": "$2,560.00",
+  "records": [
+   {
+    "item": "670.41091111",
+    "contid": "D264197",
+    "cnpcn": "X73161",
+    "cndtlet": "3/19/2020",
+    "cndescr": "GOWANUS EXPRESSWAY EMERGENCY REPAIRS AND DECK REPLACEMENT",
+    "btuprice": "$1,130.00",
+    "btxtamt": "$1,130.00",
+    "btoqty": 1.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "$2,560.00",
+    "contractAverageBidRankPrice": "$2,560.00"
+   }
+  ]
+ }
+]

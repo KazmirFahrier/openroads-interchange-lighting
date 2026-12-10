@@ -1,0 +1,110 @@
+[
+ {
+  "key": "05",
+  "totalAwardAMT": "$6.00",
+  "totalEXTAMT": "$5,904.00",
+  "totalQty": 984.0,
+  "weightedAverage": "$6.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$5.00",
+  "totalsumofbyregion": "$4,920.00",
+  "overallAverageRegionsBidRankPrice": "$6.34",
+  "records": [
+   {
+    "item": "670.7005",
+    "contid": "D265598",
+    "cnpcn": "581503",
+    "cndtlet": "11/6/2025",
+    "cndescr": "ITS REHABILITATION - I-290, I-990, & NY 198",
+    "btuprice": "$6.00",
+    "btxtamt": "$5,904.00",
+    "btoqty": 984.0,
+    "cndistr": "05",
+    "bidRank": 1,
+    "averageBidRankPrice": "$4,920.00",
+    "contractAverageBidRankPrice": "$5.00"
+   }
+  ]
+ },
+ {
+  "key": "10",
+  "totalAwardAMT": "$3.25",
+  "totalEXTAMT": "$18,362.50",
+  "totalQty": 5650.0,
+  "weightedAverage": "$3.25",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$9.50",
+  "totalsumofbyregion": "$53,675.00",
+  "overallAverageRegionsBidRankPrice": "$6.34",
+  "records": [
+   {
+    "item": "670.7005",
+    "contid": "D265542",
+    "cnpcn": "081051",
+    "cndtlet": "9/11/2025",
+    "cndescr": "Bridge Repairs at Various Locations, Town of Hempstead",
+    "btuprice": "$3.25",
+    "btxtamt": "$18,362.50",
+    "btoqty": 5650.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$53,675.00",
+    "contractAverageBidRankPrice": "$9.50"
+   }
+  ]
+ },
+ {
+  "key": "08",
+  "totalAwardAMT": "$3.00",
+  "totalEXTAMT": "$19,185.00",
+  "totalQty": 6395.0,
+  "weightedAverage": "$3.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$3.75",
+  "totalsumofbyregion": "$23,981.25",
+  "overallAverageRegionsBidRankPrice": "$6.34",
+  "records": [
+   {
+    "item": "670.7005",
+    "contid": "D265367",
+    "cnpcn": "881664",
+    "cndtlet": "1/9/2025",
+    "cndescr": "Bridge Deck Replacement",
+    "btuprice": "$3.00",
+    "btxtamt": "$19,185.00",
+    "btoqty": 6395.0,
+    "cndistr": "08",
+    "bidRank": 1,
+    "averageBidRankPrice": "$23,981.25",
+    "contractAverageBidRankPrice": "$3.75"
+   }
+  ]
+ },
+ {
+  "key": "11",
+  "totalAwardAMT": "$7.00",
+  "totalEXTAMT": "$2,240.00",
+  "totalQty": 320.0,
+  "weightedAverage": "$7.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$6.34",
+  "records": [
+   {
+    "item": "670.7005",
+    "contid": "D265172",
+    "cnpcn": "XM2142",
+    "cndtlet": "3/14/2024",
+    "cndescr": "Sign Structures Replacement On State Roadways In NYC.",
+    "btuprice": "$7.00",
+    "btxtamt": "$2,240.00",
+    "btoqty": 320.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

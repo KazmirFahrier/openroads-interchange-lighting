@@ -1,0 +1,43 @@
+[
+ {
+  "key": "04",
+  "totalAwardAMT": "$23,472.00",
+  "totalEXTAMT": "$31,944.00",
+  "totalQty": 3.0,
+  "weightedAverage": "$10,648.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$11,916.67",
+  "totalsumofbyregion": "$11,916.67",
+  "overallAverageRegionsBidRankPrice": "$11,916.67",
+  "records": [
+   {
+    "item": "683.93010204",
+    "contid": "D265490",
+    "cnpcn": "4T3622",
+    "cndtlet": "6/5/2025",
+    "cndescr": "Signal Contract for 2026 and 2027",
+    "btuprice": "$8,472.00",
+    "btxtamt": "$16,944.00",
+    "btoqty": 2.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "683.93010204",
+    "contid": "D265196",
+    "cnpcn": "401545",
+    "cndtlet": "2/29/2024",
+    "cndescr": "Route 15A from NYS Thruway to I-390",
+    "btuprice": "$15,000.00",
+    "btxtamt": "$15,000.00",
+    "btoqty": 1.0,
+    "cndistr": "04",
+    "bidRank": 1,
+    "averageBidRankPrice": "$11,916.67",
+    "contractAverageBidRankPrice": "$11,916.67"
+   }
+  ]
+ }
+]

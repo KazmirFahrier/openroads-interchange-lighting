@@ -1,0 +1,29 @@
+[
+ {
+  "key": "01",
+  "totalAwardAMT": "$6,400.00",
+  "totalEXTAMT": "$6,400.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$6,400.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$7,158.33",
+  "totalsumofbyregion": "$7,158.33",
+  "overallAverageRegionsBidRankPrice": "$7,158.33",
+  "records": [
+   {
+    "item": "683.10140011",
+    "contid": "D264588",
+    "cnpcn": "172274",
+    "cndtlet": "9/23/2021",
+    "cndescr": "BRIDGE REPLACEMENT - Sitterly Road over I-87",
+    "btuprice": "$6,400.00",
+    "btxtamt": "$6,400.00",
+    "btoqty": 1.0,
+    "cndistr": "01",
+    "bidRank": 1,
+    "averageBidRankPrice": "$7,158.33",
+    "contractAverageBidRankPrice": "$7,158.33"
+   }
+  ]
+ }
+]

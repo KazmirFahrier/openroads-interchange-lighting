@@ -1,0 +1,6 @@
+file C:\Users\a\Documents\ORD-Interchange\dgn\SR917_CR45_ExUtilities.dgn model Default 3d True elements 52
+removed old elements 50
+uor per ft 10000.0 global origin 0.0 0.0 0.0
+added 52 failed 0 pay item types 0
+saved
+END 0.6 s

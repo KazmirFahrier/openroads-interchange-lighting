@@ -1,0 +1,84 @@
+[
+ {
+  "key": "02",
+  "totalAwardAMT": "$1,245.27",
+  "totalEXTAMT": "$29,886.48",
+  "totalQty": 24.0,
+  "weightedAverage": "$1,245.27",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,385.09",
+  "totalsumofbyregion": "$33,242.16",
+  "overallAverageRegionsBidRankPrice": "$1,385.09",
+  "records": [
+   {
+    "item": "670.01101302",
+    "contid": "D265768",
+    "cnpcn": "204707",
+    "cndtlet": "6/25/2026",
+    "cndescr": "BRIDGE PROJECT - North Genesee Street Gateway, City of Utica",
+    "btuprice": "$1,245.27",
+    "btxtamt": "$29,886.48",
+    "btoqty": 24.0,
+    "cndistr": "02",
+    "bidRank": 1,
+    "averageBidRankPrice": "$33,242.16",
+    "contractAverageBidRankPrice": "$1,385.09"
+   }
+  ]
+ },
+ {
+  "key": "03",
+  "totalAwardAMT": "$4,360.00",
+  "totalEXTAMT": "$253,670.00",
+  "totalQty": 174.0,
+  "weightedAverage": "$1,457.87",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$1,385.09",
+  "records": [
+   {
+    "item": "670.01101302",
+    "contid": "D265478",
+    "cnpcn": "350194",
+    "cndtlet": "3/20/2025",
+    "cndescr": "I-81 VIADUCT PROJECT - CONTRACT 5  - PHASE 1",
+    "btuprice": "$1,570.00",
+    "btxtamt": "$97,340.00",
+    "btoqty": 62.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.01101302",
+    "contid": "D265136",
+    "cnpcn": "350193",
+    "cndtlet": "5/16/2024",
+    "cndescr": "I-81 VIADUCT (COMMUNITY GRID) - CONTRACT 4",
+    "btuprice": "$1,350.00",
+    "btxtamt": "$74,250.00",
+    "btoqty": 55.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   },
+   {
+    "item": "670.01101302",
+    "contid": "D265218",
+    "cnpcn": "350192",
+    "cndtlet": "3/28/2024",
+    "cndescr": "I-81 VIADUCT (COMMUNITY GRID) - CONTRACT 3",
+    "btuprice": "$1,440.00",
+    "btxtamt": "$82,080.00",
+    "btoqty": 57.0,
+    "cndistr": "03",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

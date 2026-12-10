@@ -1,0 +1,83 @@
+[
+ {
+  "key": "10",
+  "totalAwardAMT": "$1,060.00",
+  "totalEXTAMT": "$1,060.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$1,060.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,871.90",
+  "totalsumofbyregion": "$1,871.90",
+  "overallAverageRegionsBidRankPrice": "$1,871.90",
+  "records": [
+   {
+    "item": "670.01000001",
+    "contid": "D264725",
+    "cnpcn": "081009",
+    "cndtlet": "3/10/2022",
+    "cndescr": "Safety enhancements at various locations, NYSDOT Region 10",
+    "btuprice": "$1,060.00",
+    "btxtamt": "$1,060.00",
+    "btoqty": 1.0,
+    "cndistr": "10",
+    "bidRank": 1,
+    "averageBidRankPrice": "$1,871.90",
+    "contractAverageBidRankPrice": "$1,871.90"
+   }
+  ]
+ },
+ {
+  "key": "11",
+  "totalAwardAMT": "$10,813.94",
+  "totalEXTAMT": "$21,627.88",
+  "totalQty": 2.0,
+  "weightedAverage": "$10,813.94",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$1,871.90",
+  "records": [
+   {
+    "item": "670.01000001",
+    "contid": "D264148",
+    "cnpcn": "X73585",
+    "cndtlet": "12/4/2019",
+    "cndescr": "Replacement of bridge carrying the LIRR over VWE.",
+    "btuprice": "$10,813.94",
+    "btxtamt": "$21,627.88",
+    "btoqty": 2.0,
+    "cndistr": "11",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ },
+ {
+  "key": "05",
+  "totalAwardAMT": "$1,000.00",
+  "totalEXTAMT": "$2,000.00",
+  "totalQty": 2.0,
+  "weightedAverage": "$1,000.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "NA",
+  "totalsumofbyregion": "NA",
+  "overallAverageRegionsBidRankPrice": "$1,871.90",
+  "records": [
+   {
+    "item": "670.01000001",
+    "contid": "D263585",
+    "cnpcn": "551254",
+    "cndtlet": "1/11/2018",
+    "cndescr": "RAILING REHABILITATION - NY ROUTE 33 EXPRESSWAY AND HUMBOLDT",
+    "btuprice": "$1,000.00",
+    "btxtamt": "$2,000.00",
+    "btoqty": 2.0,
+    "cndistr": "05",
+    "bidRank": 1,
+    "averageBidRankPrice": "NA",
+    "contractAverageBidRankPrice": "NA"
+   }
+  ]
+ }
+]

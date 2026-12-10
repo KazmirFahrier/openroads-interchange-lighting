@@ -1,0 +1,7 @@
+attach SR917_CR45_ExUtilities.dgn Default 0 0
+attach SR917_CR45_Corridor.dgn Default-3D 0 0
+attach SR917_CR45_Terrain.dgn Default-3D 0 0
+ref C:\Users\a\Documents\ORD-Interchange\dgn\SR917_CR45_ExUtilities.dgn Default missing False False
+ref C:\Users\a\Documents\ORD-Interchange\dgn\SR917_CR45_Corridor.dgn Default-3D missing False False
+ref C:\Users\a\Documents\ORD-Interchange\dgn\SR917_CR45_Terrain.dgn Default-3D missing False False
+END 0.5 s

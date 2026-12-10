@@ -1,0 +1,29 @@
+[
+ {
+  "key": "06",
+  "totalAwardAMT": "$1,000.00",
+  "totalEXTAMT": "$1,000.00",
+  "totalQty": 1.0,
+  "weightedAverage": "$1,000.00",
+  "totalBidWeightedAverage": 0,
+  "totalAverageBidRankPrice": "$1,011.67",
+  "totalsumofbyregion": "$1,011.67",
+  "overallAverageRegionsBidRankPrice": "$1,011.67",
+  "records": [
+   {
+    "item": "670.1718",
+    "contid": "D263801",
+    "cnpcn": "603725",
+    "cndtlet": "10/25/2018",
+    "cndescr": "Brdg Repls, NY 415 over Salmon Creek & Cohocton River",
+    "btuprice": "$1,000.00",
+    "btxtamt": "$1,000.00",
+    "btoqty": 1.0,
+    "cndistr": "06",
+    "bidRank": 1,
+    "averageBidRankPrice": "$1,011.67",
+    "contractAverageBidRankPrice": "$1,011.67"
+   }
+  ]
+ }
+]

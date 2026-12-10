@@ -1,0 +1,116 @@
+{
+ "adt": {
+  "SR917": 32000,
+  "CR45": 9000,
+  "RAMP_A": 6000,
+  "RAMP_B": 4000,
+  "RAMP_C": 4000,
+  "RAMP_D": 6000
+ },
+ "ramp_total": 20000,
+ "area_used": "suburban",
+ "cases": [
+  {
+   "case": "PIL-1 ramp ADT",
+   "area": "urban",
+   "value": 20000,
+   "threshold": 5000,
+   "met": true
+  },
+  {
+   "case": "PIL-1 ramp ADT",
+   "area": "suburban",
+   "value": 20000,
+   "threshold": 3000,
+   "met": true
+  },
+  {
+   "case": "PIL-1 ramp ADT",
+   "area": "rural",
+   "value": 20000,
+   "threshold": 1000,
+   "met": true
+  },
+  {
+   "case": "PIL-2 through-lane ADT",
+   "area": "urban",
+   "value": 32000,
+   "threshold": 25000,
+   "met": true
+  },
+  {
+   "case": "PIL-2 through-lane ADT",
+   "area": "suburban",
+   "value": 32000,
+   "threshold": 20000,
+   "met": true
+  },
+  {
+   "case": "PIL-2 through-lane ADT",
+   "area": "rural",
+   "value": 32000,
+   "threshold": 10000,
+   "met": true
+  },
+  {
+   "case": "CIL-1 ramp ADT",
+   "area": "urban",
+   "value": 20000,
+   "threshold": 10000,
+   "met": true
+  },
+  {
+   "case": "CIL-1 ramp ADT",
+   "area": "suburban",
+   "value": 20000,
+   "threshold": 8000,
+   "met": true
+  },
+  {
+   "case": "CIL-1 ramp ADT",
+   "area": "rural",
+   "value": 20000,
+   "threshold": 5000,
+   "met": true
+  },
+  {
+   "case": "CIL-2 crossroad ADT",
+   "area": "urban",
+   "value": 9000,
+   "threshold": 10000,
+   "met": false
+  },
+  {
+   "case": "CIL-2 crossroad ADT",
+   "area": "suburban",
+   "value": 9000,
+   "threshold": 8000,
+   "met": true
+  },
+  {
+   "case": "CIL-2 crossroad ADT",
+   "area": "rural",
+   "value": 9000,
+   "threshold": 5000,
+   "met": true
+  }
+ ],
+ "result": {
+  "urban": {
+   "partial (PIL-1 + PIL-2)": true,
+   "complete (CIL-1 + CIL-2)": false
+  },
+  "suburban": {
+   "partial (PIL-1 + PIL-2)": true,
+   "complete (CIL-1 + CIL-2)": true
+  },
+  "rural": {
+   "partial (PIL-1 + PIL-2)": true,
+   "complete (CIL-1 + CIL-2)": true
+  }
+ },
+ "not_evaluated": [
+  "PIL-3 / CIL-4 night-to-day crash ratio (no crash data, fictional site)",
+  "CIL-3 lighted development or lighted crossroad approaches (none at the site)"
+ ]
+}
