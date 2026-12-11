@@ -34,6 +34,14 @@ def main():
             print(tag, f"{step:g} ft", f"{time.time() - t0:.0f}s",
                   {k: (v["avg_lux"], v["min_lux"], v["avg_min"], v["pass"]) for k, v in r.items()}, flush=True)
     (OUT / "lux_check.json").write_text(json.dumps(res, indent=1))
+    failures = [
+        f"{zone} ({grid})"
+        for grid, results in res["final"].items()
+        for zone, result in results.items()
+        if not result["pass"]
+    ]
+    if failures:
+        sys.exit("Final illuminance targets missed: " + ", ".join(failures))
 
 
 if __name__ == "__main__":

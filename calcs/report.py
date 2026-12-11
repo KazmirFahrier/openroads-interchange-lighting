@@ -28,7 +28,7 @@ def table(head, rows, align=None):
 
 
 def f(x, n=0):
-    return f"{x:,.{n}f}"
+    return "undefined" if x is None else f"{x:,.{n}f}"
 
 
 def log(name):
@@ -59,6 +59,15 @@ def main():
     nbs = re.search(r"named boundaries in the plan model \[(.*)\]", plan_log).group(1).count("'") // 2
     geo = [ln for ln in log("check_geometry.log").splitlines() if ": definition" in ln]
 
+    design_grid = L["final"]["5 ft"]
+    check_grid = L["final"]["1 ft"]
+    if not design_grid or design_grid.keys() != check_grid.keys():
+        raise ValueError("Final illuminance grids must cover the same nonempty set of zones")
+    zone_pass = {name: result["pass"] and check_grid[name]["pass"] for name, result in design_grid.items()}
+    passed = sum(zone_pass.values())
+    zone_count = len(zone_pass)
+    coverage = f"All {zone_count}" if passed == zone_count else f"{passed} of {zone_count}"
+
     o = []
     w = o.append
     w("# SR 917 / CR 45 Interchange: Highway Lighting and CCTV\n")
@@ -71,7 +80,7 @@ def main():
                   "1 CCTV camera with fiber to the existing county pull box, 2 services"],
         ["Warrant", "Partial interchange lighting warranted (PIL-1 and PIL-2 met, suburban)"],
         ["Luminaires", f"{len(poles)} Type S light standards with LED Type III luminaires, {len(under)} LED underdeck luminaires"],
-        ["Illuminance", f"All {len(L['final']['5 ft'])} zones meet the RP-8-22 average and uniformity targets on the 5 ft "
+        ["Illuminance", f"{coverage} zones meet the RP-8-22 average and uniformity targets on the 5 ft "
                         "design grid and the 1 ft check grid"],
         ["Pole placement", f"All {len(poles)} poles pass the 3D placement rules R1 to R8 and the clear zone check"],
         ["Electrical", f"{len(N['circuits'])} lighting circuits at 240 V and 1 camera circuit at 120 V; worst voltage drop "
@@ -115,11 +124,11 @@ def main():
       "Each grid point takes the finished grade of its own roadway. The SR 917 decks block light: a ray that passes "
       "through a deck slab adds nothing. Design grid 5 ft; every zone is checked again on a 1 ft grid.\n")
     rows = []
-    for k, v in L["final"]["5 ft"].items():
-        v1 = L["final"]["1 ft"][k]
+    for k, v in design_grid.items():
+        v1 = check_grid[k]
         rows.append([k, f(v["area_sf"]), f(v["avg_lux"], 1), f(v["min_lux"], 1), f(v["avg_min"], 2), f(v["max_min"], 2),
                      f(v1["avg_lux"], 1), f(v1["avg_min"], 2), f"{v['target_lux']:g} / {v['target_ratio']:g}",
-                     "yes" if v["pass"] and v1["pass"] else "NO"])
+                     "yes" if zone_pass[k] else "NO"])
     w(table(["Zone", "Area (sf)", "Avg (lux)", "Min (lux)", "Avg/min", "Max/min", "Avg, 1 ft grid", "Avg/min, 1 ft grid",
              "Target (lux / ratio)", "Pass"], rows, ["l", "r", "r", "r", "r", "r", "r", "r", "c", "c"]))
     w("")
