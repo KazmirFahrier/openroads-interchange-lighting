@@ -1,12 +1,15 @@
 """Pole layout search and the 3D placement checks.
 
 Placement rules checked at every pole (the 3D check, from the LiDAR ground and the finished-grade model):
-  R1 gore: no pole within 50 m (164 ft) of an exit ramp's physical gore (HDM 12.5.1.2 item 1).
-  R2 slope: the side slope prior to the breakaway base is 1:6 or flatter (HDM 12.6 B); measured as the
+  R1 gore: no pole in the gore area of an exit ramp (between the main road and the ramp, or straight ahead of the
+     nose) within 50 m (164 ft) of the physical gore (HDM 12.5.1.2 item 1). Poles on the outer side of the ramp are
+     not rejected; the design report lists those inside the 164 ft circle.
+  R2 slope: the side slope prior to the breakaway base is 1:6 or flatter (HDM 12.4.2.1 B); measured as the
      steepest 3 ft window of LiDAR ground from the shoulder edge to 1.5 ft past the base.
-  R3 reveal: anchor bolts / foundation no more than 4 in. (100 mm) above ground (HDM 12.6 B) - set by
-     the foundation detail (top of foundation at ground + 4 in. on the uphill side, see sheet 9); checked
-     as the ground fall across the 2 ft foundation <= 4 in.
+  R3 reveal: anchor bolts / foundation no more than 4 in. (100 mm) above ground (HDM 12.4.2.1 B). The
+     top of the foundation is set at the ground + 4 in. at its center (lighting.py). What is checked is the ground
+     fall across the 2 ft foundation, <= 4 in. in the four compass directions, not the height of the downhill edge
+     (design report, sections 3 and 10).
   R4 median: no poles in the freeway median (HDM 12.5.1).
   R5 clearance: pole and foundation clear of all pavement (2 ft min. behind the shoulder edge).
   R6 overhead line: pole at least 10 ft horizontally from the existing overhead 120/240 V line.
@@ -18,15 +21,16 @@ Underdeck luminaires (HDM 12.7.2) are checked for:
      for a non-freeway road), so the light does not cost the underpass any clearance.
   Clear zone (HDM Exhibit 10-1, 55 mph, over 6,000 AADT, 1:6 or flatter: 23 ft; 40 mph ramps,
      1,500-6,000 AADT: 13 ft; 45 mph CR 45 over 6,000: 21 ft): reported for each pole. Breakaway aluminum
-     poles are allowed inside it (HDM 12.6 B), so a pole inside the clear zone passes only if R2 and R3 pass.
+     poles are allowed inside it (HDM 12.4.2.1 B), so a pole inside the clear zone passes only if R2 and R3 pass.
 
 Layout: a mixed-integer program per group of zones (gores, terminals, then CR 45 with both underpasses),
-each holding the light of the groups before it fixed, solved on an 8 ft grid (3 ft in the underpasses); every
+each holding the light of the groups before it fixed, solved on a 5 ft grid (3 ft in the underpasses); every
 solution is then checked on the 5 ft and 1 ft grids, and any grid point that breaks the uniformity ratio is
 added to the program as a constraint until the zone passes on both. A last pass re-solves any group whose
 zones were spoiled by light from later groups.
 
-Usage: python calcs/layout.py   (writes calcs/out/layout_first.json, layout_final.json, placement checks)
+Usage: python calcs/layout.py             (writes calcs/out/layout_first.json, layout_final.json, placement checks)
+       python calcs/layout.py --recheck   (tests the saved layouts again without solving; run by rebuild.sh)
 """
 from __future__ import annotations
 
@@ -86,7 +90,7 @@ def steepest(x, y, r=5.0):
 
 def approach_slope(p):
     """Steepest 3 ft window of existing ground on the line a vehicle would cross from the outside edge of the
-    shoulder to the pole base (HDM 12.6 B: the side slope prior to the breakaway base)."""
+    shoulder to the pole base (HDM 12.4.2.1 B: the side slope prior to the breakaway base)."""
     a = M.aligns()[p.align]
     edge = a.sec["shoulders"][1] if p.off > 0 else a.sec["shoulders"][0]
     n = int(abs(p.off - edge)) + 1

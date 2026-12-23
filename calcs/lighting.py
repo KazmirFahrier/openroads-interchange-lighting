@@ -26,7 +26,7 @@ Luminaires:
     across CR 45, Type II photometry scaled to 3,000 / 4,500 / 6,000 lm packages.
 
 Layout: see layout.py (mixed-integer program over candidate sites, zone groups, 5 ft and 1 ft checks, placement
-rules R1 to R8 in the final run).
+rules R1 to R6 and R8 in the final run).
 """
 from __future__ import annotations
 
