@@ -28,10 +28,10 @@ and the existing drainage and utilities are assumed. Portfolio project, not for 
 | Warrant | Partial interchange lighting, AASHTO PIL-1 and PIL-2 met |
 | Scope | 4 gores, 2 ramp terminals, CR 45 between them, both underpasses; 1 CCTV camera with fiber to the county pull box; 2 services |
 | Lighting | 33 Type S aluminum light standards (davit arm, breakaway base, LED Type III) and 2 LED underdeck luminaires; all 9 zones meet the IES RP-8-22 average and uniformity targets, point by point on 5 ft grids, checked on 1 ft grids |
-| Pole placement | Every pole checked in 3D against the LiDAR ground and finished grade: gore distance, slope ahead of the base, foundation reveal, median, pavement, overhead line, bridge decks |
+| Pole placement | Every pole checked in 3D against the LiDAR ground and finished grade: exit gore area, slope ahead of the base, ground fall across the foundation, median, pavement, overhead line, bridge decks |
 | Electrical | Two 120/240 V services; 5 lighting circuits at 240 V and a 120 V camera circuit; worst voltage drop 2.93% |
 | Conduit | 7,605 ft of 2 in. conduit in trench, 378 ft of 3 in. HDPE in 9 directional bores, 52 pull boxes; 1,654 ft of fiber conduit with 2 handholes |
-| Clash check | 2 clashes with drainage pipes at standard depth, 0 after 2 conduit dips |
+| Clash check | Against the drainage, the utility poles and the underground power section: 2 clashes with drainage pipes at standard depth, 0 after 2 conduit dips |
 | Estimate | 26 NYSDOT pay items priced from NYSDOT bid history; $1,685,811 with mobilization and contingency |
 
 ## OpenRoads model
@@ -101,12 +101,21 @@ python3 -m venv venv && venv/bin/pip install -r requirements.txt
 ./rebuild.sh && git status --short
 ```
 
-`rebuild.sh` runs the calculations from the saved pole layout (`calcs/out/layout_final.json`) through the
-OpenRoads input JSON, the LandXML, the host checks of the OpenRoads model and the design report; the outputs come
-out byte for byte the same as the committed ones, so `git status` shows no changes. `calcs/layout.py` is not part
-of it: it solves with time limits, so a new solve on another machine can return a different layout that also
-passes every check. The scripts that fetch from the web (`src/osm_roads.py`, `src/dem.py`, and `calcs/price.py`
-and `calcs/item_catalog.py` for items they have not seen) save what they fetch in `data`.
+`rebuild.sh` first tests the saved pole layout (`calcs/out/layout_final.json`) again, every zone and every placement
+rule (`calcs/layout.py --recheck`), then runs the calculations through the OpenRoads input JSON, the LandXML, the
+host checks of the OpenRoads model and the design report. On the machine that made the committed files `git status`
+then shows no changes. On another one the results are the same, but five generated files can differ in ways that do
+not matter: rounding in the last digits (`calcs/out/corridor_check.json`, `ord/json/model.json`), a contour point
+(`ord/json/plan.json`), and which diagonal splits a square of four ground points in the LandXML surface, with its
+triangle count in `ord/json/terrain.json`.
+
+The solve itself (`calcs/layout.py`) is not part of the rebuild: it has time limits, so a new solve on another machine
+can return a different layout that also passes every check. After moving a pole by hand in `layout_final.json`, run
+`rebuild.sh`: it stops if a zone or a rule fails, and otherwise at the pay item comparison until the OpenRoads scripts
+have run on the new JSON and `ord/logs/items_lighting.csv` is saved again.
+
+The scripts that fetch from the web (`src/osm_roads.py`, `src/dem.py`, and `calcs/price.py` and
+`calcs/item_catalog.py` for items they have not seen) save what they fetch in `data`.
 
 OpenRoads side: OpenRoads Designer 2026 with Python, the workspace "Imperial (Survey Foot) Standards" and the
 workset in `ord/SR917_CR45_Lighting.cfg`. Copy `ord/py` and `ord/json` to `C:\Users\Public\ORD`, then run the
@@ -143,4 +152,8 @@ script writes `C:\Users\Public\ORD\<name>.log`.
 - RP-8 values come from RP-8-22 as reproduced by WisDOT; check them against the current edition before any real use.
 - Unit prices are statewide bid averages, not a site-specific estimate; thinly bid items are listed in the report.
 - The clash check is the project's own 3D check, not OpenRoads' utility clash detection.
+- Not done: a glare check, a comparison with a commercial lighting program, a camera view study, available fault
+  current, soil and wind checks, and work zone traffic control plans.
+- Points found in review whose fix needs a new issue of the OpenRoads model and the sheets are listed in section 10 of
+  the design report.
 - Built with a Bentley Education license, which stamps each printed sheet "Academic use only".

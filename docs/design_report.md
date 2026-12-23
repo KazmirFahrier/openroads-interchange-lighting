@@ -10,7 +10,7 @@ Design report for the portfolio plan set `pdf/SR917_CR45_Plan_Set.pdf`. Portfoli
 | Warrant | Partial interchange lighting warranted (PIL-1 and PIL-2 met, suburban) |
 | Luminaires | 33 Type S light standards with LED Type III luminaires, 2 LED underdeck luminaires |
 | Illuminance | All 9 zones meet the RP-8-22 average and uniformity targets on the 5 ft design grid and the 1 ft check grid |
-| Pole placement | All 33 poles pass the 3D placement rules R1 to R8 and the clear zone check |
+| Pole placement | All 33 poles pass the 3D placement rules (R1 to R6 and R8) and the clear zone check, as defined in section 3; R1 and R3 have open points (section 10) |
 | Electrical | 5 lighting circuits at 240 V and 1 camera circuit at 120 V; worst voltage drop 2.93% (limit 3%) |
 | Clash check | 2 found with the conduit at standard depth, 0 after 2 conduit dips under drainage pipes |
 | Quantities | 26 pay items; all 26 read back from the OpenRoads model match the quantity table (290 elements, 620 pay item instances) |
@@ -18,9 +18,13 @@ Design report for the portfolio plan set `pdf/SR917_CR45_Plan_Set.pdf`. Portfoli
 
 ## 1. Lighting warrants
 
-AASHTO Roadway Lighting Design Guide warranting system, with the case wording as reproduced in the TxDOT Highway Illumination Manual (Ch. 2) and the case pairing of the NJDOT Design Manual - Roadway (Sec. 11.3.1): partial interchange lighting needs PIL-1 and PIL-2 (or PIL-3); complete lighting needs CIL-1 and CIL-2 (or CIL-3 or CIL-4). NYSDOT HDM 12.2 refers warrants to the NYSDOT Policy on Highway Lighting, which this project does not have.
+AASHTO Roadway Lighting Design Guide warranting system, with the case wording as reproduced in the TxDOT Highway Illumination Manual (Ch. 2) and the case pairing of the NJDOT Design Manual - Roadway (Sec. 11.3.1): partial interchange lighting needs PIL-1 and PIL-2 (or PIL-3); complete lighting needs CIL-1 and CIL-2 (or CIL-3 or CIL-4). In the AASHTO wording each case stands alone, so the pairing is the stricter reading.
+
+NYSDOT HDM 12.2 refers warrants to the [NYSDOT Policy on Highway Lighting](https://dot.ny.gov/document/policy-highway-lighting) (1979). Its interchange warrant is crash based: a night-to-day accident rate ratio of at least 2.5 and an average of 6 or more night accidents a year over 3 years. A fictional site has no crash data, so that warrant is not tested or claimed here.
 
 Traffic (AADT): SR 917 32,000, CR 45 9,000, ramps A to D 6,000 / 4,000 / 4,000 / 6,000 (total 20,000). Area type used: suburban.
+
+The assumed volumes do not balance: every ramp trip uses CR 45, and two legs at 9,000 supply 18,000 at most, less than the ramp total. The suburban ramp cases stay met at 18,000.
 
 | Case | Area | Value | Threshold | Met |
 | --- | --- | ---: | ---: | :---: |
@@ -59,17 +63,23 @@ Method (`calcs/lighting.py`): point by point, E = I(C, gamma) cos(gamma) / d^2 x
 
 ## 3. Pole placement (3D checks)
 
-Each pole is checked against the LiDAR ground and the finished-grade model (`calcs/layout.py`): R1 no pole within 164 ft (50 m) of an exit gore (HDM 12.5.1.2); R2 side slope ahead of the breakaway base 1:6 or flatter and R3 foundation reveal 4 in. or less (HDM 12.6); R4 none in the median (HDM 12.5.1); R5 clear of all pavement; R6 at least 10 ft from the existing overhead line; R8 at least 10 ft from a bridge deck with the luminaire reachable; and the clear zone (inside it the base is breakaway).
+Each pole is checked against the LiDAR ground and the finished-grade model (`calcs/layout.py`): R1 no pole in the gore area of an exit ramp (between the main road and the ramp, or straight ahead of the nose) within 164 ft (50 m) of the physical gore (HDM 12.5.1.2); R2 side slope ahead of the breakaway base 1:6 or flatter (HDM 12.4.2.1 B); R3 ground fall across the 2 ft foundation 4 in. or less, in the four compass directions (for the 4 in. limit of HDM 12.4.2.1 B); R4 none in the median (HDM 12.5.1); R5 clear of all pavement; R6 at least 10 ft from the existing overhead line; R8 at least 10 ft from a bridge deck with the luminaire reachable; and the clear zone (inside it the base is breakaway). There is no R7.
 
 The first layout, solved for illuminance only, used 32 poles and put 10 of them in breach of a placement rule (L3 R1, L5 R3, L6 R2+R3, L7 R2+R3, L8 R2+R3, L9 R2+R3, L16 R1, L20 R2+R3, L21 R2+R3, L24 R3). The final layout, solved with the rules as constraints, uses 33 poles and 2 underdeck luminaires; every pole passes every rule.
 
 | Check | Governing value |
 | --- | --- |
-| Foundation reveal | 3.9 in. (limit 4 in.) |
+| Ground fall across the foundation (R3) | 3.9 in. (limit 4 in.) |
+| Foundation top above the ground | 4 in. at the center; up to 6.2 in. at the downhill edge (L5) |
+| Closest pole to an exit gore, any side | 37 ft (L19) |
 | Steepest slope ahead of a base | 1:6.2 (limit 1:6) |
 | Closest pole to the overhead line | 12 ft (limit 10 ft) |
 | Poles inside the clear zone | 27 of 33, all on breakaway transformer bases (670.19) |
 | Mounting height | 39.6 to 40.4 ft, poles 33 to 36 ft |
+
+R1 does not reject poles on the outer side of a ramp. 6 poles stand there within 164 ft of an exit gore: L19 (37 ft), L5 (49 ft), L6 (68 ft), L20 (91 ft), L18 (157 ft), L7 (163 ft). HDM 12.5.1.2 can be read as a full circle around the gore; on that reading these poles would have to move.
+
+The foundation top is set 4 in. above the ground at its center, so on a slope the downhill edge stands higher, more than the 4 in. that HDM 12.4.2.1 B allows for the foundation and its anchor bolts: over 5 in. at 16 of 33 poles. See section 10.
 
 Sections through five poles and one underdeck luminaire, drawn from the LiDAR ground and the finished-grade model, are on sheet 09.
 
@@ -81,6 +91,8 @@ Two 120/240 V, 1 phase, 3 wire services on CR 45, each with a meter, a 2P 60 A m
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
 | SVC-W | CR 45 STA 13+00.00, 34.0' RT | 17 | 1,844 | 1,941 | 8.09 | 2P 60 A | W1, W2 |
 | SVC-E | CR 45 STA 25+60.00, 34.0' RT | 18 | 2,161 | 2,755 | 11.48 | 2P 60 A | E3, E4, E5, E-CAM |
+
+Amps at 240 V is the total VA over 240 V. The 120 V camera circuit loads one leg of SVC-E, which carries 13.5 A.
 
 | Circuit | Service | Units | Wire | Load (A) | Farthest (ft) | VD (V) | VD (%) | Worst at | Breaker |
 | --- | --- | ---: | :---: | ---: | ---: | ---: | ---: | --- | --- |
@@ -101,7 +113,7 @@ One IP dome camera on a 40 ft camera pole right of Ramp A, outside the clear zon
 
 ## 6. Clash check
 
-`calcs/clash.py` checks the proposed work in 3D (foundations, pull boxes, service pads, the camera pole foundation, every conduit run and the fiber conduit with its profile) against the existing drainage pipes and structures and the existing utility poles, with a 1 ft clearance criterion (hard clash: overlap; soft clash: closer than 1 ft). It runs on the same geometry that builds the OpenRoads model (`ord/json/model.json`); OpenRoads' own utility clash detection was not used.
+`calcs/clash.py` checks the proposed work in 3D (foundations, pull boxes, service pads, the camera pole foundation, every conduit run and the fiber conduit with its profile) against the existing drainage pipes and structures, the existing utility poles and the underground section of the existing power line, with a 1 ft clearance criterion (hard clash: overlap; soft clash: closer than 1 ft). It runs on the same geometry that builds the OpenRoads model (`ord/json/model.json`); OpenRoads' own utility clash detection was not used.
 
 | Stage | Element | With | Clearance (ft) | Type |
 | --- | --- | --- | ---: | --- |
@@ -109,12 +121,16 @@ One IP dome camera on a 40 ft camera pole right of Ramp A, outside the clear zon
 | Conduit at 30 in. cover | conduit PB-L9-PB-X5 | EX-P-1 | 0.89 | soft |
 | After the dips | - | - | - | 0 clashes |
 
+The closest element to the underground power section is conduit PB-J193-PB-UNB, 1.26 ft clear.
+
 Where a conduit would not clear a pipe by 1 ft, it dips under the pipe for 5 ft each side with 1:1 transitions:
 
-| Run | Pipe | Station on run (ft) | Conduit CL el. | Pipe bottom el. | Cover (ft) |
+| Run | Pipe | Station on run (ft) | Conduit CL el. | Pipe bottom el. | Depth to CL (ft) |
 | --- | --- | ---: | ---: | ---: | ---: |
 | PB-X2-PB-L22 | EX-P-5 | 50.8 | 807.83 | 809.02 | 5.32 |
 | PB-L9-PB-X5 | EX-P-1 | 20.2 | 813.71 | 814.91 | 7.29 |
+
+Deeper than 5 ft, where OSHA 29 CFR 1926.652 requires trench protection: PB-X2-PB-L22, PB-L9-PB-X5. The estimate has no separate item for it.
 
 ## 7. Quantities and engineer's estimate
 
@@ -183,7 +199,7 @@ OpenRoads Designer 2026 (26.00.01.118), Bentley Education license, built by Pyth
 | SR917_CR45_Geometry.dgn | 7 alignments with profiles and stationing | Lengths match the design to 0.001 ft; profiles match at 101 stations each (`check_geometry.log`) |
 | SR917_CR45_Corridor.dgn | 7 corridors from 3 project templates | Every 3D feature vertex against the design sections: offsets within 0.0008 ft, elevations within 0.051 ft (differences only inside vertical curves; 0 outside them) (`calcs/out/corridor_check.json`) |
 | SR917_CR45_ExUtilities.dgn | Existing drainage, overhead line and its underground section, bridge decks and girders, county fiber pull box (assumed) | Referenced with the corridors and terrain (`refs.log`) |
-| SR917_CR45_Lighting.dgn | 3D lighting and ITS model, 290 elements with pay item and asset Item Types; 2D models 'Lighting Plan' and 'Existing Contours' (557 and 555 elements) and 4 named boundaries | Item Type report read back: 620 pay item instances, all 26 items match (`ord/logs/items_lighting.csv`, `ord/compare_items.py`) |
+| SR917_CR45_Lighting.dgn | 3D lighting and ITS model, 290 elements with pay item and asset Item Types; 2D models 'Existing Contours' (557 elements) and 'Lighting Plan' (555 elements) and 4 named boundaries | Item Type report read back: 620 pay item instances, all 26 items match (`ord/logs/items_lighting.csv`, `ord/compare_items.py`) |
 | SR917_CR45_Sheets.dgn | 11 sheet models, ANSI D, 3,116 elements | 0 failed; each plan reference checked by mapping a model point through its transform: worst error 0.0000 in. (`build_sheets.log`) |
 
 The 3D model was also checked visually from OpenRoads renders (`ord/renders`): poles, davit arms over their roadways, pole bases, risers, the conduit dip under EX-P-5, the underdeck luminaires on their girder brackets and the camera pole. The plan set was printed from the sheet models to PDF in OpenRoads and merged with `ord/merge_pdfs.py`; the Education license stamps each page 'Academic use only'.
@@ -196,3 +212,20 @@ The 3D model was also checked visually from OpenRoads renders (`ord/renders`): p
 - Unit prices are statewide bid averages, not a site-specific estimate; thinly bid items are listed in the pricing notes.
 - NYSDOT standard sheets are referenced by number (sheet 11) and not reproduced.
 - The clash check is the project's own 3D check, not OpenRoads' utility clash detection.
+- Not done: a glare (veiling luminance) check, a comparison with a commercial lighting program, a camera view study, available fault current, soil and wind checks of the foundations, and work zone traffic control plans.
+
+## 10. Open items for the next issue
+
+Found in review after the plan set was printed. Each fix changes the OpenRoads model, the sheets or the assumed inputs, so the calculations, the model and the plan set have to be updated together.
+
+| Item | Finding | Change |
+| --- | --- | --- |
+| Bores under the SR 917 decks | Two runs are bored where they pass under a deck, as if the deck were pavement at ground level: PB-J193 to PB-UNB (39 ft, no road above the conduit) and PB-L30 to PB-USB (about 28 of 70 ft) | Leave the bridge spans out of `paved_parts` (`calcs/network.py`). At trench depth PB-J193 to PB-UNB then meets the underground power section, which `calcs/clash.py` reports, so its profile has to change too |
+| Foundation top | 4 in. above the ground at the center; higher at the downhill edge, with nothing left for the anchor bolts. All the way round, the ground falls 4.3 in. at L5 and 4.2 in. at L6, over the limit of R3 | Set the top from the lowest ground around the foundation, less the anchor bolt projection, or grade a pad; test R3 in every direction; then check the illuminance again |
+| Gore rule | R1 lets poles stand on the outer side of an exit ramp within 164 ft of the gore (section 3) | Agree the reading of HDM 12.5.1.2 with the reviewer; for a full circle, change R1 in `calcs/layout.py` and solve the layout again |
+| Circuit E4 ground wire | #6 with #4 phase conductors that were increased for voltage drop; NEC 250.122(B) asks for a proportional increase, to #4 | Falls away with the next item |
+| Circuit E4 phase conductors | Sized before the bends without pull boxes are merged, so slack is counted where there is none. With the slack at real pull boxes only, #6 gives 2.98% | Size after `merge_bends` (`calcs/network.py`) |
+| Dip at EX-P-1 | The conduit already passed over the pipe with 0.89 ft clear. The profile always goes under, to 7.3 ft deep; raising it 1.3 in. would give 1 ft clear with 28.7 in. of cover | Try over the pipe first in `profile` (`calcs/clash.py`) |
+| Bore price | 683.94000304 averages $7.40 per LF, less than open trench, which is low for directional drilling | Read the special specification for what the item pays for; add an item if drilling is paid separately |
+| Assumed traffic | Ramp and CR 45 volumes do not balance (section 1) | Choose volumes that balance |
+| Sheets | Sheet 10 draws two conduits in the trench, the quantities have one; sheets 7 and 8 put the contactor in a different order; ground rods have no pay item; the fuse holders in the pole bases are not shown; sheet 9 gives R3 as the reveal | Correct `ord/sheets_json.py` and print the sheets again |
