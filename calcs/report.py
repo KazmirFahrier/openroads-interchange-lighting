@@ -154,9 +154,12 @@ def main():
       "interchange lighting needs PIL-1 and PIL-2 (or PIL-3); complete lighting needs CIL-1 and CIL-2 (or CIL-3 or "
       "CIL-4). In the AASHTO wording each case stands alone, so the pairing is the stricter reading.\n")
     w("NYSDOT HDM 12.2 refers warrants to the [NYSDOT Policy on Highway Lighting]"
-      "(https://dot.ny.gov/document/policy-highway-lighting) (1979). Its interchange warrant is crash based: a "
-      "night-to-day accident rate ratio of at least 2.5 and an average of 6 or more night accidents a year over 3 "
-      "years. A fictional site has no crash data, so that warrant is not tested or claimed here.\n")
+      "(https://dot.ny.gov/document/policy-highway-lighting) (December 1979). It has two warrants for "
+      "interchanges, and either one is enough. CA-IL-1 is crash based: a night-to-day accident rate ratio of at least "
+      "2.5 and an average of 6 or more night accidents a year over 3 years. CA-IL-2 is for continuity, where approach "
+      "roads are already continuously lighted. A fictional site has no crash data, and without it the policy does not "
+      "apply CA-IL-1. The approaches are assumed to be unlighted, so CA-IL-2 is not met. Neither New York warrant is "
+      "claimed here; the result below is for the AASHTO cases.\n")
     adt = W["adt"]
     w(f"Traffic (AADT): SR 917 {f(adt['SR917'])}, CR 45 {f(adt['CR45'])}, ramps A to D "
       f"{f(adt['RAMP_A'])} / {f(adt['RAMP_B'])} / {f(adt['RAMP_C'])} / {f(adt['RAMP_D'])} (total {f(W['ramp_total'])}). "
