@@ -34,5 +34,10 @@
    "pipe_bottom": 814.91,
    "cover_ft": 7.29
   }
- ]
+ ],
+ "closest_to_underground_power": {
+  "clearance_ft": 1.26,
+  "element": "conduit PB-J193-PB-UNB",
+  "with": "EX-UG-1"
+ }
 }
