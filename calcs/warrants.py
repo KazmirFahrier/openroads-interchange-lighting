@@ -4,9 +4,11 @@ The AASHTO case wording used here is as reproduced in the TxDOT Highway Illumina
 "Warrants" (cases SL-1 to SL-7 = AASHTO PIL-1 to PIL-3 and CIL-1 to CIL-4), and the case pairing follows
 the NJDOT Design Manual - Roadway, Sec. 11.3.1 (partial: PIL-1 plus PIL-2, or PIL-3; complete: CIL-1 plus
 CIL-2, CIL-3 or CIL-4). In the AASHTO wording each case stands alone, so the pairing is the stricter reading.
-NYSDOT HDM 12.2 refers warrants to the NYSDOT Policy on Highway Lighting (1979). Its interchange warrant is crash
-based (night-to-day accident rate ratio of at least 2.5, and 6 or more night accidents a year on average over 3
-years), so it cannot be tested on a fictional site and is not claimed.
+NYSDOT HDM 12.2 refers warrants to the NYSDOT Policy on Highway Lighting (1979), which has two warrants for
+interchanges, either one being enough: CA-IL-1, crash based (night-to-day accident rate ratio of at least 2.5,
+and 6 or more night accidents a year on average over 3 years), which the policy does not apply where there is no
+crash data, and CA-IL-2, continuity with approaches that are already continuously lighted. The site is fictional
+and its approaches are assumed to be unlighted, so neither is claimed.
 
 Traffic (assumed): SR 917 32,000 AADT (both directions), ramps 4,000 to 6,000 each, CR 45 9,000. The volumes do
 not balance: the ramps total 20,000, and two legs of CR 45 at 9,000 can supply 18,000 at most.
