@@ -46,7 +46,7 @@ def terrain():
     hx, hy = np.array(bnd.exterior.coords).T
     hz = np.asarray(dem.sample(hx, hy)).ravel()
     pts = np.c_[X, Y, Z]
-    return {"name": "EG LiDAR", "source": "NYS GIS Program Office LiDAR DEM (bare earth), sampled on a "
+    return {"name": "EG LiDAR", "source": "USGS 3DEP 1 m LiDAR DEM (bare earth), sampled on a "
             f"{LX.GRID_FT:g} ft grid inside the project boundary (alignments buffered {LX.BUFFER_FT:g} ft)",
             "points": [[round(float(x), 2), round(float(y), 2), round(float(z), 3)] for x, y, z in pts],
             "hull": [[round(float(x), 2), round(float(y), 2), round(float(z), 3)] for x, y, z in zip(hx, hy, hz)],

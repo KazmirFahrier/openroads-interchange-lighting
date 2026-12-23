@@ -1,4 +1,5 @@
-"""3D clash check of the proposed lighting / ITS work against the existing drainage, and the conduit profile.
+"""3D clash check of the proposed lighting / ITS work against the existing drainage and power line, and the conduit
+profile.
 
 Proposed elements (sizes assumed from NYSDOT standard sheets 670-01 / 670-02 and typical practice; see the
 calculations book for the sources):
@@ -10,10 +11,12 @@ calculations book for the sources):
 Existing drainage (data/drainage.json): RCP pipes with outside diameter = inside + 2 x wall (ASTM C76 Wall B:
 2.5 in. for 18 in., 3 in. for 24 in.), drop inlet boxes 2 x 3 ft inside, 6 in. walls, from rim to 1 ft below
 invert; end sections as 4 x 5 ft boxes to 0.5 ft below invert.
+Existing power line (assumed, overhead_line): the wood poles below ground, and the section that runs underground
+in conduit 3 ft deep where the line passes under the SR 917 decks (7 in. outside diameter, as modeled).
 
-Clearance criterion: 12 in. (1 ft) between the outside of a proposed element and the outside of a drainage pipe
-or structure (project criterion; matches the common utility crossing clearance). Hard clash = overlap; soft clash
-= closer than 12 in.
+Clearance criterion: 12 in. (1 ft) between the outside of a proposed element and the outside of an existing
+pipe, structure, utility pole or the underground power section (project criterion; matches the common utility
+crossing clearance). Hard clash = overlap; soft clash = closer than 12 in.
 
 Conduit profile: where a run crosses a pipe and the 30 in. cover profile does not clear it by 12 in., the
 conduit is lowered to pass 12 in. under the pipe (bottom of pipe - 1.1 ft - conduit OD/2, 0.1 ft of margin) for
@@ -47,6 +50,7 @@ DIP_MARGIN = 0.1     # the lowered conduit is set 0.1 ft below the 12 in. line s
 WALL = {18: 2.5, 24: 3.0, 15: 2.25, 12: 2.0}
 FOUND_POLE = (1.0, 8.0)     # radius, length
 FOUND_CAM = (1.5, 14.0)
+UG_R = 3.5 / 12              # existing underground power section: outside radius as modeled (ord/export_ord.py)
 UPOLE = (0.45, 6.0, 34.0)   # existing wood utility pole: butt radius, set depth, height above ground (40 ft class 4)
 OH_SPAN, OH_HEIGHT, OH_BRIDGE_GAP = 180.0, 24.0, 30.0   # existing line: max span, attachment height, deck buffer
 PB = (2.5, 2.5, 3.0)
@@ -191,7 +195,15 @@ def check(lay, net, adjust=True):
     pipes, boxes = drainage()
     UP = [(np.array([u["x"], u["y"], u["ground"] - UPOLE[1]]), np.array([u["x"], u["y"], u["ground"]]), u["id"])
           for u in overhead_line()["poles"]]
-    out, dips_all = [], []
+    UG = [(f"EX-UG-{k + 1}", [np.array(q, float) for q in u]) for k, u in enumerate(overhead_line()["underground"])]
+    out, dips_all, power = [], [], []
+
+    def rec_power(elem, kind, P, rad):
+        """Clearance of a run (points P) or a vertical element (two points) to the underground power section."""
+        for uid, u in UG:
+            d = min(seg_seg(p0, p1, u0, u1) for p0, p1 in zip(P, P[1:]) for u0, u1 in zip(u, u[1:])) - UG_R - rad
+            power.append((round(float(d), 2), elem, uid))
+            rec(elem, kind, uid, d)
 
     def rec(elem, kind, other, d):
         if d < CLEAR:
@@ -212,6 +224,7 @@ def check(lay, net, adjust=True):
         for up in UP:
             d = min(seg_seg(P[i], P[i + 1], up[0], up[1]) for i in range(len(P) - 1)) - UPOLE[0] - OD / 2
             rec(f"conduit {r['from']}-{r['to']}", "conduit", up[2], d)
+        rec_power(f"conduit {r['from']}-{r['to']}", "conduit", P, OD / 2)
     fx = net["fiber"]["xy"]
     P, dips = profile(fx, net["fiber"]["bores"], pipes, adjust)
     dips_all += [dict(run="fiber", **d) for d in dips]
@@ -225,6 +238,7 @@ def check(lay, net, adjust=True):
     for up in UP:
         d = min(seg_seg(P[i], P[i + 1], up[0], up[1]) for i in range(len(P) - 1)) - UPOLE[0] - OD / 2
         rec("fiber conduit", "conduit", up[2], d)
+    rec_power("fiber conduit", "conduit", P, OD / 2)
     verts = []
     for pl in lay["poles"]:
         if pl.get("kind", "pole") != "pole":       # underdeck luminaires: on the structure, nothing in the ground
@@ -250,7 +264,8 @@ def check(lay, net, adjust=True):
         for a_, b_, uid in UP:
             d = seg_seg(np.array([x, y, z0]), np.array([x, y, z1]), a_, b_) - UPOLE[0] - rad
             rec(name, kind, uid, d)
-    return out, dips_all
+        rec_power(name, kind, [np.array([x, y, z0]), np.array([x, y, z1])], rad)
+    return out, dips_all, min(power, default=None)
 
 
 def _bores(r):
@@ -267,10 +282,12 @@ def main():
     sys.path.insert(0, str(HERE))
     lay = json.loads((OUT / "layout_final.json").read_text())
     net = json.loads((OUT / "network.json").read_text())
-    before, _ = check(lay, json.loads(json.dumps(net)), adjust=False)
-    after, dips = check(lay, net, adjust=True)
+    before, _, _ = check(lay, json.loads(json.dumps(net)), adjust=False)
+    after, dips, power = check(lay, net, adjust=True)
     (OUT / "network.json").write_text(json.dumps(net, indent=1))
     res = {"criterion_ft": CLEAR, "before": before, "after": after, "conduit_dips": dips}
+    if power:
+        res["closest_to_underground_power"] = dict(zip(("clearance_ft", "element", "with"), power))
     (OUT / "clash.json").write_text(json.dumps(res, indent=1))
     print(f"before profile fix: {len(before)} ({sum(c['type'] == 'hard' for c in before)} hard)")
     for c in before:
@@ -280,6 +297,8 @@ def main():
         print("  ", c)
     for d in dips:
         print("  dip", d)
+    if power:
+        print(f"closest to the underground power section: {power[1]}, {power[0]:.2f} ft from {power[2]}")
 
 
 if __name__ == "__main__":
